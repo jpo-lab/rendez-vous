@@ -1,0 +1,19 @@
+// How the car stands and moves on a pavement: node test/pavement.mjs <label> [chase|bumper]. Pictures in shots/pavement/<label>/
+// Also drives over the kerb with the real keys and records the camera at every frame: the longest hop between two frames.
+import { offlineGame } from "./offline.mjs"; import { mkdirSync } from "node:fs";
+const [label = "now", view = "chase"] = process.argv.slice(2), dir = `shots/pavement/${label}/`, wait = (ms) => new Promise((r) => setTimeout(r, ms)); mkdirSync(dir, { recursive: true });
+await offlineGame("high", async (page) => {
+  await page.setViewport({ width: 1280, height: 720, deviceScaleFactor: 1 }); await page.click(`[data-view=${view}]`); await page.click("[data-mode=free]"); await page.waitForFunction(() => window.__rdv.game.state === "drive", { timeout: 30000 });
+  await page.addStyleTag({ content: "#mute,#flyhelp,#revhint{display:none!important}" });
+  // the kerb nearest to a place on Avenue George V; angle: 0 straight at it, 90 along it; back: metres from the kerb to the middle of the car
+  const put = (angle, back, kmh = 0) => page.evaluate((angle, back, kmh) => { const { car, world: W, project, props } = window.__rdv, [x, z] = project(48.87166, 2.30075); let b = null, bd = 1e9; for (const s of W.kerbs.query(x, z, 10)) { const mx = (s.ax + s.bx) / 2, mz = (s.az + s.bz) / 2, d = Math.hypot(mx - x, mz - z); if (s.data.len > 4 && d < bd) { bd = d; b = { mx, mz, ...s.data }; } }
+    const th = Math.atan2(-b.nx, b.nz) + (angle * Math.PI) / 180; Object.assign(car, { x: b.mx + b.nx * back - Math.sin(th) * (kmh ? 6 : 0), z: b.mz + b.nz * back + Math.cos(th) * (kmh ? 6 : 0), th, ph: th, v: kmh / 3.6, steer: 0, crashes: 0 }); void props; }, angle, back, kmh);
+  const side = (a, r, h, ly) => page.evaluate((a, r, h, ly) => { const { R, car } = window.__rdv, own = (R.own ??= R.render); R.render = a === null ? own : (dt, s) => { const c = R.camera, f = [Math.sin(car.th), -Math.cos(car.th)], g = [Math.cos(car.th), Math.sin(car.th)]; c.position.set(car.x + f[0] * a + g[0] * r, car.y + h, car.z + f[1] * a + g[1] * r); c.lookAt(car.x, car.y + ly, car.z); c.fov = 42; c.updateProjectionMatrix(); own(dt, s); }; }, a, r, h, ly);
+  await put(90, 0); await wait(1500); await page.screenshot({ path: dir + view + "-half.png" }); await put(0, 0.2); await wait(1200); await page.screenshot({ path: dir + view + "-front-up.png" });
+  if (view === "chase") for (const [n, angle, cam] of [["half-rear", 90, [-4.8, 0.6, 1.1, 0.6]], ["half-front", 90, [4.8, -1.8, 1.0, 0.6]], ["climb-side", 0, [0.1, 5.4, 0.9, 0.55]]]) { await put(angle, angle ? 0 : 0.2); await side(...cam); await wait(900); await page.screenshot({ path: dir + n + ".png" }); }
+  if (view === "chase") await side(null);
+  for (const [n, angle, kmh] of [["slow", 0, 12], ["mid", 45, 35], ["fast", 20, 80]]) { await put(angle, 1.8, kmh);
+    await page.keyboard.down("ArrowUp"); const t = await page.evaluate(() => new Promise((done) => { const { R, ride, car } = window.__rdv, log = [], f = () => { log.push([R.camera.position.y - car.y, R.camera.rotation.z, R.camera.rotation.x, ride.z, ride.roll, ride.pitch, ride.lift, car.v * 3.6]); log.length < 66 ? requestAnimationFrame(f) : done(log); }; requestAnimationFrame(f); }));
+    await page.keyboard.up("ArrowUp"); const hop = (k) => Math.max(...t.slice(1).map((l, i) => Math.abs(l[k] - t[i][k]))), span = (k) => (Math.max(...t.map((l) => l[k])) - Math.min(...t.map((l) => l[k])));
+    console.log(view, n, kmh, "km/h: camera height moves", span(0).toFixed(3), "m, most in a frame", hop(0).toFixed(3), "| tilt", (span(1) * 57.3).toFixed(1) + "°, in a frame", (hop(1) * 57.3).toFixed(2) + "°", "| nod", (span(2) * 57.3).toFixed(1) + "°, in a frame", (hop(2) * 57.3).toFixed(2) + "° | speed at the end", t.at(-1)[7].toFixed(0), "on pavement", t.at(-1)[6].toFixed(2)); }
+});

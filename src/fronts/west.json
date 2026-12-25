@@ -1,0 +1,5149 @@
+{
+"-25323,5639": {
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.6,
+"ground": 5.6,
+"up": 1,
+"bays": 4,
+"win": [
+1,
+1.2
+],
+"blind": [
+[
+1,
+1
+],
+[
+1,
+2
+],
+[
+1,
+3
+],
+[
+1,
+4
+]
+],
+"guards": false,
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+0.9,
+3.5
+],
+"k": "door",
+"w": 2.1,
+"h": 4.3,
+"arch": true,
+"c": "#4a5258"
+},
+{
+"x": [
+4.7,
+7.3
+],
+"k": "door",
+"w": 2.1,
+"h": 4.3,
+"arch": true,
+"c": "#4a5258"
+},
+{
+"x": [
+8.6,
+11.2
+],
+"k": "door",
+"w": 2.1,
+"h": 4.3,
+"arch": true,
+"c": "#4a5258"
+},
+{
+"x": [
+12.4,
+15
+],
+"k": "door",
+"w": 2.1,
+"h": 4.3,
+"arch": true,
+"c": "#4a5258"
+}
+],
+"sure": 0.45,
+"note": "one-storey station pavilion: tall arched windows, balustrade and urns on top"
+},
+"-25214,5605": {
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.6,
+"ground": 5.6,
+"up": 1,
+"bays": 5,
+"win": [
+1,
+1.2
+],
+"blind": [
+[
+1,
+1
+],
+[
+1,
+2
+],
+[
+1,
+3
+],
+[
+1,
+4
+],
+[
+1,
+5
+]
+],
+"guards": false,
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+0.6,
+3.0
+],
+"k": "door",
+"w": 2.1,
+"h": 4.3,
+"arch": true,
+"c": "#4a5258"
+},
+{
+"x": [
+3.8,
+6.2
+],
+"k": "door",
+"w": 2.1,
+"h": 4.3,
+"arch": true,
+"c": "#4a5258"
+},
+{
+"x": [
+7.0,
+9.4
+],
+"k": "door",
+"w": 2.1,
+"h": 4.3,
+"arch": true,
+"c": "#e8e8e4"
+},
+{
+"x": [
+10.2,
+12.6
+],
+"k": "door",
+"w": 2.1,
+"h": 4.3,
+"arch": true,
+"c": "#e8e8e4"
+},
+{
+"x": [
+13.4,
+15.8
+],
+"k": "door",
+"w": 2.1,
+"h": 4.3,
+"arch": true,
+"c": "#4a5258"
+}
+],
+"sure": 0.6,
+"note": "Avenue Foch station pavilion: five arches, balustrade, clock and dome above"
+},
+"-12807,2471": {
+"wall": "stone",
+"tone": 0.95,
+"warm": 0.75,
+"ground": 4.6,
+"up": 4,
+"bays": 7,
+"win": [
+1.2,
+2.2
+],
+"last": [
+1.2,
+1.5
+],
+"panes": 2,
+"frame": "white",
+"channel": true,
+"balcony": {
+"2": "stone",
+"4": "stone"
+},
+"heads": {
+"2": "flat",
+"3": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+2,
+4
+],
+"cornice": "big",
+"over": {
+"4": {
+"shutters": "white"
+}
+},
+"sure": 0.5,
+"note": "trees hide lower floors"
+},
+"-12696,2391": {
+"wall": "stone",
+"tone": 0.95,
+"warm": 0.65,
+"ground": 4.6,
+"up": 4,
+"bays": 4,
+"win": [
+1.2,
+2.3
+],
+"last": [
+1.2,
+1.5
+],
+"panes": 2,
+"frame": "white",
+"channel": true,
+"balcony": {
+"1": "each",
+"2": "stone",
+"3": "each"
+},
+"rail": "scroll",
+"heads": {
+"2": "flat",
+"3": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+2,
+4
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+1.2,
+2.8
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.2
+},
+{
+"x": [
+4.4,
+6.0
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.2
+},
+{
+"x": [
+7.6,
+9.2
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.2
+},
+{
+"x": [
+10.6,
+12.2
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.2
+}
+],
+"sure": 0.6
+},
+"-12609,3011": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 5.2,
+"up": 3,
+"bays": 6,
+"win": [
+1.2,
+2.5
+],
+"panes": 2,
+"frame": "white",
+"channel": true,
+"balcony": {
+"1": "each",
+"2": "stone",
+"3": "each"
+},
+"rail": "scroll",
+"heads": {
+"3": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.9,
+2.5
+],
+"k": "window",
+"w": 1.3,
+"h": 2.8,
+"y": 1.0
+},
+{
+"x": [
+4.1,
+5.7
+],
+"k": "window",
+"w": 1.3,
+"h": 2.8,
+"y": 1.0
+},
+{
+"x": [
+7.3,
+8.9
+],
+"k": "window",
+"w": 1.3,
+"h": 2.8,
+"y": 1.0
+},
+{
+"x": [
+10.5,
+12.1
+],
+"k": "door",
+"w": 1.6,
+"h": 3.2,
+"c": "#2a2a2c"
+},
+{
+"x": [
+13.7,
+15.3
+],
+"k": "window",
+"w": 1.3,
+"h": 2.8,
+"y": 1.0
+},
+{
+"x": [
+16.9,
+18.5
+],
+"k": "window",
+"w": 1.3,
+"h": 2.8,
+"y": 1.0
+}
+],
+"sure": 0.65
+},
+"-12498,2427": {
+"wall": "stone",
+"tone": 1,
+"warm": 0.55,
+"ground": 7.6,
+"up": 2,
+"bays": 5,
+"win": [
+1.3,
+2.6
+],
+"panes": 2,
+"frame": "white",
+"channel": true,
+"balcony": {
+"1": "each"
+},
+"rail": "scroll",
+"heads": {
+"1": "tri"
+},
+"surround": true,
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+1.0,
+2.4
+],
+"k": "window",
+"w": 1.4,
+"h": 3.4,
+"y": 2.2
+},
+{
+"x": [
+4.3,
+5.7
+],
+"k": "window",
+"w": 1.4,
+"h": 3.4,
+"y": 2.2
+},
+{
+"x": [
+7.6,
+9.0
+],
+"k": "window",
+"w": 1.4,
+"h": 3.4,
+"y": 2.2
+},
+{
+"x": [
+10.9,
+12.3
+],
+"k": "window",
+"w": 1.4,
+"h": 3.4,
+"y": 2.2
+},
+{
+"x": [
+14.2,
+15.6
+],
+"k": "window",
+"w": 1.4,
+"h": 3.4,
+"y": 2.2
+}
+],
+"sure": 0.4,
+"note": "mansion behind trees and hedge; ground windows are round-arched"
+},
+"-12400,2883": {
+"wall": "stone",
+"tone": 0.95,
+"warm": 0.65,
+"ground": 7.6,
+"up": 2,
+"bays": 2,
+"win": [
+1.4,
+2.6
+],
+"last": [
+1.3,
+1.6
+],
+"panes": 2,
+"frame": "white",
+"channel": true,
+"balcony": {
+"1": "stone",
+"2": "each"
+},
+"heads": {
+"1": "tri"
+},
+"surround": true,
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+1.3,
+2.9
+],
+"k": "window",
+"w": 1.6,
+"h": 3.8,
+"y": 2.6
+},
+{
+"x": [
+5.0,
+6.6
+],
+"k": "window",
+"w": 1.6,
+"h": 3.8,
+"y": 2.6
+}
+],
+"sure": 0.55,
+"note": "ground windows are round-arched; black railing and hedge in front"
+},
+"-9830,3416": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 5.4,
+"up": 3,
+"bays": 8,
+"win": [
+1.3,
+2.6
+],
+"last": [
+1.1,
+1.5
+],
+"panes": 2,
+"frame": "white",
+"channel": true,
+"heads": {
+"1": "arch"
+},
+"surround": true,
+"guards": false,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.9,
+2.1
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+},
+{
+"x": [
+4.0,
+5.2
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+},
+{
+"x": [
+7.1,
+8.3
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+},
+{
+"x": [
+10.2,
+11.4
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+},
+{
+"x": [
+13.3,
+14.5
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+},
+{
+"x": [
+16.4,
+17.6
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+},
+{
+"x": [
+19.5,
+20.7
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+},
+{
+"x": [
+22.6,
+23.8
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+}
+],
+"sure": 0.35,
+"note": "Etoile mansion, photos oblique"
+},
+"-9750,3508": {
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.6,
+"ground": 5.4,
+"up": 3,
+"bays": 3,
+"win": [
+1.3,
+2.6
+],
+"last": [
+1.1,
+1.5
+],
+"panes": 2,
+"frame": "white",
+"channel": true,
+"heads": {
+"1": "arch"
+},
+"surround": true,
+"guards": false,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+1.0,
+2.2
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+},
+{
+"x": [
+4.3,
+5.5
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+},
+{
+"x": [
+7.6,
+8.8
+],
+"k": "window",
+"w": 1.2,
+"h": 1.1,
+"y": 1.5,
+"bars": true
+}
+],
+"sure": 0.35,
+"note": "Etoile mansion, only lower part clear"
+},
+"-8946,3047": {
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.55,
+"ground": 9.6,
+"up": 3,
+"bays": 8,
+"win": [
+1,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run",
+"3": "run"
+},
+"rail": "scroll",
+"heads": {
+"2": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"sure": 0.35,
+"note": "ground floors hidden by station entrance wall"
+},
+"-8780,3126": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.7,
+"ground": 7.8,
+"up": 4,
+"x": [
+4.3,
+8.4,
+10.7,
+13.1,
+16.3
+],
+"win": [
+1.1,
+2.1
+],
+"last": [
+1,
+1.5
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "each",
+"2": "run",
+"3": "run",
+"4": "run"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+3.0,
+6.2
+],
+"k": "shop",
+"c": "#3a3b3e",
+"h": 6.6
+},
+{
+"x": [
+7.0,
+10.0
+],
+"k": "shop",
+"c": "#3a3b3e",
+"h": 6.6
+},
+{
+"x": [
+10.6,
+13.6
+],
+"k": "shop",
+"c": "#3a3b3e",
+"h": 6.6
+},
+{
+"x": [
+14.4,
+17.6
+],
+"k": "shop",
+"c": "#3a3b3e",
+"h": 6.6
+}
+],
+"sure": 0.6,
+"note": "turrets above both ends of the front"
+},
+"-8603,3212": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 8.6,
+"up": 3,
+"tall": 20,
+"x": [
+1.2,
+3.4,
+5.6,
+9.3,
+12.2,
+15.7,
+19.4
+],
+"win": [
+1.1,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run",
+"2": "each",
+"3": "run"
+},
+"rail": "scroll",
+"heads": {
+"1": "tri"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.2,
+2.0
+],
+"k": "shop",
+"c": "#2a2b2e",
+"h": 6.4
+},
+{
+"x": [
+2.6,
+4.2
+],
+"k": "shop",
+"c": "#2a2b2e",
+"h": 6.4
+},
+{
+"x": [
+4.8,
+6.6
+],
+"k": "shop",
+"c": "#2a2b2e",
+"h": 6.4
+},
+{
+"x": [
+7.8,
+11.6
+],
+"k": "shop",
+"c": "#2a2b2e",
+"h": 6.4
+},
+{
+"x": [
+12.9,
+16.5
+],
+"k": "roller",
+"c": "#1c1d20",
+"h": 6.4
+},
+{
+"x": [
+17.8,
+21.3
+],
+"k": "roller",
+"c": "#1c1d20",
+"h": 6.4
+}
+],
+"sure": 0.7
+},
+"-8376,3321": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 8.6,
+"up": 3,
+"tall": 20,
+"win": [
+1.1,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run",
+"2": "each",
+"3": "run"
+},
+"rail": "scroll",
+"heads": {
+"1": "tri"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"sure": 0.65,
+"x": [
+1.6,
+5.0,
+8.4,
+11.2
+],
+"shops": [
+{
+"x": [
+0.6,
+4.7
+],
+"k": "roller",
+"c": "#1c1d20",
+"h": 6.4
+},
+{
+"x": [
+6.4,
+10.9
+],
+"k": "roller",
+"c": "#1c1d20",
+"h": 6.4
+},
+{
+"x": [
+12,
+13.7
+],
+"k": "shop",
+"c": "#e4ded2",
+"n": "PANDORA",
+"ink": "#222222",
+"h": 3.6
+}
+],
+"note": "right 2 m belong to the neighbour; boarded up in July 2025"
+},
+"-8510,4052": {
+"wall": "stone",
+"tone": 0.95,
+"warm": 0.55,
+"ground": 8.8,
+"up": 5,
+"bays": 10,
+"win": [
+1.3,
+2.4
+],
+"last": [
+1.1,
+1.6
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run",
+"3": "stone"
+},
+"rail": "scroll",
+"heads": {
+"1": "arch"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.3,
+4.2
+],
+"k": "shop",
+"c": "#191817",
+"n": "MONCLER",
+"ink": "#ffffff",
+"h": 6.5
+},
+{
+"x": [
+6.0,
+9.8
+],
+"k": "shop",
+"c": "#2a241c",
+"h": 5
+},
+{
+"x": [
+11.6,
+15.2
+],
+"k": "shop",
+"c": "#1d1a24",
+"h": 5
+},
+{
+"x": [
+21.5,
+30.3
+],
+"k": "shop",
+"c": "#171717",
+"n": "SAINT LAURENT",
+"ink": "#ffffff",
+"h": 6
+}
+],
+"sure": 0.35,
+"note": "trees hide the upper storeys"
+},
+"-8043,3481": {
+"wall": "render",
+"color": "#c4c4c0",
+"ground": 7,
+"up": 6,
+"bays": 8,
+"win": [
+1.6,
+2.4
+],
+"panes": 1,
+"frame": "grey",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"sure": 0.35,
+"note": "modern block, blue glass between pale piers; ground behind cafe terrace and trees"
+},
+"-8218,4193": {
+"wall": "render",
+"color": "#cbc5b8",
+"trim": "#8a8d90",
+"ground": 7.8,
+"up": 5,
+"x": [
+2,
+5.4,
+8.8,
+12.2,
+15.6,
+19,
+22.4,
+25.8,
+29.8,
+32.6
+],
+"win": [
+2.2,
+2.7
+],
+"panes": 1,
+"frame": "dark",
+"guards": false,
+"cornice": "small",
+"shops": [
+{
+"x": [
+1.3,
+9.6
+],
+"k": "shop",
+"c": "#151515",
+"n": "BOSS",
+"ink": "#ffffff",
+"font": "bold",
+"h": 5.6,
+"lit": true
+},
+{
+"x": [
+11.8,
+17.6
+],
+"k": "shop",
+"c": "#151515",
+"n": "BOSS",
+"ink": "#ffffff",
+"font": "bold",
+"h": 5.6,
+"lit": true
+},
+{
+"x": [
+19.5,
+25.4
+],
+"k": "shop",
+"c": "#1b1b1d",
+"h": 5.2
+},
+{
+"x": [
+28.6,
+34
+],
+"k": "shop",
+"c": "#2a2420",
+"h": 4.8
+}
+],
+"sure": 0.45,
+"note": "modern office block with pale piers; right end is an older stone neighbour"
+},
+"-7871,3564": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 8.8,
+"up": 4,
+"bays": 5,
+"win": [
+1.3,
+2.4
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "stone",
+"4": "run"
+},
+"surround": true,
+"ledges": [
+1,
+4
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+2.6,
+4.2
+],
+"k": "door",
+"w": 1.5,
+"h": 4.6,
+"c": "#3a2a20",
+"arch": true
+},
+{
+"x": [
+6,
+18.4
+],
+"k": "shop",
+"c": "#111111",
+"n": "GrandOptical",
+"ink": "#ffffff",
+"h": 7
+}
+],
+"sure": 0.45,
+"note": "middle storeys partly behind trees"
+},
+"-7680,3656": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 8.8,
+"up": 4,
+"bays": 7,
+"win": [
+1.4,
+2.4
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "stone"
+},
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+3.2,
+6.1
+],
+"k": "door",
+"w": 2.6,
+"h": 5,
+"c": "#171513"
+},
+{
+"x": [
+7.9,
+23.6
+],
+"k": "shop",
+"c": "#14110f",
+"n": "BVLGARI",
+"ink": "#d8b860",
+"font": "serif",
+"h": 7.4
+}
+],
+"sure": 0.35,
+"note": "upper storeys hidden by trees"
+},
+"-7370,3811": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.65,
+"ground": 4.8,
+"up": 3,
+"bays": 7,
+"win": [
+1.2,
+2.3
+],
+"panes": 3,
+"frame": "white",
+"heads": {
+"2": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "small",
+"sure": 0.4,
+"note": "ground floor hidden by cafe terrace pavilion"
+},
+"-7205,3891": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5,
+"up": 4,
+"bays": 5,
+"win": [
+1.2,
+2
+],
+"panes": 2,
+"frame": "white",
+"surround": true,
+"ledges": [
+1,
+4
+],
+"cornice": "big",
+"sure": 0.3,
+"note": "trees and terrace pavilions hide most of it"
+},
+"-7027,3976": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 4.8,
+"up": 4,
+"x": [
+1.9,
+4,
+6.1,
+8.9
+],
+"win": [
+1.2,
+2.1
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"2": "run",
+"4": "run"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1,
+2,
+4
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+5.3,
+10.2
+],
+"k": "shop",
+"c": "#141414",
+"n": "PANERAI",
+"ink": "#ffffff",
+"h": 4.5
+}
+],
+"sure": 0.65
+},
+"-6905,4035": {
+"wall": "stone",
+"tone": 1,
+"warm": 0.6,
+"ground": 9.4,
+"up": 3,
+"tall": 22,
+"x": [
+1.4,
+5.9,
+10,
+13.2,
+15.7
+],
+"win": [
+1.3,
+2.3
+],
+"panes": 2,
+"frame": "dark",
+"balcony": {
+"1": "run",
+"2": "each",
+"3": "each"
+},
+"rail": "scroll",
+"heads": {
+"2": "flat"
+},
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0,
+11.4
+],
+"k": "shop",
+"c": "#161616",
+"n": "JD",
+"ink": "#ffffff",
+"font": "bold",
+"h": 8.6,
+"lit": true
+},
+{
+"x": [
+11.8,
+17
+],
+"k": "shop",
+"c": "#232326",
+"h": 7.8
+}
+],
+"sure": 0.5,
+"note": "right third is a dark modern theatre front with angled bay windows and lit sign"
+},
+"-6643,4162": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.5,
+"ground": 8,
+"up": 5,
+"x": [
+0.9,
+4.7,
+8.2,
+11,
+13.6,
+16.9,
+19
+],
+"win": [
+1.2,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run",
+"3": "run",
+"5": "run"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1,
+2,
+3,
+4
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0,
+1.5
+],
+"k": "shop",
+"c": "#1a1a1a",
+"h": 7
+},
+{
+"x": [
+3.1,
+5.8
+],
+"k": "door",
+"w": 2.6,
+"h": 3.5,
+"c": "#1c1c1e"
+},
+{
+"x": [
+8.6,
+14.1
+],
+"k": "shop",
+"c": "#1d2746",
+"n": "PETIT BATEAU",
+"ink": "#ffffff",
+"font": "bold",
+"h": 6.2,
+"lit": true
+},
+{
+"x": [
+16.3,
+19.2
+],
+"k": "shop",
+"c": "#2a241c",
+"h": 4
+}
+],
+"sure": 0.7
+},
+"-6471,4244": {
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.65,
+"ground": 7.2,
+"up": 3,
+"tall": 20,
+"x": [
+2,
+5.3,
+8.8,
+12,
+15.3
+],
+"win": [
+1.3,
+2.6
+],
+"last": [
+1.2,
+1.9
+],
+"panes": 3,
+"frame": "white",
+"balcony": {
+"1": "run",
+"3": "run"
+},
+"rail": "scroll",
+"heads": {
+"1": "tri",
+"2": "tri"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+0.6,
+5.4
+],
+"k": "shop",
+"c": "#2b2a28",
+"h": 5.4,
+"lit": true
+},
+{
+"x": [
+6.5,
+9.7
+],
+"k": "door",
+"w": 2.6,
+"h": 4.6,
+"c": "#1a1714",
+"arch": true
+},
+{
+"x": [
+10.8,
+15.4
+],
+"k": "shop",
+"c": "#2b2a28",
+"h": 4
+},
+{
+"x": [
+16.2,
+17.8
+],
+"k": "window",
+"w": 1,
+"h": 2.2,
+"y": 0.8
+}
+],
+"sure": 0.65,
+"note": "right end curves round the corner"
+},
+"-5963,4482": {
+"wall": "stone",
+"tone": 1,
+"warm": 0.65,
+"ground": 6.2,
+"up": 5,
+"bays": 11,
+"win": [
+1.3,
+2.3
+],
+"last": [
+1.2,
+1.8
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": [
+3,
+4
+],
+"2": "each",
+"4": "each"
+},
+"rail": "scroll",
+"heads": {
+"2": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+4
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+0,
+4.8
+],
+"k": "shop",
+"c": "#0f0f10",
+"n": "TAG Heuer",
+"ink": "#ffffff",
+"h": 6
+},
+{
+"x": [
+6.4,
+10.8
+],
+"k": "door",
+"w": 3,
+"h": 4.6,
+"c": "#1a1714",
+"arch": true
+},
+{
+"x": [
+16,
+26.5
+],
+"k": "shop",
+"c": "#141414",
+"n": "ALAIN AFFLELOU",
+"ink": "#ffffff",
+"h": 4.8,
+"lit": true
+},
+{
+"x": [
+28,
+30
+],
+"k": "door",
+"w": 1.6,
+"h": 3.6,
+"c": "#1c1c1e",
+"arch": true
+},
+{
+"x": [
+31.5,
+35
+],
+"k": "shop",
+"c": "#d8a8c4",
+"h": 3.6
+},
+{
+"x": [
+36.2,
+40
+],
+"k": "shop",
+"c": "#22352c",
+"n": "YVES ROCHER",
+"ink": "#ffffff",
+"h": 3.6
+}
+],
+"sure": 0.5
+},
+"-6173,4379": {
+"wall": "stone",
+"tone": 1,
+"warm": 0.65,
+"ground": 6,
+"up": 5,
+"bays": 2,
+"win": [
+1.2,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"2": "each",
+"4": "each"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+1.5,
+6.3
+],
+"k": "shop",
+"c": "#101210",
+"h": 4
+}
+],
+"sure": 0.3
+},
+"-6053,5236": {
+"wall": "stone",
+"tone": 1,
+"warm": 0.6,
+"ground": 6.2,
+"up": 4,
+"tall": 21,
+"bays": 11,
+"win": [
+1.2,
+2.3
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"2": "run",
+"4": "run"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1,
+2,
+4
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+1.8,
+4.6
+],
+"k": "shop",
+"c": "#d9d3c6",
+"n": "THE KOOPLES",
+"h": 5.4
+},
+{
+"x": [
+5,
+8.6
+],
+"k": "shop",
+"c": "#d9d3c6",
+"h": 5
+},
+{
+"x": [
+10,
+12.6
+],
+"k": "door",
+"w": 2.5,
+"h": 4,
+"c": "#14285c",
+"arch": true
+},
+{
+"x": [
+13.6,
+20
+],
+"k": "shop",
+"c": "#d9d3c6",
+"n": "THE KOOPLES",
+"h": 5.4
+},
+{
+"x": [
+21,
+26
+],
+"k": "shop",
+"c": "#141a14",
+"n": "AL-JAZEERA PERFUMES",
+"ink": "#ffffff",
+"h": 5.4
+},
+{
+"x": [
+26.4,
+28.8
+],
+"k": "gate",
+"w": 2.2,
+"h": 4,
+"c": "#4a2a1c",
+"arch": true
+},
+{
+"x": [
+29.4,
+30.9
+],
+"k": "shop",
+"c": "#7a1c18",
+"awn": "#a0231c",
+"h": 3.5
+}
+],
+"sure": 0.6,
+"note": "much taller than the survey eaves; red awnings on upper windows"
+},
+"-5668,4625": {
+"wall": "render",
+"color": "#d3ccc2",
+"trim": "#a9a49c",
+"ground": 5.6,
+"up": 6,
+"bays": 8,
+"win": [
+2.4,
+1.9
+],
+"panes": 1,
+"frame": "grey",
+"guards": false,
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.4,
+11
+],
+"k": "shop",
+"c": "#1d3a22",
+"n": "YVES ROCHER",
+"ink": "#ffffff",
+"font": "bold",
+"h": 5
+},
+{
+"x": [
+11.6,
+14.8
+],
+"k": "shop",
+"c": "#17181a",
+"h": 4.6
+},
+{
+"x": [
+15.2,
+19.4
+],
+"k": "shop",
+"c": "#1b1b1d",
+"n": "Jeff de Bruges",
+"ink": "#ffffff",
+"awn": "#4ea8c4",
+"h": 3.8
+},
+{
+"x": [
+19.8,
+23.6
+],
+"k": "shop",
+"c": "#232325",
+"n": "LANCASTER",
+"ink": "#ffffff",
+"h": 3.8
+}
+],
+"sure": 0.65
+},
+"-5489,4712": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.5,
+"up": 6,
+"bays": 5,
+"win": [
+1.2,
+2.2
+],
+"last": [
+1.8,
+2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"3": "each",
+"5": "run"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1,
+5
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.2,
+14
+],
+"k": "shop",
+"c": "#122a4e",
+"n": "TIFFANY & CO.",
+"ink": "#ffffff",
+"font": "serif",
+"h": 5.3
+}
+],
+"sure": 0.45,
+"note": "curved corner; glazed top storey; ground hidden by a tall works hoarding"
+},
+"-5805,5355": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.3,
+"ground": 10,
+"up": 4,
+"tall": 27,
+"bays": 4,
+"win": [
+3.8,
+2.5
+],
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0,
+2.8
+],
+"k": "shop",
+"c": "#202226",
+"n": "SOCIETE GENERALE",
+"ink": "#ffffff",
+"h": 8
+},
+{
+"x": [
+3.6,
+6.8
+],
+"k": "shop",
+"c": "#17181a",
+"h": 7
+},
+{
+"x": [
+7.6,
+17.4
+],
+"k": "shop",
+"c": "#e2ddd2",
+"n": "SANDRO",
+"ink": "#222222",
+"h": 9
+},
+{
+"x": [
+18.6,
+23.8
+],
+"k": "shop",
+"c": "#2a1416",
+"n": "OMEGA",
+"ink": "#d02a2a",
+"font": "serif",
+"h": 5
+}
+],
+"sure": 0.45,
+"note": "right quarter may be an older neighbour; trees hide upper storeys"
+},
+"-5430,5526": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.35,
+"ground": 10,
+"up": 4,
+"bays": 6,
+"win": [
+2.6,
+2.5
+],
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0,
+9.5
+],
+"k": "shop",
+"c": "#0e0e10",
+"n": "NIKE",
+"ink": "#ffffff",
+"font": "bold",
+"h": 8.5,
+"lit": true
+},
+{
+"x": [
+11.5,
+14.5
+],
+"k": "shop",
+"c": "#17171a",
+"h": 6
+},
+{
+"x": [
+16,
+22.5
+],
+"k": "shop",
+"c": "#1c1c1e",
+"h": 5
+}
+],
+"sure": 0.3,
+"note": "trees hide nearly all the upper floors"
+},
+"-4998,4954": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 7.4,
+"up": 6,
+"bays": 10,
+"win": [
+1.3,
+2.4
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run",
+"2": "each",
+"4": "each"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1,
+4
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.3,
+3.6
+],
+"k": "shop",
+"c": "#141414",
+"n": "ZARA",
+"ink": "#ffffff",
+"h": 5
+},
+{
+"x": [
+4.2,
+8.6
+],
+"k": "shop",
+"c": "#7a2a24",
+"n": "Solaris",
+"ink": "#ffffff",
+"font": "script",
+"h": 6,
+"lit": true
+},
+{
+"x": [
+9.4,
+12.6
+],
+"k": "shop",
+"c": "#1a1a1c",
+"h": 5
+},
+{
+"x": [
+13.2,
+15.6
+],
+"k": "shop",
+"c": "#17358a",
+"h": 4,
+"lit": true
+},
+{
+"x": [
+16.2,
+18.2
+],
+"k": "shop",
+"c": "#1c1c1e",
+"h": 4
+},
+{
+"x": [
+19,
+21
+],
+"k": "door",
+"w": 1.8,
+"h": 3.6,
+"c": "#1a1714",
+"arch": true
+},
+{
+"x": [
+22,
+31.5
+],
+"k": "shop",
+"c": "#1c1c1e",
+"h": 4
+}
+],
+"sure": 0.45,
+"note": "turreted bays; right part behind hoarding and trees"
+},
+"-4605,5145": {
+"wall": "render",
+"color": "#c9bba3",
+"ground": 8.4,
+"up": 6,
+"bays": 17,
+"win": [
+2,
+2.4
+],
+"panes": 1,
+"frame": "dark",
+"cornice": "none",
+"shops": [
+{
+"x": [
+0.5,
+6.8
+],
+"k": "wall"
+},
+{
+"x": [
+7.6,
+18.4
+],
+"k": "shop",
+"c": "#161616",
+"n": "L'OCCITANE",
+"ink": "#ffffff",
+"h": 7.5,
+"lit": true
+},
+{
+"x": [
+20,
+31
+],
+"k": "shop",
+"c": "#181818",
+"h": 7
+},
+{
+"x": [
+33,
+43
+],
+"k": "shop",
+"c": "#1c1c1e",
+"h": 6
+},
+{
+"x": [
+44.5,
+55
+],
+"k": "shop",
+"c": "#17171a",
+"h": 6
+}
+],
+"sure": 0.4,
+"note": "long modern block, grid of deep-set windows with railings"
+},
+"-4743,5866": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 7,
+"up": 5,
+"bays": 6,
+"win": [
+1.2,
+2.4
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "each",
+"2": "run"
+},
+"surround": true,
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.3,
+3
+],
+"k": "shop",
+"c": "#1a1714",
+"h": 4.6
+},
+{
+"x": [
+3.8,
+11
+],
+"k": "shop",
+"c": "#171310",
+"n": "IWC",
+"ink": "#ffffff",
+"font": "serif",
+"h": 5.6
+},
+{
+"x": [
+12,
+16.4
+],
+"k": "shop",
+"c": "#1c1a18",
+"h": 5
+}
+],
+"sure": 0.35,
+"note": "trees and kiosk hide upper floors"
+},
+"-4585,5942": {
+"wall": "stone",
+"tone": 1,
+"warm": 0.6,
+"ground": 6.4,
+"up": 5,
+"bays": 6,
+"win": [
+1.2,
+2.3
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"2": "run"
+},
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0,
+2.6
+],
+"k": "shop",
+"c": "#161614",
+"h": 4.6
+},
+{
+"x": [
+3.4,
+6.6
+],
+"k": "door",
+"w": 2.4,
+"h": 4.4,
+"c": "#141416"
+},
+{
+"x": [
+7.4,
+14
+],
+"k": "shop",
+"c": "#4a4a3e",
+"n": "DUBAIL",
+"ink": "#ffffff",
+"font": "serif",
+"h": 5
+},
+{
+"x": [
+15,
+18
+],
+"k": "gate",
+"w": 2.6,
+"h": 4.4,
+"c": "#15151a",
+"arch": true
+}
+],
+"sure": 0.35,
+"note": "trees hide the upper floors"
+},
+"-4211,5335": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 8,
+"up": 4,
+"bays": 11,
+"win": [
+1.4,
+2.4
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "stone",
+"2": "each",
+"3": "run"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+0,
+5
+],
+"k": "shop",
+"c": "#7a1c4c",
+"h": 6.4
+},
+{
+"x": [
+7.2,
+11.8
+],
+"k": "gate",
+"w": 4.2,
+"h": 4,
+"c": "#1a1410",
+"arch": true
+},
+{
+"x": [
+13,
+17
+],
+"k": "shop",
+"c": "#1c2226",
+"h": 4.8
+},
+{
+"x": [
+18.5,
+20.4
+],
+"k": "door",
+"w": 1.8,
+"h": 3.6,
+"c": "#2a2018",
+"arch": true
+},
+{
+"x": [
+21,
+26
+],
+"k": "shop",
+"c": "#1b1b1d",
+"h": 4
+},
+{
+"x": [
+27,
+31.5
+],
+"k": "shop",
+"c": "#1b1b1d",
+"h": 4
+}
+],
+"sure": 0.45,
+"note": "ornate front with bow windows and carved gallery arch, seen very obliquely"
+},
+"-4333,6063": {
+"wall": "stone",
+"tone": 1,
+"warm": 0.55,
+"ground": 11.4,
+"up": 4,
+"bays": 13,
+"win": [
+1.3,
+2.5
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+0.3,
+6.8
+],
+"k": "shop",
+"c": "#101216",
+"h": 10.5,
+"lit": true
+},
+{
+"x": [
+9.2,
+13.4
+],
+"k": "gate",
+"w": 3.6,
+"h": 10,
+"c": "#8a3c1e"
+},
+{
+"x": [
+15.8,
+22
+],
+"k": "shop",
+"c": "#141416",
+"n": "On",
+"ink": "#ffffff",
+"font": "bold",
+"h": 10.2,
+"lit": true
+},
+{
+"x": [
+24.6,
+27.4
+],
+"k": "shop",
+"c": "#141416",
+"h": 8
+},
+{
+"x": [
+30.6,
+37.4
+],
+"k": "shop",
+"c": "#171310",
+"n": "ROLEX",
+"ink": "#ffffff",
+"font": "serif",
+"h": 4.4
+}
+],
+"sure": 0.45,
+"note": "trees hide upper floors"
+},
+"-3921,5474": {
+"wall": "stone",
+"tone": 1,
+"warm": 0.65,
+"ground": 8,
+"up": 4,
+"bays": 11,
+"win": [
+1.3,
+2.3
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "stone"
+},
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+2.6,
+5.6
+],
+"k": "gate",
+"w": 2.6,
+"h": 4,
+"c": "#141210",
+"arch": true
+},
+{
+"x": [
+7,
+11.8
+],
+"k": "shop",
+"c": "#2a231a",
+"n": "ZARA",
+"ink": "#ffffff",
+"h": 6
+},
+{
+"x": [
+13,
+18.2
+],
+"k": "gate",
+"w": 4.8,
+"h": 3.6,
+"c": "#141210",
+"arch": true
+},
+{
+"x": [
+19.6,
+24.4
+],
+"k": "shop",
+"c": "#2a231a",
+"n": "ZARA",
+"ink": "#ffffff",
+"h": 5.6
+},
+{
+"x": [
+26,
+30
+],
+"k": "gate",
+"w": 2.8,
+"h": 4,
+"c": "#1a1612",
+"arch": true
+}
+],
+"sure": 0.4,
+"note": "ground floor arches clear; trees hide upper floors"
+},
+"-3701,5580": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 7,
+"up": 4,
+"mezz": 5,
+"shopTop": 4.8,
+"bays": 5,
+"win": [
+1.3,
+2.5
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "stone",
+"4": "run"
+},
+"surround": true,
+"ledges": [
+1,
+4
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0,
+2.2
+],
+"k": "gate",
+"w": 2,
+"h": 4.2,
+"c": "#171412",
+"arch": true
+},
+{
+"x": [
+5.6,
+10.4
+],
+"k": "shop",
+"c": "#0d0d0d",
+"n": "SEPHORA",
+"ink": "#ffffff",
+"h": 5.6
+},
+{
+"x": [
+11.6,
+14
+],
+"k": "door",
+"w": 2,
+"h": 3.4,
+"c": "#141210",
+"arch": true
+},
+{
+"x": [
+14.6,
+16.6
+],
+"k": "gate",
+"w": 1.9,
+"h": 4,
+"c": "#141210",
+"arch": true
+}
+],
+"sure": 0.45
+},
+"-4025,6212": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.8,
+"up": 5,
+"bays": 7,
+"win": [
+1.3,
+2.4
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "each",
+"2": "stone"
+},
+"heads": {
+"2": "arch"
+},
+"surround": true,
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0,
+2.2
+],
+"k": "shop",
+"c": "#3a3a3a",
+"h": 3.8
+},
+{
+"x": [
+3.4,
+6.8
+],
+"k": "shop",
+"c": "#2a2a2c",
+"n": "IranAir",
+"ink": "#ffffff",
+"font": "bold",
+"h": 3.8
+},
+{
+"x": [
+8,
+12.6
+],
+"k": "shop",
+"c": "#2a2418",
+"h": 3.8,
+"lit": true
+},
+{
+"x": [
+13.4,
+15.6
+],
+"k": "door",
+"w": 1.8,
+"h": 3.4,
+"c": "#171310",
+"arch": true
+},
+{
+"x": [
+17,
+21.4
+],
+"k": "cafe",
+"c": "#2a1c10",
+"h": 3.6,
+"lit": true
+}
+],
+"sure": 0.35,
+"note": "trees and terrace hide upper floors"
+},
+"-3551,5652": {
+"wall": "stone",
+"tone": 0.95,
+"warm": 0.65,
+"ground": 7.4,
+"up": 5,
+"bays": 6,
+"win": [
+1.3,
+2.3
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"4": "stone"
+},
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+1,
+4.4
+],
+"k": "gate",
+"w": 3,
+"h": 4.6,
+"c": "#171310",
+"arch": true
+},
+{
+"x": [
+5.8,
+10.6
+],
+"k": "gate",
+"w": 4.6,
+"h": 3.8,
+"c": "#171310",
+"arch": true
+},
+{
+"x": [
+11.6,
+15.4
+],
+"k": "shop",
+"c": "#17120e",
+"n": "Max Mara",
+"ink": "#d8d0c0",
+"h": 6
+}
+],
+"sure": 0.3,
+"note": "only the arched ground floor is clear"
+},
+"-3545,6444": {
+"wall": "stone",
+"tone": 0.95,
+"warm": 0.55,
+"ground": 8,
+"up": 4,
+"bays": 5,
+"win": [
+1.5,
+2.6
+],
+"panes": 2,
+"frame": "dark",
+"balcony": {
+"1": "each",
+"2": "run"
+},
+"surround": true,
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+0.6,
+2.8
+],
+"k": "shop",
+"c": "#7a5a20",
+"h": 6,
+"lit": true
+},
+{
+"x": [
+4,
+6.2
+],
+"k": "shop",
+"c": "#7a5a20",
+"h": 6,
+"lit": true
+},
+{
+"x": [
+7.4,
+9.6
+],
+"k": "shop",
+"c": "#7a5a20",
+"h": 6,
+"lit": true
+},
+{
+"x": [
+10.8,
+13.8
+],
+"k": "door",
+"w": 2.6,
+"h": 4.4,
+"c": "#6a501e",
+"arch": true
+},
+{
+"x": [
+14.8,
+17.2
+],
+"k": "shop",
+"c": "#7a5a20",
+"h": 6,
+"lit": true
+}
+],
+"sure": 0.4,
+"note": "corner building; trees hide upper floors"
+},
+"-3109,5781": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 4.8,
+"up": 5,
+"tall": 21,
+"x": [
+5,
+7.9,
+10.6,
+13.4,
+16
+],
+"win": [
+1.2,
+2.2
+],
+"last": [
+1.1,
+1.9
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"2": "run",
+"4": "run",
+"5": "each"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1,
+2,
+4
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+3,
+8
+],
+"k": "shop",
+"c": "#1c1a18",
+"h": 4
+},
+{
+"x": [
+9,
+12.6
+],
+"k": "shop",
+"c": "#1c1a18",
+"h": 4
+},
+{
+"x": [
+13.4,
+17
+],
+"k": "shop",
+"c": "#1c1a18",
+"h": 4
+}
+],
+"sure": 0.65,
+"note": "slate mansard with dormers above; awnings on lower two upper storeys"
+},
+"-3247,5799": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.65,
+"ground": 4.8,
+"up": 5,
+"tall": 21,
+"bays": 5,
+"win": [
+1.2,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"2": "run",
+"4": "run"
+},
+"rail": "scroll",
+"ledges": [
+1,
+2,
+4
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+1,
+3
+],
+"k": "door",
+"c": "#22201c"
+},
+{
+"x": [
+5,
+9
+],
+"k": "shop",
+"c": "#3a342c",
+"h": 3.6
+},
+{
+"x": [
+10,
+13
+],
+"k": "shop",
+"c": "#3a342c",
+"h": 3.6
+}
+],
+"sure": 0.4,
+"note": "same building as -3109,5781; trees hide the top"
+},
+"-3198,6610": {
+"wall": "render",
+"color": "#c9c4b6",
+"ground": 8,
+"up": 6,
+"bays": 4,
+"win": [
+2,
+2
+],
+"panes": 2,
+"frame": "white",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"sure": 0.4,
+"note": "modern pale block; ground behind a terrace pavilion"
+},
+"-3361,6532": {
+"wall": "render",
+"color": "#c9c4b6",
+"ground": 8,
+"up": 6,
+"bays": 7,
+"win": [
+1.9,
+2
+],
+"panes": 2,
+"frame": "white",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"sure": 0.3,
+"note": "glimpsed through trees; ground behind a terrace pavilion"
+},
+"-3098,6658": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 7,
+"up": 5,
+"bays": 3,
+"win": [
+1.5,
+2.3
+],
+"panes": 2,
+"frame": "white",
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+9.2
+],
+"k": "cafe",
+"c": "#1c1412",
+"awn": "#a0201a",
+"h": 4
+}
+],
+"sure": 0.3
+},
+"-3000,6647": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 7,
+"up": 5,
+"bays": 3,
+"win": [
+1.3,
+2.3
+],
+"panes": 2,
+"frame": "white",
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+7.1
+],
+"k": "cafe",
+"c": "#17150f",
+"n": "L'ALSACE",
+"ink": "#e0c060",
+"h": 4
+}
+],
+"sure": 0.3,
+"note": "trees and terrace pavilion"
+},
+"-2900,6858": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.7,
+"ground": 5.2,
+"up": 5,
+"bays": 8,
+"win": [
+1.2,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"2": "each",
+"3": "run",
+"5": "run"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+2,
+8
+],
+"k": "window",
+"w": 1.4,
+"h": 2.4,
+"y": 1.2
+},
+{
+"x": [
+9,
+14
+],
+"k": "shop",
+"c": "#d8cdb4",
+"n": "BNP PARIBAS",
+"ink": "#1c6a44",
+"h": 4
+},
+{
+"x": [
+18.5,
+20.4
+],
+"k": "door",
+"w": 1.6,
+"h": 3.2,
+"c": "#6a2420"
+}
+],
+"sure": 0.4,
+"note": "side street, one oblique photo"
+},
+"-2655,6871": {
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.55,
+"ground": 7,
+"up": 6,
+"bays": 3,
+"win": [
+1.3,
+2.3
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"ledges": [
+1
+],
+"cornice": "big",
+"sure": 0.3,
+"note": "seen above a terrace pavilion"
+},
+"-2266,6265": {
+"wall": "render",
+"color": "#cdc6b8",
+"ground": 6.5,
+"up": 6,
+"bays": 5,
+"win": [
+2.5,
+2.4
+],
+"panes": 1,
+"frame": "grey",
+"guards": false,
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.5,
+8
+],
+"k": "cafe",
+"c": "#141210",
+"n": "BOULANGERIE LOUISE",
+"ink": "#ffffff",
+"h": 5.6,
+"lit": true
+},
+{
+"x": [
+9,
+15
+],
+"k": "shop",
+"c": "#cfd4d4",
+"h": 5.6,
+"lit": true
+}
+],
+"sure": 0.55,
+"note": "modern stone-and-glass corner, angled upper front"
+},
+"-2273,7056": {
+"wall": "render",
+"color": "#d6cfc0",
+"ground": 7,
+"up": 4,
+"bays": 7,
+"win": [
+1.8,
+2.2
+],
+"panes": 1,
+"frame": "grey",
+"guards": false,
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0,
+5
+],
+"k": "shop",
+"c": "#3a2a1e",
+"h": 5
+},
+{
+"x": [
+5.6,
+10.6
+],
+"k": "shop",
+"c": "#e8e2d8",
+"n": "havaianas",
+"ink": "#c22a20",
+"font": "bold",
+"h": 5,
+"lit": true
+},
+{
+"x": [
+11.4,
+17.4
+],
+"k": "shop",
+"c": "#3a2a1e",
+"h": 5
+},
+{
+"x": [
+18,
+21.8
+],
+"k": "shop",
+"c": "#141210",
+"n": "RITUALS",
+"ink": "#ffffff",
+"h": 5,
+"lit": true
+}
+],
+"sure": 0.3,
+"note": "only the ground floor is really visible"
+},
+"-1891,6458": {
+"wall": "stone",
+"tone": 1.15,
+"warm": 0.5,
+"ground": 8,
+"up": 4,
+"bays": 13,
+"win": [
+1.4,
+2.4
+],
+"panes": 2,
+"frame": "white",
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.3,
+10
+],
+"k": "shop",
+"c": "#1b1b22",
+"n": "LEVI'S",
+"ink": "#ffffff",
+"font": "bold",
+"h": 7
+},
+{
+"x": [
+11,
+14.6
+],
+"k": "shop",
+"c": "#17171a",
+"h": 7
+},
+{
+"x": [
+16,
+23
+],
+"k": "shop",
+"c": "#141414",
+"n": "Calvin Klein",
+"ink": "#ffffff",
+"h": 6.4,
+"lit": true
+},
+{
+"x": [
+24.5,
+34.5
+],
+"k": "shop",
+"c": "#1b1b1d",
+"h": 6
+}
+],
+"sure": 0.35,
+"note": "trees hide upper floors"
+},
+"-1679,6561": {
+"wall": "render",
+"color": "#bfc9d0",
+"ground": 5.6,
+"up": 4,
+"tall": 19.5,
+"bays": 4,
+"win": [
+2.7,
+3.2
+],
+"panes": 1,
+"frame": "grey",
+"guards": false,
+"cornice": "none",
+"shops": [
+{
+"x": [
+0.2,
+11.5
+],
+"k": "shop",
+"c": "#1a1a1c",
+"n": "SALOMON",
+"ink": "#ffffff",
+"font": "bold",
+"h": 5.4
+}
+],
+"sure": 0.6,
+"note": "faceted glass front made of triangles"
+},
+"-1563,6617": {
+"wall": "stone",
+"tone": 0.9,
+"warm": 0.55,
+"ground": 4.8,
+"up": 4,
+"bays": 5,
+"win": [
+2.2,
+2.6
+],
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.4,
+4.6
+],
+"k": "shop",
+"c": "#2a2824",
+"h": 4
+},
+{
+"x": [
+5.2,
+10
+],
+"k": "shop",
+"c": "#3a3428",
+"n": "lululemon",
+"ink": "#ffffff",
+"h": 4.2
+},
+{
+"x": [
+10.6,
+14
+],
+"k": "shop",
+"c": "#2a2824",
+"h": 4
+}
+],
+"sure": 0.4
+},
+"-1436,6679": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.65,
+"ground": 6,
+"up": 3,
+"tall": 15.5,
+"x": [
+1.4,
+3.8,
+7.2,
+9.7,
+12.2
+],
+"win": [
+1.2,
+2.1
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run"
+},
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0,
+4.6
+],
+"k": "shop",
+"c": "#2a2a2a",
+"h": 5
+},
+{
+"x": [
+5.6,
+7.4
+],
+"k": "shop",
+"c": "#bcd0d4",
+"h": 5
+},
+{
+"x": [
+8,
+12
+],
+"k": "shop",
+"c": "#141416",
+"n": "Foot Locker",
+"ink": "#ffffff",
+"font": "bold",
+"h": 5
+},
+{
+"x": [
+12.4,
+14.1
+],
+"k": "shop",
+"c": "#bcd0d4",
+"h": 5
+}
+],
+"sure": 0.45,
+"note": "slate mansard with dormers starts near 15 m"
+},
+"-1442,7369": {
+"wall": "stone",
+"tone": 1.2,
+"warm": 0.15,
+"ground": 5.5,
+"up": 5,
+"bays": 8,
+"win": [
+1.3,
+2.3
+],
+"panes": 1,
+"frame": "dark",
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+1,
+3
+],
+"k": "window",
+"w": 1.4,
+"h": 1.4,
+"y": 2.4
+},
+{
+"x": [
+7,
+9
+],
+"k": "window",
+"w": 1.4,
+"h": 1.4,
+"y": 2.4
+},
+{
+"x": [
+17,
+19
+],
+"k": "door",
+"w": 1.8,
+"h": 3.6,
+"c": "#2a241c",
+"arch": true
+}
+],
+"sure": 0.4,
+"note": "pale cleaned stone, tinted windows with gilt guards; trees hide the top"
+},
+"-1388,7518": {
+"wall": "stone",
+"tone": 1.2,
+"warm": 0.15,
+"ground": 5.5,
+"up": 5,
+"bays": 8,
+"win": [
+1.3,
+2.3
+],
+"panes": 1,
+"frame": "dark",
+"ledges": [
+1
+],
+"cornice": "small",
+"sure": 0.25,
+"note": "same pale building as -1442,7369; photos blurred"
+},
+"-1561,7353": {
+"wall": "stone",
+"tone": 1.2,
+"warm": 0.15,
+"ground": 5.5,
+"up": 5,
+"bays": 3,
+"win": [
+1.3,
+2.3
+],
+"panes": 1,
+"frame": "dark",
+"ledges": [
+1
+],
+"cornice": "small",
+"sure": 0.3
+},
+"-1131,6796": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 6,
+"up": 4,
+"x": [
+1.4,
+4.3,
+7.2,
+11.6
+],
+"win": [
+1.3,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "each",
+"2": "run",
+"3": "each",
+"4": "run"
+},
+"rail": "scroll",
+"surround": true,
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0,
+9.4
+],
+"k": "roller",
+"c": "#9da1a2",
+"h": 5.2
+},
+{
+"x": [
+9.8,
+14
+],
+"k": "shop",
+"c": "#2a2a2a",
+"h": 5.4
+}
+],
+"sure": 0.5,
+"note": "right third is the modern glass building next door"
+},
+"-1041,6850": {
+"wall": "render",
+"color": "#cbc2b2",
+"ground": 5,
+"up": 5,
+"bays": 2,
+"win": [
+3.1,
+2.4
+],
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+6.8
+],
+"k": "shop",
+"c": "#2a2a2c",
+"h": 4.4
+}
+],
+"sure": 0.65,
+"note": "modern pale stone grid with glass"
+},
+"-994,6882": {
+"wall": "render",
+"color": "#cbc2b2",
+"ground": 5,
+"up": 5,
+"bays": 1,
+"win": [
+3.4,
+2.4
+],
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+4
+],
+"k": "shop",
+"c": "#2a2a2c",
+"h": 4.4
+}
+],
+"sure": 0.65
+},
+"-1833,7268": {
+"wall": "render",
+"color": "#d8d0bd",
+"ground": 10.5,
+"up": 5,
+"bays": 5,
+"win": [
+1.7,
+2.2
+],
+"panes": 2,
+"frame": "dark",
+"guards": false,
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.5,
+14.8
+],
+"k": "shop",
+"c": "#141416",
+"h": 9
+}
+],
+"sure": 0.4,
+"note": "cinema front with canopy and film posters"
+},
+"-940,6898": {
+"wall": "render",
+"color": "#cbc2b2",
+"ground": 5,
+"up": 5,
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"bays": 2,
+"win": [
+3.1,
+2.4
+],
+"shops": [
+{
+"x": [
+0.2,
+6.7
+],
+"k": "shop",
+"c": "#5a4632",
+"h": 4.4
+}
+],
+"sure": 0.65
+},
+"-893,6931": {
+"wall": "render",
+"color": "#cbc2b2",
+"ground": 5,
+"up": 5,
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"bays": 1,
+"win": [
+3.4,
+2.4
+],
+"shops": [
+{
+"x": [
+0.2,
+4.2
+],
+"k": "shop",
+"c": "#5a4632",
+"h": 4.4
+}
+],
+"sure": 0.65
+},
+"-839,6946": {
+"wall": "render",
+"color": "#cbc2b2",
+"ground": 5,
+"up": 5,
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"bays": 2,
+"win": [
+2.9,
+2.4
+],
+"shops": [
+{
+"x": [
+0.2,
+6.4
+],
+"k": "shop",
+"c": "#5a4632",
+"h": 4.4
+}
+],
+"sure": 0.65
+},
+"-793,6980": {
+"wall": "render",
+"color": "#cbc2b2",
+"ground": 5,
+"up": 5,
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"ledges": "all",
+"cornice": "small",
+"bays": 1,
+"win": [
+3.4,
+2.4
+],
+"shops": [
+{
+"x": [
+0.2,
+4.4
+],
+"k": "shop",
+"c": "#5a4632",
+"h": 4.4
+}
+],
+"sure": 0.55,
+"note": "right edge already shows the old stone mansion next door"
+},
+"-736,6995": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 6.5,
+"up": 3,
+"bays": 2,
+"win": [
+1.5,
+2.8
+],
+"last": [
+1.2,
+1.8
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run"
+},
+"rail": "scroll",
+"heads": {
+"1": "arch"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"channel": true,
+"shops": [
+{
+"x": [
+1,
+2.6
+],
+"k": "window",
+"w": 1.3,
+"h": 3.2,
+"y": 0.8
+},
+{
+"x": [
+4.2,
+5.8
+],
+"k": "window",
+"w": 1.3,
+"h": 3.2,
+"y": 0.8
+}
+],
+"sure": 0.45,
+"note": "photos show an old stone mansion, not a 1975 block",
+"tall": 17
+},
+"-592,7088": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 7,
+"up": 3,
+"win": [
+1.5,
+2.8
+],
+"last": [
+1.2,
+1.7
+],
+"panes": 2,
+"frame": "dark",
+"balcony": {
+"1": "run"
+},
+"rail": "scroll",
+"heads": {
+"1": "tri"
+},
+"surround": true,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"channel": true,
+"bays": 8,
+"shops": [
+{
+"x": [
+1.0,
+2.5
+],
+"k": "window",
+"w": 1.3,
+"h": 3.4,
+"y": 0.8
+},
+{
+"x": [
+4.38,
+5.88
+],
+"k": "window",
+"w": 1.3,
+"h": 3.4,
+"y": 0.8
+},
+{
+"x": [
+7.76,
+9.26
+],
+"k": "window",
+"w": 1.3,
+"h": 3.4,
+"y": 0.8
+},
+{
+"x": [
+11.14,
+12.64
+],
+"k": "window",
+"w": 1.3,
+"h": 3.4,
+"y": 0.8
+},
+{
+"x": [
+14.4,
+16.2
+],
+"k": "door",
+"w": 1.6,
+"h": 3.6,
+"c": "#3a4440"
+},
+{
+"x": [
+17.9,
+19.4
+],
+"k": "window",
+"w": 1.3,
+"h": 3.4,
+"y": 0.8
+},
+{
+"x": [
+21.28,
+22.78
+],
+"k": "window",
+"w": 1.3,
+"h": 3.4,
+"y": 0.8
+},
+{
+"x": [
+24.66,
+26.16
+],
+"k": "window",
+"w": 1.3,
+"h": 3.4,
+"y": 0.8
+}
+],
+"sure": 0.55
+},
+"-379,7099": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 7,
+"up": 3,
+"win": [
+1.5,
+2.8
+],
+"last": [
+1.2,
+1.7
+],
+"panes": 2,
+"frame": "dark",
+"balcony": {
+"1": "run"
+},
+"rail": "scroll",
+"heads": {
+"1": "tri"
+},
+"surround": true,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"channel": true,
+"bays": 3,
+"shops": [
+{
+"x": [
+0.6,
+2.2
+],
+"k": "window",
+"w": 1.3,
+"h": 3.4,
+"y": 0.8
+},
+{
+"x": [
+3.4,
+5.0
+],
+"k": "door",
+"w": 1.4,
+"h": 3.6,
+"c": "#3a4440"
+},
+{
+"x": [
+6.2,
+7.8
+],
+"k": "window",
+"w": 1.3,
+"h": 3.4,
+"y": 0.8
+}
+],
+"sure": 0.5,
+"note": "rounded corner with a slate dome"
+},
+"-1073,7654": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.65,
+"ground": 4.8,
+"up": 2,
+"tall": 13.8,
+"bays": 12,
+"win": [
+1.5,
+3
+],
+"panes": 3,
+"frame": "white",
+"heads": {
+"1": "arch",
+"2": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"guards": false,
+"shops": [
+{
+"x": [
+1.4,
+2.8
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+5.7,
+7.1
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+10.0,
+11.4
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+14.3,
+15.7
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+18.6,
+20.0
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+22.9,
+24.3
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+27.2,
+28.6
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+31.5,
+32.9
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+35.8,
+37.2
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+40.1,
+41.5
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+44.4,
+45.8
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+},
+{
+"x": [
+48.7,
+50.1
+],
+"k": "window",
+"w": 1.3,
+"h": 2.6,
+"y": 1.4
+}
+],
+"sure": 0.4,
+"note": "long mansion set back behind an iron railing"
+},
+"15149,16829": {
+"wall": "stone",
+"tone": 0.9,
+"warm": 0.65,
+"panes": 2,
+"frame": "grey",
+"guards": false,
+"surround": true,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"channel": true,
+"ground": 11,
+"up": 3,
+"bays": 1,
+"win": [
+1.9,
+3.4
+],
+"blind": [
+[
+2,
+1
+]
+],
+"balcony": {
+"1": "none"
+},
+"shops": [
+{
+"x": [
+2.9,
+5.1
+],
+"k": "window",
+"w": 2,
+"h": 5.2,
+"y": 3.8,
+"bars": false
+}
+],
+"sure": 0.6,
+"note": "Louvre; very tall storeys, ground window is round-arched"
+},
+"15512,16915": {
+"wall": "stone",
+"tone": 0.9,
+"warm": 0.65,
+"panes": 2,
+"frame": "grey",
+"guards": false,
+"surround": true,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"channel": true,
+"ground": 11.4,
+"mezz": 13,
+"shopTop": 6.6,
+"up": 2,
+"x": [
+2,
+7.4,
+12.9,
+18.4,
+23.9,
+29.3,
+34.8,
+40.3,
+45.6,
+50.9,
+56.3,
+61.7,
+67
+],
+"win": [
+1.6,
+3
+],
+"heads": {
+"1": "tri"
+},
+"blind": [
+[
+2,
+1
+],
+[
+2,
+2
+],
+[
+2,
+3
+],
+[
+2,
+4
+],
+[
+2,
+5
+],
+[
+2,
+6
+],
+[
+2,
+7
+],
+[
+2,
+8
+],
+[
+2,
+9
+],
+[
+2,
+10
+],
+[
+2,
+11
+],
+[
+2,
+12
+],
+[
+2,
+13
+]
+],
+"shops": [
+{
+"x": [
+1.3,
+2.7
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+6.7,
+8.1
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+12.2,
+13.6
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+17.7,
+19.1
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+23.2,
+24.6
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+28.6,
+30.0
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+34.1,
+35.5
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+39.6,
+41.0
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+44.9,
+46.3
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+50.2,
+51.6
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+55.6,
+57.0
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+61.0,
+62.4
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+66.3,
+67.7
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+}
+],
+"sure": 0.7,
+"tall": 20,
+"note": "Louvre; pediments and crested roof above the main windows"
+},
+"16302,17195": {
+"wall": "stone",
+"tone": 0.9,
+"warm": 0.65,
+"panes": 2,
+"frame": "grey",
+"guards": false,
+"surround": true,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"channel": true,
+"ground": 11.4,
+"mezz": 13,
+"shopTop": 6.6,
+"up": 2,
+"x": [
+2,
+7.4,
+12.9,
+18.4,
+23.9,
+29.3,
+34.8,
+40.3,
+45.6,
+50.9,
+56.3,
+61.7,
+67
+],
+"win": [
+1.6,
+3
+],
+"heads": {
+"1": "tri"
+},
+"blind": [
+[
+2,
+1
+],
+[
+2,
+2
+],
+[
+2,
+3
+],
+[
+2,
+4
+],
+[
+2,
+5
+],
+[
+2,
+6
+],
+[
+2,
+7
+],
+[
+2,
+8
+],
+[
+2,
+9
+],
+[
+2,
+10
+],
+[
+2,
+11
+],
+[
+2,
+12
+],
+[
+2,
+13
+]
+],
+"shops": [
+{
+"x": [
+1.3,
+2.7
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+6.7,
+8.1
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+12.2,
+13.6
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+17.7,
+19.1
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+23.2,
+24.6
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+28.6,
+30.0
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+34.1,
+35.5
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+39.6,
+41.0
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+44.9,
+46.3
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+50.2,
+51.6
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+55.6,
+57.0
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+61.0,
+62.4
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+},
+{
+"x": [
+66.3,
+67.7
+],
+"k": "window",
+"w": 1.3,
+"h": 2.4,
+"y": 3.6
+}
+],
+"sure": 0.7,
+"tall": 20.4,
+"note": "Louvre; same design as 15512,16915"
+},
+"15903,17064": {
+"wall": "stone",
+"tone": 0.9,
+"warm": 0.65,
+"panes": 2,
+"frame": "grey",
+"guards": false,
+"surround": true,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"channel": true,
+"ground": 13.4,
+"up": 2,
+"bays": 1,
+"win": [
+2,
+3.7
+],
+"blind": [
+[
+2,
+1
+]
+],
+"balcony": {
+"1": "run"
+},
+"shops": [
+{
+"x": [
+2.1,
+6.5
+],
+"k": "gate",
+"w": 4,
+"h": 7,
+"c": "#1a1612",
+"arch": true
+}
+],
+"sure": 0.6,
+"note": "Louvre gate with lions, carved pediment above the eaves"
+},
+"16767,17367": {
+"wall": "stone",
+"tone": 0.9,
+"warm": 0.65,
+"panes": 2,
+"frame": "grey",
+"guards": false,
+"surround": true,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"channel": false,
+"ground": 12.2,
+"up": 3,
+"tall": 25.9,
+"x": [
+4.2,
+9.1,
+13.9,
+18.8,
+23.8
+],
+"win": [
+1.8,
+4
+],
+"last": [
+1.6,
+3
+],
+"blind": [
+[
+1,
+1
+],
+[
+1,
+3
+],
+[
+1,
+5
+],
+[
+2,
+1
+],
+[
+2,
+2
+],
+[
+2,
+3
+],
+[
+2,
+4
+],
+[
+2,
+5
+]
+],
+"shops": [
+{
+"x": [
+3.1,
+5.3
+],
+"k": "window",
+"w": 2,
+"h": 5.6,
+"y": 3.8,
+"bars": true
+},
+{
+"x": [
+8.0,
+10.2
+],
+"k": "window",
+"w": 2,
+"h": 5.6,
+"y": 3.8,
+"bars": true
+},
+{
+"x": [
+12.8,
+15.0
+],
+"k": "window",
+"w": 2,
+"h": 5.6,
+"y": 3.8,
+"bars": true
+},
+{
+"x": [
+17.7,
+19.9
+],
+"k": "window",
+"w": 2,
+"h": 5.6,
+"y": 3.8,
+"bars": true
+},
+{
+"x": [
+22.7,
+24.9
+],
+"k": "window",
+"w": 2,
+"h": 5.6,
+"y": 3.8,
+"bars": true
+}
+],
+"sure": 0.75,
+"note": "Louvre; ground windows round-arched, statues in niches between first-floor windows"
+},
+"18488,14163": {
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.4,
+"ground": 7.3,
+"up": 3,
+"mezz": 3,
+"shopTop": 4.2,
+"x": [
+2.9,
+6.1,
+9.2
+],
+"win": [
+1.4,
+2.7
+],
+"last": [
+1.2,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run",
+"3": "run"
+},
+"heads": {
+"1": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0,
+5.4
+],
+"k": "cafe",
+"c": "#3a1418",
+"n": "RUC",
+"ink": "#f0d8a0",
+"awn": "#8c1c2c",
+"h": 3.6
+},
+{
+"x": [
+5.6,
+8.2
+],
+"k": "shop",
+"c": "#5a1620",
+"n": "Häagen-Dazs",
+"ink": "#ffffff",
+"font": "serif",
+"h": 4
+},
+{
+"x": [
+8.4,
+11
+],
+"k": "shop",
+"c": "#5a1620",
+"n": "Häagen-Dazs",
+"ink": "#ffffff",
+"font": "serif",
+"h": 4
+}
+],
+"sure": 0.9,
+"note": "third balcony and dormers in the zinc roof above"
+},
+"18366,14072": {
+"wall": "stone",
+"tone": 1,
+"warm": 0.55,
+"ground": 8.2,
+"up": 3,
+"mezz": 7,
+"shopTop": 5,
+"x": [
+1.2,
+4.1,
+6.7,
+9.4,
+12.1,
+14.8,
+17.6
+],
+"win": [
+1.2,
+2.5
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": [
+2,
+3
+],
+"3": "run"
+},
+"heads": {
+"1": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+2.4,
+7.4
+],
+"k": "shop",
+"c": "#8a9aa4",
+"h": 4.4
+},
+{
+"x": [
+8.7,
+10.2
+],
+"k": "door",
+"w": 1.4,
+"h": 3.8,
+"c": "#8a8478",
+"arch": true
+},
+{
+"x": [
+11,
+15.8
+],
+"k": "shop",
+"c": "#a05a42",
+"h": 4.4
+},
+{
+"x": [
+16.6,
+18.4
+],
+"k": "door",
+"w": 1.3,
+"h": 3.2,
+"c": "#6a665e"
+}
+],
+"sure": 0.85,
+"note": "painted hoardings in the ground floor windows"
+},
+"-8472,3275": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 8.6,
+"up": 3,
+"tall": 20,
+"win": [
+1.1,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"1": "run",
+"2": "each",
+"3": "run"
+},
+"rail": "scroll",
+"heads": {
+"1": "tri"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"sure": 0.7,
+"x": [
+2.0,
+5.5
+],
+"shops": [
+{
+"x": [
+1.1,
+6.5
+],
+"k": "roller",
+"c": "#1c1d20",
+"h": 6.4
+}
+],
+"note": "the cafe that stood here had gone by July 2025 (Panoramax 8ab57136); the opening was boarded up"
+}
+}

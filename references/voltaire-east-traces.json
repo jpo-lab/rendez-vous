@@ -1,0 +1,98 @@
+[
+  {
+    "id": "27617-7",
+    "checked": false,
+    "street": "",
+    "no": "",
+    "picture": "78170",
+    "control": [],
+    "checks": [],
+    "feature": "",
+    "level": 10,
+    "axes": [],
+    "rows": [],
+    "ground": [],
+    "roof": [],
+    "detail": "",
+    "gaps": "",
+    "observations": {
+      "38065": "",
+      "78170": "",
+      "3c5f7": "",
+      "b8720": "",
+      "eadd0": ""
+    }
+  },
+  {
+    "id": "27616-21",
+    "checked": false,
+    "street": "",
+    "no": "",
+    "picture": "38065",
+    "control": [],
+    "checks": [],
+    "feature": "",
+    "level": 10,
+    "axes": [],
+    "rows": [],
+    "ground": [],
+    "roof": [],
+    "detail": "",
+    "gaps": "",
+    "observations": {
+      "38065": "",
+      "78170": "",
+      "a5643": "",
+      "fd5a5": "",
+      "6e5d2": ""
+    }
+  },
+  {
+    "id": "26869-19",
+    "checked": false,
+    "street": "",
+    "no": "",
+    "picture": "6e5d2",
+    "control": [],
+    "checks": [],
+    "feature": "",
+    "level": 10,
+    "axes": [],
+    "rows": [],
+    "ground": [],
+    "roof": [],
+    "detail": "",
+    "gaps": "",
+    "observations": {
+      "38065": "",
+      "6e5d2": "",
+      "fd5a5": "",
+      "dd002": "",
+      "2710e": ""
+    }
+  },
+  {
+    "id": "26878-9",
+    "checked": false,
+    "street": "",
+    "no": "",
+    "picture": "c5400",
+    "control": [],
+    "checks": [],
+    "feature": "",
+    "level": 10,
+    "axes": [],
+    "rows": [],
+    "ground": [],
+    "roof": [],
+    "detail": "",
+    "gaps": "",
+    "observations": {
+      "c5400": "",
+      "67c0b": "",
+      "d7171": "",
+      "6e5d2": "",
+      "1ca02": ""
+    }
+  }
+]

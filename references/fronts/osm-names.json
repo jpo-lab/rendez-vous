@@ -1,0 +1,12330 @@
+{
+"19252,12937": [
+[
+"Kodawari Ramen (Tsukiji)",
+"restaurant",
+5.1,
+1.6,
+"12",
+"Rue de Richelieu"
+],
+[
+"Hôtel Montpensier",
+"hotel",
+8.1,
+1.6,
+"",
+""
+]
+],
+"16217,7495": [
+[
+"Harry's Bar",
+"bar",
+1.9,
+2.3,
+"",
+""
+],
+[
+"Earth’K",
+"bar",
+13.2,
+3.2,
+"",
+""
+]
+],
+"21884,-11645": [
+[
+"Espace Dali",
+"museum",
+18.4,
+3.8,
+"11",
+"Rue Poulbot"
+]
+],
+"22029,-12166": [
+[
+"Snack La Pétaudière",
+"fast_food",
+6.7,
+0.8,
+"7",
+"Rue Norvins"
+],
+[
+"La Pétaudière",
+"restaurant",
+11.0,
+2.2,
+"7",
+"Rue Norvins"
+]
+],
+"16895,-11691": [
+[
+"Terrass'' Hôtel",
+"restaurant",
+2.4,
+3.0,
+"",
+""
+],
+[
+"Terrass'' Hôtel",
+"hotel",
+15.0,
+7.1,
+"12-14",
+"Rue Joseph de Maistre"
+],
+[
+"Terrass''",
+"restaurant",
+29.1,
+6.6,
+"",
+""
+]
+],
+"16321,6622": [
+[
+"Tamaris",
+"shoes",
+-4.1,
+3.9,
+"",
+""
+]
+],
+"-7055,2947": [
+[
+"Hôtel Balzac",
+"hotel",
+10.4,
+6.5,
+"",
+""
+],
+[
+"Pierre Gagnaire",
+"restaurant",
+11.2,
+3.0,
+"",
+""
+]
+],
+"479,6908": [
+[
+"Kokohana",
+"restaurant",
+8.5,
+3.6,
+"",
+""
+]
+],
+"-4720,4215": [
+[
+"Hôtel Lancaster",
+"hotel",
+8.3,
+3.3,
+"",
+""
+],
+[
+"La Table du Lancaster",
+"restaurant",
+8.9,
+7.1,
+"",
+""
+]
+],
+"17298,7907": [
+[
+"Crédit Agricole",
+"bank",
+5.8,
+3.9,
+"",
+""
+]
+],
+"17344,7711": [
+[
+"Hôtel États-Unis Opéra",
+"hotel",
+7.5,
+2.8,
+"",
+""
+]
+],
+"17408,7633": [
+[
+"Hôtel L'Horset Opéra",
+"hotel",
+7.0,
+8.8,
+"",
+""
+]
+],
+"23001,16748": [
+[
+"",
+"parking",
+-10.9,
+0.8,
+"",
+""
+]
+],
+"17281,-9741": [
+[
+"Nicolas",
+"alcohol",
+2.2,
+1.9,
+"",
+""
+],
+[
+"Urban bakery",
+"bakery",
+11.3,
+1.9,
+"13",
+"Rue Lepic"
+],
+[
+"Café des 2 Moulins",
+"cafe",
+26.8,
+4.1,
+"",
+""
+]
+],
+"17597,-11324": [
+[
+"Les Fines Lames",
+"restaurant",
+1.3,
+7.1,
+"",
+""
+],
+[
+"Le Basilic",
+"restaurant",
+17.8,
+1.8,
+"",
+""
+]
+],
+"16813,10569": [
+[
+"Foujita",
+"restaurant",
+-3.6,
+2.9,
+"",
+""
+]
+],
+"19046,-15128": [
+[
+"Le Cépage Montmartrois",
+"cafe",
+3.3,
+4.5,
+"",
+"Rue Caulaincourt"
+]
+],
+"-3701,5580": [
+[
+"Sephora",
+"cosmetics",
+9.0,
+3.4,
+"72",
+"Avenue des Champs-Élysées"
+]
+],
+"18228,13969": [
+[
+"Benihana",
+"restaurant",
+3.8,
+4.6,
+"",
+""
+],
+[
+"Bonchon",
+"fast_food",
+11.6,
+4.9,
+"",
+""
+]
+],
+"20255,-5918": [
+[
+"Le Bout",
+"theatre",
+2.6,
+2.2,
+"",
+""
+]
+],
+"16575,-498": [
+[
+"Société Générale",
+"bank",
+1.3,
+2.8,
+"",
+""
+]
+],
+"16359,621": [
+[
+"Crédit Mutuel",
+"bank",
+25.4,
+4.2,
+"",
+""
+]
+],
+"17418,-3784": [
+[
+"BRU Paris",
+"restaurant",
+5.9,
+1.5,
+"28",
+"Rue Jean-Baptiste Pigalle"
+],
+[
+"Mini Market",
+"convenience",
+11.1,
+3.2,
+"",
+""
+]
+],
+"16422,-2487": [
+[
+"Franprix",
+"convenience",
+7.9,
+-0.1,
+"8",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"23404,17420": [
+[
+"Fram",
+"travel_agency",
+6.8,
+2.9,
+"",
+""
+],
+[
+"O'blé",
+"restaurant",
+12.1,
+2.9,
+"",
+""
+]
+],
+"18488,14163": [
+[
+"Café Ruc",
+"cafe",
+-4.2,
+7.7,
+"",
+""
+],
+[
+"Häagen-Dazs",
+"ice_cream",
+7.3,
+4.9,
+"",
+""
+]
+],
+"21371,15748": [
+[
+"Le Louvre Parking",
+"parking",
+39.9,
+9.3,
+"",
+""
+],
+[
+"Q-Park Louvre Saint Honoré",
+"parking",
+43.8,
+9.3,
+"",
+""
+]
+],
+"18174,9792": [
+[
+"Hakata Choten",
+"restaurant",
+2.7,
+2.9,
+"",
+""
+],
+[
+"The alley",
+"cafe",
+7.6,
+2.7,
+"",
+""
+],
+[
+"Tsujiri",
+"tea",
+9.2,
+2.7,
+"",
+""
+]
+],
+"17762,13308": [
+[
+"Buckwheat",
+"restaurant",
+1.2,
+3.9,
+"",
+""
+],
+[
+"Hôtel Normandy",
+"hotel",
+7.1,
+7.3,
+"",
+""
+],
+[
+"75cl",
+"wine",
+12.0,
+2.3,
+"",
+""
+]
+],
+"17572,11052": [
+[
+"Le Royal Opéra",
+"restaurant",
+6.9,
+5.2,
+"",
+""
+]
+],
+"18322,11916": [
+[
+"Grand Audition",
+"hearing_aids",
+2.8,
+3.1,
+"",
+""
+],
+[
+"Copy-Top",
+"copyshop",
+11.1,
+9.7,
+"",
+""
+]
+],
+"18585,10748": [
+[
+"Go-Oun",
+"restaurant",
+5.1,
+1.6,
+"14",
+"rue Thérèse"
+],
+[
+"Sapporo",
+"restaurant",
+13.8,
+3.3,
+"",
+""
+]
+],
+"18311,10297": [
+[
+"Ryo",
+"restaurant",
+43.4,
+2.1,
+"7",
+"Rue des Moulins"
+],
+[
+"Riz Thaï",
+"restaurant",
+49.7,
+2.4,
+"7",
+"Rue des Moulins"
+]
+],
+"18022,9863": [
+[
+"Kintaro Café",
+"cafe",
+3.3,
+3.0,
+"57",
+"Rue des Petits Champs"
+],
+[
+"Chorok",
+"cafe",
+18.8,
+3.0,
+"",
+""
+]
+],
+"17453,10861": [
+[
+"Takumi Pâtisserie - Opéra",
+"bakery",
+9.1,
+0.5,
+"29",
+"Rue des Pyramides"
+]
+],
+"16534,9522": [
+[
+"Capri",
+"restaurant",
+-8.3,
+2.1,
+"42",
+"Place du Marché Saint-Honoré"
+],
+[
+"Big Fernand",
+"fast_food",
+5.9,
+3.1,
+"",
+""
+]
+],
+"17940,9584": [
+[
+"Kioko",
+"convenience",
+2.2,
+1.2,
+"46",
+"Rue des Petits Champs"
+],
+[
+"Le Ventadour",
+"cafe",
+14.1,
+1.7,
+"",
+""
+]
+],
+"17486,7975": [
+[
+"Le Pastel",
+"restaurant",
+5.2,
+4.3,
+"41",
+"Saint-Augustin"
+]
+],
+"18024,7877": [
+[
+"Le Gaillon",
+"bar",
+4.6,
+6.0,
+"",
+""
+]
+],
+"17753,7685": [
+[
+"La Fontaine Gaillon",
+"restaurant",
+11.1,
+7.3,
+"",
+""
+]
+],
+"17392,5861": [
+[
+"Hippopotamus",
+"restaurant",
+-7.4,
+1.6,
+"",
+""
+]
+],
+"16097,6895": [
+[
+"Repetto",
+"shoes",
+5.7,
+1.9,
+"",
+""
+]
+],
+"17545,7464": [
+[
+"Hôtel France d'Antin",
+"hotel",
+8.8,
+2.7,
+"",
+""
+]
+],
+"16481,7667": [
+[
+"Café du Cadran",
+"cafe",
+3.6,
+2.7,
+"1",
+"Rue Daunou"
+],
+[
+"Choiseul Opéra",
+"hotel",
+9.3,
+2.3,
+"",
+""
+],
+[
+"Opera Food",
+"fast_food",
+20.0,
+3.6,
+"",
+""
+]
+],
+"17629,7487": [
+[
+"Hôtel France d'Antin",
+"hotel",
+7.2,
+-0.2,
+"",
+""
+]
+],
+"16464,-8270": [
+[
+"Five Guys",
+"fast_food",
+3.1,
+4.6,
+"3",
+"Place Blanche"
+]
+],
+"18495,-4901": [
+[
+"Le Chaptal",
+"bar",
+2.8,
+1.8,
+"64",
+"Rue Notre-Dame-de-Lorette"
+],
+[
+"Cyprien",
+"bakery",
+9.5,
+1.3,
+"64",
+"Rue Notre-Dame-de-Lorette"
+]
+],
+"18242,-5068": [
+[
+"Pharmacie des Théâtres",
+"pharmacy",
+1.9,
+1.0,
+"",
+""
+]
+],
+"18898,13390": [
+[
+"Pharmacie du Théâtre Français",
+"pharmacy",
+1.7,
+4.0,
+"",
+""
+],
+[
+"Café Kitsune",
+"cafe",
+10.1,
+2.9,
+"",
+""
+]
+],
+"17162,-9565": [
+[
+"Boutique Moulin Rouge",
+"gift",
+2.7,
+4.8,
+"",
+""
+],
+[
+"Pharmacie Générale",
+"pharmacy",
+6.7,
+5.3,
+"11",
+"Rue Lepic"
+]
+],
+"20205,-6616": [
+[
+"Pharmacie Internationale",
+"pharmacy",
+2.9,
+3.1,
+"5",
+""
+]
+],
+"978,6864": [
+[
+"Hayari Couture",
+"clothes",
+-7.8,
+1.8,
+"",
+""
+],
+[
+"Le Berkeley",
+"restaurant",
+23.2,
+-0.6,
+"",
+""
+]
+],
+"13639,-8634": [
+[
+"Indiana Café",
+"restaurant",
+2.5,
+2.9,
+"79",
+"Boulevard de Clichy"
+],
+[
+"Hôtel Alizé Montmartre",
+"hotel",
+5.1,
+6.9,
+"",
+""
+],
+[
+"Five Guys",
+"fast_food",
+14.9,
+2.2,
+"81",
+"Boulevard de Clichy"
+]
+],
+"-1252,6797": [
+[
+"Unisex",
+"cafe",
+9.0,
+4.5,
+"",
+""
+]
+],
+"-1687,6151": [
+[
+"Hôtel du Colisée",
+"hotel",
+7.8,
+4.4,
+"",
+""
+]
+],
+"-2266,6265": [
+[
+"Mun",
+"restaurant",
+-9.9,
+3.5,
+"",
+""
+],
+[
+"Lancôme",
+"perfumery",
+-3.6,
+3.5,
+"",
+""
+],
+[
+"Lacoste",
+"clothes",
+12.9,
+4.9,
+"50",
+"Avenue des Champs-Élysées"
+]
+],
+"-8454,4767": [
+[
+"Château des Fleurs",
+"hotel",
+7.6,
+8.0,
+"19",
+"Rue Vernet"
+]
+],
+"-5024,6090": [
+[
+"Le Lincoln",
+"cinema",
+5.2,
+2.7,
+"",
+""
+],
+[
+"Le Cottage Elysée",
+"bar",
+17.0,
+3.2,
+"",
+""
+]
+],
+"-6080,6069": [
+[
+"Point Plume",
+"stationery",
+-3.2,
+8.0,
+"",
+""
+],
+[
+"La Maison du Caviar",
+"restaurant",
+4.2,
+2.9,
+"",
+""
+]
+],
+"-3109,5781": [
+[
+"Pharmacie Anglaise des Champs-Élysées",
+"pharmacy",
+12.9,
+3.5,
+"",
+""
+]
+],
+"-6024,4129": [
+[
+"Restaurant Yang",
+"restaurant",
+-3.3,
+5.7,
+"",
+""
+]
+],
+"-6370,4290": [
+[
+"Apple Store",
+"electronics",
+1.8,
+4.7,
+"114",
+"Avenue des Champs-Élysées"
+]
+],
+"-5144,4565": [
+[
+"Fédération Nationale des Travaux Publics",
+"association",
+2.9,
+2.4,
+"",
+""
+]
+],
+"-4951,4374": [
+[
+"Class'croute",
+"fast_food",
+2.7,
+6.9,
+"",
+""
+],
+[
+"Titty Twister",
+"bar",
+8.6,
+1.4,
+"",
+""
+],
+[
+"Gypsi Motel",
+"restaurant",
+16.6,
+-0.3,
+"",
+""
+],
+[
+"Hôtel Warwick",
+"hotel",
+26.2,
+2.3,
+"",
+""
+]
+],
+"-9223,2917": [
+[
+"Cartier",
+"jewelry",
+6.5,
+3.6,
+"",
+""
+]
+],
+"-8043,3481": [
+[
+"Flora Danica",
+"restaurant",
+-5.0,
+3.4,
+"142",
+"Avenue des Champs-Élysées"
+],
+[
+"McDonald's",
+"fast_food",
+11.5,
+7.0,
+"",
+""
+]
+],
+"-4259,6839": [
+[
+"Au Bureau",
+"restaurant",
+18.4,
+2.6,
+"",
+""
+]
+],
+"-7871,3564": [
+[
+"GrandOptical",
+"optician",
+11.4,
+0.7,
+"",
+""
+]
+],
+"-6905,4035": [
+[
+"JD Sports",
+"sports",
+7.6,
+1.4,
+"",
+""
+]
+],
+"-1436,6679": [
+[
+"Foot Locker",
+"shoes",
+6.4,
+4.0,
+"",
+""
+]
+],
+"-1891,6458": [
+[
+"Levi's",
+"clothes",
+5.7,
+4.2,
+"",
+""
+],
+[
+"Calvin Klein",
+"clothes",
+28.5,
+4.2,
+"",
+""
+]
+],
+"-3198,6610": [
+[
+"Five Guys",
+"fast_food",
+9.0,
+4.0,
+"",
+""
+]
+],
+"-4856,5822": [
+[
+"Canada Goose",
+"clothes",
+1.4,
+2.6,
+"73",
+"Avenue des Champs-Élysées"
+]
+],
+"-3098,6658": [
+[
+"L'Alsace",
+"restaurant",
+-1.4,
+4.6,
+"",
+""
+]
+],
+"18977,-4324": [
+[
+"Addis Abeba",
+"restaurant",
+2.9,
+3.8,
+"",
+""
+],
+[
+"Atelier Mala",
+"restaurant",
+9.8,
+3.3,
+"",
+""
+]
+],
+"19217,-4023": [
+[
+"Magnà",
+"restaurant",
+7.6,
+3.5,
+"48",
+"Rue Notre-Dame-de-Lorette"
+],
+[
+"Gili-Gili",
+"restaurant",
+9.2,
+3.4,
+"48",
+"Rue Notre-Dame-de-Lorette"
+],
+[
+"Gili-Gili",
+"fast_food",
+12.3,
+1.4,
+"48",
+"Rue Notre-Dame de Lorette"
+],
+[
+"Hôtel George",
+"hotel",
+21.9,
+6.5,
+"",
+""
+]
+],
+"-12507,3259": [
+[
+"L'Aventure",
+"restaurant",
+3.3,
+3.6,
+"",
+""
+]
+],
+"-13616,1678": [
+[
+"Bagel way",
+"fast_food",
+9.7,
+10.4,
+"",
+""
+],
+[
+"Le petit champ",
+"restaurant",
+13.4,
+2.9,
+"",
+""
+]
+],
+"-23826,5550": [
+[
+"Ambassade de Macédoine du Nord",
+"diplomatic",
+2.9,
+2.8,
+"",
+""
+],
+[
+"Ambassade du Monténégro",
+"diplomatic",
+9.0,
+4.1,
+"",
+""
+],
+[
+"Franprix",
+"convenience",
+16.1,
+0.8,
+"9",
+"Rue de la Faisanderie"
+]
+],
+"21655,-12200": [
+[
+"Montmartre Souvenirs",
+"gift",
+1.9,
+2.2,
+"",
+""
+]
+],
+"-8218,4193": [
+[
+"Unicredito SPA",
+"financial",
+21.3,
+5.0,
+"",
+""
+],
+[
+"Services consulaires de Chine",
+"diplomatic",
+25.7,
+2.1,
+"",
+""
+]
+],
+"17509,4582": [
+[
+"Doriimu",
+"cafe",
+5.0,
+3.9,
+"",
+""
+]
+],
+"17672,5136": [
+[
+"BCP",
+"bank",
+9.9,
+5.1,
+"",
+""
+],
+[
+"Q-Park Meyerbeer Opéra",
+"parking",
+11.3,
+-2.5,
+"",
+""
+],
+[
+"Holland Bikes",
+"bicycle",
+34.2,
+-1.0,
+"",
+"Accès Parking Opéra Meyerbeer"
+],
+[
+"Boggi",
+"clothes",
+50.3,
+10.7,
+"38",
+"Boulevard des Italiens"
+]
+],
+"17799,-4393": [
+[
+"",
+"restaurant",
+5.8,
+0.5,
+"",
+""
+],
+[
+"Kuna naan paris",
+"restaurant",
+6.4,
+0.1,
+"39",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"17992,-5585": [
+[
+"La Noche",
+"bar",
+4.4,
+2.3,
+"7",
+"Rue Pierre Fontaine"
+],
+[
+"Burger and Juice",
+"fast_food",
+7.6,
+2.2,
+"",
+""
+],
+[
+"Fontaine food",
+"fast_food",
+13.2,
+2.6,
+"",
+""
+]
+],
+"17551,-7991": [
+[
+"Green Farmer's",
+"fast_food",
+3.6,
+2.4,
+"49",
+"Boulevard de Clichy"
+],
+[
+"Les Petites Flèches",
+"bar",
+15.5,
+3.0,
+"49",
+"Boulevard de Clichy"
+]
+],
+"18107,-3580": [
+[
+"Pharmacie Pecker",
+"pharmacy",
+7.5,
+3.1,
+"",
+""
+]
+],
+"20098,-6005": [
+[
+"Le Lipstick",
+"bar",
+3.7,
+3.2,
+"5",
+"Rue Frochot"
+],
+[
+"Sex Shop",
+"erotic",
+11.1,
+3.3,
+"5",
+"Rue Frochot"
+]
+],
+"18835,-4315": [
+[
+"Maison Nordik",
+"furniture",
+-10.3,
+3.7,
+"",
+""
+],
+[
+"Maison Nordik",
+"furniture",
+-5.2,
+2.0,
+"49",
+"Rue Notre-Dame-de-Lorette"
+],
+[
+"Sushi Caly",
+"restaurant",
+0.5,
+2.9,
+"",
+""
+],
+[
+"BALDORIA Pizzas - Lorette",
+"restaurant",
+5.0,
+3.8,
+"51",
+"Rue Notre-Dame-de-Lorette"
+]
+],
+"21561,-6541": [
+[
+"Au Rendez-Vous des Artistes",
+"restaurant",
+-2.8,
+4.1,
+"",
+""
+],
+[
+"Star's Music",
+"musical_instrument",
+9.4,
+1.8,
+"",
+""
+]
+],
+"16590,-8910": [
+[
+"La boutique du Moulin Rouge",
+"gift",
+5.6,
+2.9,
+"82",
+"Boulevard de Clichy"
+]
+],
+"572,7135": [
+[
+"Polène",
+"bag",
+1.0,
+5.5,
+"",
+""
+]
+],
+"16223,-8438": [
+[
+"Starbucks",
+"cafe",
+-0.7,
+4.2,
+"",
+""
+]
+],
+"17132,-11423": [
+[
+"Cacio e Pepe",
+"restaurant",
+9.6,
+1.6,
+"15",
+"Rue Joseph de Maistre"
+]
+],
+"20023,-12886": [
+[
+"Théâtre Lepic",
+"theatre",
+3.6,
+1.9,
+"1",
+"Avenue Junot"
+]
+],
+"16971,-7795": [
+[
+"Comédie de Paris",
+"theatre",
+13.2,
+3.7,
+"42",
+"Rue Pierre Fontaine"
+]
+],
+"19362,-7641": [
+[
+"Théâtre de Dix Heures",
+"theatre",
+12.7,
+2.0,
+"",
+""
+]
+],
+"18140,-5540": [
+[
+"Théâtre Fontaine",
+"theatre",
+5.9,
+8.1,
+"",
+""
+],
+[
+"",
+"fast_food",
+8.8,
+3.3,
+"",
+""
+],
+[
+"MT Brothers",
+"convenience",
+10.5,
+4.6,
+"",
+""
+]
+],
+"-7402,3365": [
+[
+"Le Balzac",
+"cinema",
+1.8,
+7.7,
+"1",
+"Rue Balzac"
+]
+],
+"20847,-14795": [
+[
+"L'Attrape-Cœurs",
+"books",
+24.9,
+5.4,
+"",
+""
+]
+],
+"-5379,4745": [
+[
+"Tiffany & Company",
+"jewelry",
+0.9,
+2.8,
+"100",
+"Avenue des Champs-Élysées"
+]
+],
+"18328,10760": [
+[
+"Gyoza Hohei",
+"restaurant",
+-6.5,
+2.6,
+"",
+""
+]
+],
+"18474,11365": [
+[
+"Laï-laï Ken",
+"restaurant",
+6.9,
+2.9,
+"",
+""
+],
+[
+"やすべえ",
+"restaurant",
+22.6,
+4.8,
+"",
+""
+]
+],
+"18488,11806": [
+[
+"K-mart",
+"supermarket",
+2.2,
+1.9,
+"",
+""
+]
+],
+"16589,-954": [
+[
+"Société Générale",
+"bank",
+2.2,
+3.5,
+"",
+""
+],
+[
+"Chez Agnès",
+"fast_food",
+11.4,
+0.5,
+"",
+"Rue Saint-Lazare"
+],
+[
+"La Cantine",
+"fast_food",
+16.7,
+1.1,
+"66",
+"Rue Saint-Lazare"
+],
+[
+"Canting",
+"fast_food",
+19.6,
+0.7,
+"64",
+"Rue Saint-Lazare"
+]
+],
+"17228,-910": [
+[
+"Hôtel Langlois",
+"hotel",
+-4.3,
+2.5,
+"63",
+"Rue Saint-Lazare"
+]
+],
+"16794,-1010": [
+[
+"Jean-Claude Biguine",
+"hairdresser",
+4.6,
+1.7,
+"",
+""
+],
+[
+"La Cornaline",
+"books",
+14.2,
+2.2,
+"62",
+"Rue Saint-Lazare"
+]
+],
+"17043,-1028": [
+[
+"Noush",
+"fast_food",
+2.4,
+2.2,
+"60",
+"Rue Saint-Lazare"
+],
+[
+"Garden Trinité",
+"bar",
+9.9,
+1.6,
+"60",
+"Rue Saint-Lazare"
+]
+],
+"16506,-746": [
+[
+"La Rotonde",
+"cafe",
+1.1,
+1.8,
+"",
+""
+]
+],
+"16632,-814": [
+[
+"Les Gourmandises",
+"bakery",
+11.9,
+1.6,
+"",
+""
+]
+],
+"17572,4797": [
+[
+"Murphy's House",
+"pub",
+-4.3,
+4.2,
+"",
+""
+]
+],
+"17268,4814": [
+[
+"Meyer Bar",
+"bar",
+16.1,
+2.5,
+"",
+""
+]
+],
+"15674,6305": [
+[
+"Bang & Olufsen",
+"hifi",
+4.5,
+3.5,
+"",
+""
+],
+[
+"Chef Zhang Qiang",
+"restaurant",
+16.4,
+4.7,
+"23",
+"Boulevard des Capucines"
+]
+],
+"15982,6225": [
+[
+"Relay",
+"newsagent",
+-9.0,
+-1.8,
+"",
+""
+],
+[
+"Five Guys Opéra",
+"fast_food",
+20.3,
+4.1,
+"17",
+"Boulevard des Capucines"
+]
+],
+"15521,6345": [
+[
+"Opera Mandarin",
+"restaurant",
+3.4,
+4.8,
+"23",
+"Boulevard des Capucines"
+],
+[
+"Pierre Hermé",
+"chocolate",
+7.3,
+3.2,
+"23",
+"Boulevard des Capucines"
+],
+[
+"Calida",
+"clothes",
+11.8,
+3.4,
+"23",
+"Boulevard des Capucines"
+]
+],
+"17127,3049": [
+[
+"H&M",
+"clothes",
+11.1,
+4.8,
+"1-3",
+"Rue La Fayette"
+]
+],
+"17407,3218": [
+[
+"Minelli",
+"vacant",
+14.8,
+3.4,
+"",
+""
+]
+],
+"16636,3459": [
+[
+"Société Générale",
+"bank",
+3.3,
+9.0,
+"",
+""
+]
+],
+"18028,13285": [
+[
+"Zen",
+"restaurant",
+6.9,
+3.0,
+"8",
+"Rue de l'Échelle"
+]
+],
+"16947,4149": [
+[
+"Apple Store Opéra",
+"electronics",
+9.0,
+5.1,
+"12",
+"Rue Halévy"
+]
+],
+"16833,5655": [
+[
+"Burma",
+"clothes",
+7.4,
+5.1,
+"",
+""
+],
+[
+"Zara",
+"clothes",
+14.7,
+5.1,
+"",
+""
+]
+],
+"16135,-9071": [
+[
+"O'Sullivans By The Mill",
+"pub",
+10.7,
+3.4,
+"92",
+"Boulevard de Clichy"
+],
+[
+"Backstage By The Mill",
+"theatre",
+13.2,
+11.3,
+"",
+""
+],
+[
+"La Machine du Moulin Rouge",
+"theatre",
+23.5,
+3.7,
+"90",
+"Boulevard de Clichy"
+]
+],
+"16674,5696": [
+[
+"Lancel",
+"department_store",
+6.0,
+5.4,
+"",
+"Boulevard des Capucines"
+]
+],
+"17251,5548": [
+[
+"Le Grand Café Capucines",
+"cafe",
+11.7,
+3.4,
+"",
+""
+]
+],
+"17072,5594": [
+[
+"Nocibé",
+"cosmetics",
+8.8,
+5.6,
+"",
+""
+],
+[
+"Mango",
+"clothes",
+24.3,
+5.0,
+"",
+""
+]
+],
+"9635,7171": [
+[
+"Fraternité Police",
+"gift",
+-11.6,
+-2.8,
+"",
+""
+],
+[
+"The Whisky Shop",
+"alcohol",
+-5.9,
+5.0,
+"",
+""
+],
+[
+"Slowear",
+"clothes",
+1.4,
+1.7,
+"9",
+"Place de la Madeleine"
+],
+[
+"Senderens",
+"restaurant",
+6.1,
+6.6,
+"",
+""
+],
+[
+"Louis Pion",
+"jewelry",
+10.4,
+0.9,
+"",
+""
+]
+],
+"-3448,7057": [
+[
+"La Maison de l'Aubrac",
+"restaurant",
+1.5,
+3.7,
+"",
+""
+]
+],
+"15602,7221": [
+[
+"Hôtel Westminster",
+"hotel",
+-10.0,
+5.6,
+"",
+""
+],
+[
+"La Paix",
+"watches",
+16.0,
+1.6,
+"",
+""
+],
+[
+"Alfred Dunhil",
+"clothes",
+19.1,
+5.2,
+"",
+""
+]
+],
+"16367,7473": [
+[
+"B.O.A",
+"bar",
+4.2,
+2.3,
+"",
+""
+],
+[
+"Gamila - Cantine Marocaine",
+"restaurant",
+11.5,
+2.2,
+"",
+""
+]
+],
+"25145,-11675": [
+[
+"Sur la route de Plouescat",
+"restaurant",
+4.0,
+1.1,
+"",
+""
+],
+[
+"Babalou",
+"restaurant",
+12.1,
+1.1,
+"",
+""
+]
+],
+"25211,-11825": [
+[
+"Le Cabanon de la Butte",
+"restaurant",
+5.0,
+1.1,
+"",
+""
+],
+[
+"Babalou Pasta",
+"restaurant",
+12.1,
+1.2,
+"6",
+"Rue Lamarck"
+]
+],
+"-7680,3656": [
+[
+"Bvlgari",
+"fashion_accessories",
+15.8,
+2.3,
+"",
+""
+]
+],
+"17738,-7907": [
+[
+"Paris Pigalle",
+"post_office",
+14.3,
+2.7,
+"43",
+"Boulevard de Clichy"
+]
+],
+"19964,-6379": [
+[
+"Bio C' Bon",
+"supermarket",
+14.7,
+5.2,
+"9",
+"Place Pigalle"
+]
+],
+"20369,-6781": [
+[
+"Monop'",
+"convenience",
+2.5,
+2.8,
+"",
+""
+]
+],
+"16755,6499": [
+[
+"BNP Paribas",
+"bank",
+2.7,
+3.9,
+"",
+""
+]
+],
+"16131,-1691": [
+[
+"Appear Coiffure",
+"hairdresser",
+3.8,
+3.3,
+"",
+""
+]
+],
+"16212,-1777": [
+[
+"Le Brigadier",
+"bar",
+3.5,
+4.0,
+"12",
+"Rue Blanche"
+],
+[
+"Les gourmets de Blanche",
+"restaurant",
+12.6,
+3.4,
+"",
+""
+],
+[
+"G20",
+"supermarket",
+26.2,
+3.8,
+"12",
+"Rue Blanche"
+]
+],
+"16348,-1293": [
+[
+"Du Vin et des Bulles",
+"alcohol",
+4.1,
+3.6,
+"",
+""
+],
+[
+"Onigiriz",
+"restaurant",
+7.6,
+3.2,
+"",
+""
+],
+[
+"Cylia L.",
+"clothes",
+10.7,
+3.2,
+"",
+""
+]
+],
+"16310,-1428": [
+[
+"Optique d'Orves",
+"optician",
+12.7,
+3.6,
+"",
+""
+]
+],
+"16270,-1569": [
+[
+"Institut Trinité",
+"beauty",
+5.2,
+3.8,
+"",
+""
+],
+[
+"Quick Intérim",
+"employment_agency",
+11.4,
+3.4,
+"",
+""
+]
+],
+"16408,-1074": [
+[
+"La Bonbonnière",
+"confectionery",
+4.5,
+3.6,
+"",
+""
+],
+[
+"Jardin de Trinité",
+"convenience",
+12.1,
+3.5,
+"",
+""
+],
+[
+"Isa Sushi",
+"restaurant",
+18.9,
+3.8,
+"",
+""
+]
+],
+"16087,-1849": [
+[
+"Les Comédiens",
+"restaurant",
+14.1,
+4.0,
+"",
+""
+]
+],
+"16279,-236": [
+[
+"Royal Trinité",
+"cafe",
+12.6,
+5.0,
+"",
+""
+]
+],
+"16845,-876": [
+[
+"Civette Trinité",
+"newsagent",
+13.9,
+1.9,
+"",
+""
+]
+],
+"16840,-465": [
+[
+"Agences Vaneau",
+"estate_agent",
+5.3,
+1.6,
+"",
+""
+],
+[
+"GTF Location",
+"estate_agent",
+14.5,
+1.9,
+"",
+""
+]
+],
+"16871,-252": [
+[
+"Cojean",
+"fast_food",
+27.0,
+2.5,
+"",
+""
+],
+[
+"Pharmacie de la Trinité",
+"pharmacy",
+39.5,
+2.7,
+"57",
+"Rue de Châteaudun"
+],
+[
+"Gyoza House",
+"fast_food",
+51.0,
+2.2,
+"",
+""
+]
+],
+"16165,-2279": [
+[
+"Sopi Trattoria",
+"restaurant",
+3.2,
+3.0,
+"18",
+"Rue Blanche"
+]
+],
+"17502,1964": [
+[
+"Momoko",
+"restaurant",
+2.8,
+2.2,
+"",
+""
+],
+[
+"Fresh & Green",
+"restaurant",
+14.9,
+2.1,
+"",
+""
+]
+],
+"17428,1851": [
+[
+"A Little Tea",
+"cafe",
+3.2,
+1.8,
+"",
+""
+],
+[
+"Arnaud Dalens",
+"beauty",
+12.9,
+1.7,
+"",
+""
+]
+],
+"16879,1936": [
+[
+"Traiteur Chez Victor",
+"fast_food",
+2.4,
+2.1,
+"",
+""
+],
+[
+"Les Bo bun's de Liao",
+"restaurant",
+6.7,
+1.5,
+"",
+""
+],
+[
+"Café NATA",
+"restaurant",
+10.4,
+0.8,
+"",
+""
+],
+[
+"Table de Chengdu",
+"restaurant",
+13.0,
+0.1,
+"69",
+"Rue de Provence"
+]
+],
+"16741,1833": [
+[
+"Brioche Dorée",
+"bakery",
+1.6,
+1.3,
+"",
+""
+]
+],
+"16900,1840": [
+[
+"Stan & Co",
+"restaurant",
+3.5,
+1.2,
+"",
+""
+],
+[
+"Cojean",
+"fast_food",
+18.1,
+1.2,
+"",
+""
+]
+],
+"16469,1986": [
+[
+"Onyx",
+"restaurant",
+2.1,
+2.9,
+"71",
+"Rue de Provence"
+],
+[
+"Daily Monop",
+"fast_food",
+17.0,
+1.7,
+"",
+""
+]
+],
+"15982,1879": [
+[
+"Optical Service",
+"optician",
+5.7,
+1.5,
+"",
+""
+],
+[
+"Bijoux Bizeul",
+"jewelry",
+12.5,
+1.3,
+"",
+""
+],
+[
+"K & S",
+"fast_food",
+18.0,
+1.3,
+"",
+""
+]
+],
+"17083,1945": [
+[
+"Wok Up",
+"restaurant",
+4.4,
+1.3,
+"",
+""
+],
+[
+"",
+"restaurant",
+10.5,
+1.0,
+"",
+""
+]
+],
+"16183,1873": [
+[
+"Optique de Paris",
+"optician",
+5.0,
+1.4,
+"",
+""
+],
+[
+"Hôtel Antin Trinité",
+"hotel",
+13.9,
+4.9,
+"74",
+"Rue de Provence"
+],
+[
+"Degrif des Stocks",
+"clothes",
+14.2,
+1.3,
+"",
+""
+]
+],
+"17207,1951": [
+[
+"Kiriko",
+"restaurant",
+3.0,
+1.4,
+"",
+""
+],
+[
+"Image de France",
+"gift",
+10.0,
+1.6,
+"",
+""
+]
+],
+"16431,1866": [
+[
+"Döner",
+"fast_food",
+3.2,
+1.4,
+"72",
+"Rue de Provence"
+],
+[
+"Stef's",
+"jewelry",
+9.3,
+1.3,
+"",
+""
+],
+[
+"Traiteur Paris Gourmand",
+"fast_food",
+14.5,
+1.3,
+"",
+""
+],
+[
+"goatt",
+"sports",
+22.1,
+1.2,
+"",
+""
+],
+[
+"Planete Optic",
+"optician",
+27.3,
+2.0,
+"",
+""
+]
+],
+"16148,1952": [
+[
+"Opéra d'Antin",
+"hotel",
+5.1,
+1.9,
+"",
+""
+]
+],
+"17342,1956": [
+[
+"Mme Canard Noir",
+"restaurant",
+7.7,
+1.6,
+"",
+""
+],
+[
+"Yichiban",
+"restaurant",
+12.3,
+1.5,
+"",
+""
+]
+],
+"16794,2116": [
+[
+"Pharmacie Carré Opéra",
+"pharmacy",
+1.7,
+4.9,
+"",
+""
+]
+],
+"19073,-12592": [
+[
+"Tentazioni",
+"restaurant",
+0.8,
+1.8,
+"",
+""
+]
+],
+"22617,17261": [
+[
+"Paris Tourisme",
+"travel_agency",
+-0.6,
+2.7,
+"",
+""
+],
+[
+"Cafpi",
+"financial",
+9.9,
+5.5,
+"",
+""
+],
+[
+"Le Fumoir",
+"restaurant",
+15.6,
+3.2,
+"6",
+"Rue de l'Amiral de Coligny"
+]
+],
+"14829,-10345": [
+[
+"Hôtel Mercure Paris Montmartre Sacré Cœur",
+"hotel",
+4.5,
+2.3,
+"3",
+"Rue Caulaincourt"
+],
+[
+"Parking Clichy-Montmartre",
+"parking",
+7.5,
+9.9,
+"",
+""
+],
+[
+"Hôtel Ibis Paris Montmartre",
+"hotel",
+18.1,
+0.8,
+"5",
+"Rue Caulaincourt"
+]
+],
+"13952,-9518": [
+[
+"Celleni",
+"clothes",
+2.5,
+2.4,
+"",
+""
+],
+[
+"Clichy's Tavern",
+"pub",
+9.0,
+1.9,
+"",
+""
+]
+],
+"14148,-9674": [
+[
+"Bel-Ami",
+"cafe",
+1.9,
+1.6,
+"128",
+"Boulevard de Clichy"
+]
+],
+"14444,-9951": [
+[
+"Flunch",
+"restaurant",
+0.3,
+10.0,
+"80",
+"Boulevard de Clichy"
+]
+],
+"16913,-8278": [
+[
+"Monoprix",
+"supermarket",
+33.5,
+4.2,
+"52",
+"Rue Fontaine"
+]
+],
+"15063,-10168": [
+[
+"Supérette du Sacré-Cœur",
+"convenience",
+3.8,
+2.0,
+"",
+""
+]
+],
+"16492,-12532": [
+[
+"Mayday",
+"restaurant",
+2.6,
+0.3,
+"",
+""
+]
+],
+"20311,-7270": [
+[
+"Le Bel'Air",
+"bar",
+3.0,
+2.2,
+"6",
+"Rue Germain Pilon"
+],
+[
+"Ciné X Atlas",
+"cinema",
+3.3,
+3.4,
+"20",
+"Boulevard de Clichy"
+],
+[
+"McDonald's",
+"fast_food",
+11.6,
+3.6,
+"20",
+"Boulevard de Clichy"
+]
+],
+"18760,-7914": [
+[
+"Super Market",
+"convenience",
+2.6,
+2.1,
+"48",
+"Boulevard de Clichy"
+],
+[
+"Acá",
+"restaurant",
+8.0,
+2.3,
+"48",
+"Boulevard de Clichy"
+]
+],
+"17953,-8329": [
+[
+"Les Trois Baudets",
+"theatre",
+2.4,
+-2.9,
+"",
+""
+]
+],
+"18780,10868": [
+[
+"Mochi Mochi",
+"pastry",
+-1.9,
+11.4,
+"",
+""
+],
+[
+"Kadoya",
+"restaurant",
+1.1,
+3.1,
+"",
+""
+]
+],
+"21173,-6627": [
+[
+"Pharmacie des Artistes",
+"pharmacy",
+5.1,
+2.4,
+"",
+""
+],
+[
+"Star's Music",
+"musical_instrument",
+9.5,
+1.6,
+"",
+""
+]
+],
+"20897,-6688": [
+[
+"Star's Music",
+"musical_instrument",
+11.8,
+1.7,
+"",
+""
+],
+[
+"Panier Sympa",
+"supermarket",
+23.2,
+0.8,
+"",
+""
+]
+],
+"-9068,3784": [
+[
+"Dior",
+"clothes",
+12.8,
+1.6,
+"",
+"Avenue des Champs-Élysées"
+]
+],
+"-6853,5829": [
+[
+"Le Paradis du Fruit",
+"restaurant",
+9.8,
+6.9,
+"",
+""
+]
+],
+"-8510,4052": [
+[
+"Moncler",
+"clothes",
+6.8,
+0.1,
+"",
+""
+],
+[
+"Multiburo",
+"estate_agent",
+8.8,
+8.6,
+"",
+""
+],
+[
+"Saint Laurent",
+"clothes",
+22.9,
+3.2,
+"",
+""
+]
+],
+"-8376,3321": [
+[
+"Pandora",
+"jewelry",
+18.3,
+0.3,
+"142",
+"Avenue des Champs-Élysées"
+]
+],
+"-8946,3047": [
+[
+"Montblanc",
+"fashion_accessories",
+5.0,
+2.1,
+"",
+""
+]
+],
+"16124,963": [
+[
+"L'Eden",
+"restaurant",
+2.3,
+2.9,
+"",
+""
+],
+[
+"Moda",
+"shoes",
+11.0,
+2.5,
+"",
+""
+],
+[
+"La Cafétéria",
+"bar",
+22.1,
+2.2,
+"",
+""
+],
+[
+"Visiteurs",
+"travel_agency",
+30.4,
+2.4,
+"",
+""
+]
+],
+"15707,-86": [
+[
+"LCL",
+"bank",
+8.1,
+2.8,
+"73",
+"Rue Saint-Lazare"
+],
+[
+"Agence Saint-Auret",
+"estate_agent",
+17.3,
+3.7,
+"",
+""
+]
+],
+"-5846,5718": [
+[
+"Vesuvio",
+"restaurant",
+5.2,
+1.2,
+"",
+""
+]
+],
+"-5805,5355": [
+[
+"SG",
+"bank",
+4.3,
+4.0,
+"",
+""
+],
+[
+"Éric Bompard",
+"clothes",
+18.3,
+2.7,
+"",
+""
+]
+],
+"-4485,6762": [
+[
+"Lina's",
+"restaurant",
+-9.0,
+1.8,
+"",
+""
+],
+[
+"Copy-Top",
+"copyshop",
+4.4,
+2.4,
+"",
+""
+]
+],
+"-4457,6992": [
+[
+"Café Victoria",
+"cafe",
+20.3,
+2.4,
+"",
+"Rue Pierre Charron"
+]
+],
+"-6926,4832": [
+[
+"Louis Vuitton",
+"clothes",
+1.1,
+2.8,
+"",
+""
+]
+],
+"-4743,5866": [
+[
+"Dubail",
+"jewelry",
+0.2,
+4.9,
+"",
+""
+],
+[
+"IWC Schaffhausen",
+"watches",
+13.7,
+3.8,
+"73",
+"Avenue des Champs-Élysées"
+]
+],
+"-4333,6063": [
+[
+"Citadium",
+"vacant",
+10.5,
+3.1,
+"65",
+"Avenue des Champs-Élysées"
+],
+[
+"Paco Rabanne",
+"tailor",
+19.8,
+7.2,
+"",
+""
+],
+[
+"Puig",
+"yes",
+20.5,
+2.6,
+"67",
+"Avenue des Champs-Élysées"
+],
+[
+"On Paris",
+"clothes",
+31.4,
+3.7,
+"65-67",
+"Avenue des Champs-Élysées"
+]
+],
+"-4585,5942": [
+[
+"Rolex",
+"watches",
+4.3,
+4.1,
+"",
+""
+]
+],
+"-4211,5335": [
+[
+"Brioche Dorée",
+"bakery",
+2.9,
+1.7,
+"",
+""
+],
+[
+"Tissot",
+"watches",
+27.4,
+3.0,
+"",
+""
+]
+],
+"17995,-6847": [
+[
+"Libertel Montmartre Duperré",
+"hotel",
+17.5,
+1.4,
+"32",
+"Rue Duperré"
+]
+],
+"15185,-771": [
+[
+"Le Vert Tulipe",
+"restaurant",
+5.3,
+4.4,
+"2",
+"Rue de Londres"
+]
+],
+"17318,11623": [
+[
+"Librairie Japonaise Junku",
+"books",
+2.6,
+3.5,
+"",
+""
+]
+],
+"17295,-11338": [
+[
+"Le Relais Gascon",
+"restaurant",
+1.9,
+3.7,
+"13",
+"Rue Joseph de Maistre"
+],
+[
+"Bijā",
+"jewelry",
+8.7,
+1.1,
+"",
+""
+]
+],
+"18090,3463": [
+[
+"Starbucks",
+"cafe",
+10.8,
+4.2,
+"",
+""
+],
+[
+"Cordial Café",
+"cafe",
+26.3,
+4.4,
+"30",
+"Boulevard Haussmann"
+],
+[
+"Restaurant Thai Thai",
+"restaurant",
+33.1,
+4.2,
+"",
+""
+]
+],
+"9002,9663": [
+[
+"Maxim's",
+"restaurant",
+4.9,
+3.3,
+"",
+""
+]
+],
+"-7205,3891": [
+[
+"Quick",
+"fast_food",
+10.7,
+6.8,
+"",
+""
+]
+],
+"15799,1884": [
+[
+"Café Gallery",
+"cafe",
+-0.3,
+2.4,
+"",
+""
+],
+[
+"Delta Brod",
+"sewing",
+0.4,
+11.2,
+"",
+""
+]
+],
+"18854,-14694": [
+[
+"G20",
+"supermarket",
+9.3,
+0.6,
+"",
+""
+]
+],
+"15982,-150": [
+[
+"Café du Mogador",
+"restaurant",
+1.6,
+3.3,
+"",
+""
+]
+],
+"15319,-18": [
+[
+"CIC",
+"bank",
+0.8,
+2.4,
+"",
+""
+]
+],
+"15142,-228": [
+[
+"LaFourchette",
+"company",
+11.5,
+1.9,
+"70",
+"Rue Saint-Lazare"
+]
+],
+"14967,60": [
+[
+"Gabor",
+"shoes",
+4.6,
+3.1,
+"",
+""
+],
+[
+"Franprix",
+"convenience",
+15.3,
+2.3,
+"",
+""
+]
+],
+"15863,-121": [
+[
+"Jacqueline Riu Paris",
+"clothes",
+5.7,
+2.3,
+"",
+""
+]
+],
+"15139,22": [
+[
+"Un Jour Ailleurs",
+"clothes",
+3.0,
+3.3,
+"",
+""
+],
+[
+"Linvosges",
+"household_linen",
+12.7,
+3.7,
+"",
+""
+]
+],
+"15589,49": [
+[
+"Pret A Manger",
+"clothes",
+-0.6,
+1.8,
+"",
+""
+]
+],
+"24041,17362": [
+[
+"Optical Studio",
+"optician",
+9.5,
+2.3,
+"",
+""
+],
+[
+"Maison Nicolas",
+"alcohol",
+15.2,
+2.3,
+"",
+""
+]
+],
+"9766,8698": [
+[
+"L'Oréal",
+"company",
+10.9,
+9.3,
+"",
+""
+]
+],
+"9822,8629": [
+[
+"Rolex",
+"watches",
+1.9,
+3.7,
+"",
+""
+]
+],
+"10300,7762": [
+[
+"Ralph Lauren",
+"clothes",
+5.9,
+3.6,
+"",
+""
+]
+],
+"10830,7654": [
+[
+"Le Kiosque de Paris",
+"newsagent",
+-9.9,
+2.8,
+"",
+""
+],
+[
+"Kenzo",
+"clothes",
+-2.3,
+10.6,
+"",
+""
+],
+[
+"Luca Faloni",
+"clothes",
+20.8,
+3.2,
+"",
+""
+],
+[
+"Le Castiglione",
+"cafe",
+29.5,
+2.6,
+"8",
+"Place de la Madeleine"
+],
+[
+"Joaillerie Zeina",
+"jewelry",
+32.6,
+6.9,
+"",
+""
+],
+[
+"Marthan Lorand",
+"jewelry",
+35.0,
+2.2,
+"",
+""
+]
+],
+"9520,8573": [
+[
+"Audemars Piguet",
+"watches",
+8.8,
+1.7,
+"",
+""
+]
+],
+"-4985,5752": [
+[
+"Ladurée",
+"pastry",
+1.4,
+2.9,
+"",
+""
+]
+],
+"-5079,5693": [
+[
+"Le Deauville",
+"restaurant",
+22.4,
+3.3,
+"",
+""
+]
+],
+"-8057,4307": [
+[
+"Hugo Boss",
+"clothes",
+4.1,
+-1.8,
+"",
+""
+]
+],
+"-7102,3940": [
+[
+"Café Georges V",
+"restaurant",
+2.8,
+1.0,
+"120",
+"Avenue des Champs-Élysées"
+]
+],
+"-7027,3976": [
+[
+"Panerai",
+"watches",
+5.1,
+3.1,
+"",
+""
+]
+],
+"-16726,4554": [
+[
+"Ambassade de Serbie",
+"diplomatic",
+8.2,
+1.8,
+"",
+""
+]
+],
+"20148,-5866": [
+[
+"Ibis Styles Paris Pigalle Montmartre Hôtel",
+"hotel",
+7.9,
+3.2,
+"",
+""
+]
+],
+"13731,-9303": [
+[
+"Le Carolus",
+"bar",
+1.8,
+4.3,
+"",
+""
+]
+],
+"-3247,5799": [
+[
+"Mauboussin",
+"jewelry",
+1.2,
+1.6,
+"",
+""
+],
+[
+"Tiffany & Company",
+"jewelry",
+7.9,
+1.2,
+"",
+""
+]
+],
+"16980,2748": [
+[
+"Ods Store Paris",
+"confectionery",
+5.0,
+2.2,
+"",
+""
+]
+],
+"16944,2627": [
+[
+"Maison 123",
+"clothes",
+2.1,
+2.3,
+"",
+""
+],
+[
+"Edelweiss",
+"clothes",
+6.8,
+3.0,
+"",
+""
+],
+[
+"Pop-up Store",
+"variety_store",
+13.5,
+1.9,
+"",
+""
+]
+],
+"16845,2289": [
+[
+"Eyeshow",
+"optician",
+4.8,
+2.1,
+"",
+""
+]
+],
+"16909,2507": [
+[
+"Five Guys",
+"fast_food",
+4.6,
+3.9,
+"",
+""
+]
+],
+"16451,1410": [
+[
+"So fête",
+"party",
+11.7,
+2.4,
+"",
+""
+]
+],
+"16468,983": [
+[
+"Kiloshop",
+"clothes",
+1.3,
+2.2,
+"",
+""
+],
+[
+"The Delambre Bakery",
+"bakery",
+11.2,
+2.2,
+"62",
+"Rue de la Chaussée d'Antin"
+],
+[
+"Shirley",
+"clothes",
+19.0,
+2.2,
+"",
+""
+]
+],
+"16560,1787": [
+[
+"Eclop",
+"tobacco",
+14.3,
+1.8,
+"",
+""
+]
+],
+"16670,1688": [
+[
+"Maison de Beauté",
+"vacant",
+4.2,
+2.1,
+"56bis",
+"Rue de la Chaussée d'Antin"
+],
+[
+"Chin'Prix",
+"convenience",
+12.3,
+2.0,
+"",
+""
+]
+],
+"16627,1537": [
+[
+"Miniso",
+"variety_store",
+3.7,
+2.3,
+"",
+""
+],
+[
+"Nina Kendosa",
+"clothes",
+12.6,
+2.5,
+"",
+""
+]
+],
+"16524,1659": [
+[
+"Gigi",
+"shoes",
+1.5,
+1.9,
+"",
+""
+]
+],
+"16374,1147": [
+[
+"Sinéquanone",
+"clothes",
+5.5,
+-0.0,
+"",
+""
+],
+[
+"Optic 2000",
+"optician",
+11.3,
+2.2,
+"",
+""
+]
+],
+"16348,1506": [
+[
+"SFR",
+"mobile_phone",
+19.5,
+3.1,
+"",
+""
+]
+],
+"16411,1273": [
+[
+"Calzedonia",
+"clothes",
+3.4,
+2.7,
+"",
+""
+],
+[
+"Xing Fu Tang",
+"cafe",
+10.8,
+2.3,
+"",
+""
+]
+],
+"16527,1188": [
+[
+"Empire du Mariage",
+"wedding",
+3.0,
+2.2,
+"",
+""
+],
+[
+"Yves Rocher",
+"cosmetics",
+12.9,
+2.0,
+"",
+""
+],
+[
+"Sevenbus",
+"fast_food",
+20.6,
+2.4,
+"",
+""
+]
+],
+"16149,366": [
+[
+"Nicolas",
+"alcohol",
+3.3,
+4.3,
+"",
+""
+],
+[
+"Lola Jones",
+"clothes",
+11.0,
+3.8,
+"",
+""
+]
+],
+"16329,995": [
+[
+"Fioko.shop",
+"gift",
+2.7,
+2.4,
+"",
+""
+],
+[
+"Promovacances",
+"travel_agent",
+12.1,
+1.7,
+"",
+""
+]
+],
+"16063,70": [
+[
+"Copy Self",
+"copyshop",
+2.8,
+2.8,
+"",
+""
+]
+],
+"16193,520": [
+[
+"Innerskin",
+"beauty",
+2.5,
+4.4,
+"",
+""
+],
+[
+"Le petit Souk",
+"gift",
+8.7,
+4.0,
+"",
+""
+],
+[
+"ChaPanda",
+"cafe",
+14.1,
+4.0,
+"",
+""
+]
+],
+"16239,677": [
+[
+"Antonelle",
+"clothes",
+5.4,
+2.8,
+"",
+""
+],
+[
+"GoodNews",
+"cafe",
+12.7,
+2.1,
+"",
+""
+]
+],
+"16022,-66": [
+[
+"Optic d'Antin",
+"optician",
+6.5,
+4.0,
+"",
+""
+]
+],
+"16277,337": [
+[
+"Le Barbutier",
+"hairdresser",
+-10.0,
+3.6,
+"",
+""
+],
+[
+"Le 68",
+"bag",
+-4.7,
+4.6,
+"",
+""
+],
+[
+"Monoprix Maison",
+"houseware",
+26.6,
+4.8,
+"",
+""
+]
+],
+"16150,-106": [
+[
+"Shangaï",
+"clothes",
+1.2,
+2.0,
+"",
+""
+],
+[
+"Tradition des Vosges",
+"household_linen",
+8.3,
+5.1,
+"",
+""
+],
+[
+"Jeff de Bruges",
+"chocolate",
+11.8,
+4.0,
+"",
+""
+]
+],
+"-5870,3845": [
+[
+"Nectar",
+"fast_food",
+2.6,
+4.0,
+"",
+""
+],
+[
+"Kouskous",
+"restaurant",
+10.3,
+4.0,
+"",
+""
+],
+[
+"Gabbie",
+"hotel",
+19.6,
+8.7,
+"",
+""
+],
+[
+"La Casita",
+"restaurant",
+24.7,
+2.7,
+"",
+""
+]
+],
+"-5979,3953": [
+[
+"La Crêperie des Champs Élysées - Les Écuries",
+"restaurant",
+2.5,
+3.5,
+"5",
+"Rue Washington"
+]
+],
+"20055,-6127": [
+[
+"Le Glass",
+"bar",
+8.3,
+2.4,
+"",
+""
+]
+],
+"19188,13124": [
+[
+"Rivedroite",
+"bag",
+4.5,
+2.4,
+"",
+""
+],
+[
+"Pantagruel",
+"restaurant",
+17.1,
+2.9,
+"10",
+"Rue de Richelieu"
+]
+],
+"15376,-334": [
+[
+"BNP Paribas",
+"bank",
+3.1,
+3.6,
+"",
+""
+]
+],
+"14998,-174": [
+[
+"Centre des Finances Publiques",
+"government",
+7.4,
+3.5,
+"",
+""
+]
+],
+"14861,-122": [
+[
+"Matmut",
+"insurance",
+13.8,
+2.1,
+"",
+""
+]
+],
+"16324,-1939": [
+[
+"CUGÉ",
+"restaurant",
+14.9,
+4.2,
+"15",
+"Rue de la Tour des Dames"
+]
+],
+"-2980,5637": [
+[
+"Rooftop M",
+"bar",
+6.3,
+4.2,
+"",
+""
+],
+[
+"citizenM",
+"hotel",
+10.1,
+7.0,
+"128",
+"Rue La Boétie"
+]
+],
+"16768,8508": [
+[
+"Le chocolat des français",
+"chocolate",
+0.3,
+3.5,
+"",
+""
+],
+[
+"Hôtel Edouard 7",
+"hotel",
+9.3,
+9.7,
+"",
+""
+],
+[
+"Hôtel Edouard 7",
+"bar",
+12.5,
+9.9,
+"",
+""
+]
+],
+"18539,-4531": [
+[
+"Causses",
+"supermarket",
+3.8,
+3.4,
+"55",
+"Rue Notre-Dame-de-Lorette"
+],
+[
+"Kliméo",
+"appliance",
+13.8,
+4.0,
+"",
+""
+]
+],
+"-72,6792": [
+[
+"Parking Zenpark Champs-Elysées - Roosevelt",
+"parking",
+7.1,
+0.1,
+"",
+""
+],
+[
+"Le Carré Élysée",
+"restaurant",
+41.3,
+4.8,
+"",
+""
+]
+],
+"20122,-6585": [
+[
+"LCL",
+"bank",
+4.3,
+2.1,
+"",
+""
+]
+],
+"20178,-6134": [
+[
+"Dirty Dick",
+"bar",
+7.3,
+3.0,
+"",
+""
+],
+[
+"Numéro 10",
+"restaurant",
+10.6,
+3.6,
+"10",
+"Rue Frochot"
+]
+],
+"14621,-9664": [
+[
+"Café de Luna",
+"cafe",
+6.5,
+2.2,
+"",
+""
+]
+],
+"17515,13415": [
+[
+"N°171",
+"fashion_accessories",
+3.6,
+3.0,
+"",
+""
+],
+[
+"Bleu Blanc Rouge",
+"clothes",
+8.9,
+3.2,
+"",
+""
+],
+[
+"Le Canard Enchainé",
+"newspaper",
+14.2,
+8.5,
+"",
+""
+],
+[
+"À Jean Nicot",
+"bar",
+14.8,
+4.1,
+"",
+""
+],
+[
+"Astier de Villatte",
+"houseware",
+21.3,
+4.9,
+"",
+""
+]
+],
+"21575,-6979": [
+[
+"La Marmite",
+"restaurant",
+14.7,
+3.6,
+"",
+""
+]
+],
+"-18322,4879": [
+[
+"Ambassade de Géorgie",
+"diplomatic",
+18.6,
+2.7,
+"",
+""
+]
+],
+"-3534,7323": [
+[
+"Zigzag Club",
+"nightclub",
+32.3,
+3.1,
+"",
+""
+],
+[
+"Amazonia",
+"restaurant",
+44.3,
+5.5,
+"",
+""
+]
+],
+"18946,12327": [
+[
+"Takara",
+"restaurant",
+-2.6,
+1.6,
+"",
+""
+]
+],
+"18127,7877": [
+[
+"Hôtel Île-de-France opéra",
+"hotel",
+6.7,
+3.0,
+"",
+""
+],
+[
+"Kintaro",
+"restaurant",
+18.3,
+4.3,
+"",
+""
+]
+],
+"-2430,5343": [
+[
+"Pub Restaurant Dogstar",
+"pub",
+15.0,
+2.6,
+"",
+""
+],
+[
+"Poké bar",
+"restaurant",
+30.3,
+2.9,
+"",
+""
+],
+[
+"La Perle",
+"gift",
+35.7,
+2.8,
+"",
+""
+]
+],
+"15275,-9374": [
+[
+"Corcoran's Irish Pub",
+"pub",
+4.6,
+4.4,
+"110",
+"Boulevard de Clichy"
+]
+],
+"22892,-12005": [
+[
+"La Bohème Montmartre",
+"bar",
+-5.9,
+2.6,
+"2",
+"Place du Tertre"
+]
+],
+"23933,17308": [
+[
+"IKEA",
+"furniture",
+2.8,
+3.8,
+"144",
+"Rue de Rivoli"
+]
+],
+"18747,-15121": [
+[
+"Merci Jérôme",
+"bakery",
+6.7,
+-1.0,
+"63",
+"Rue Caulaincourt"
+]
+],
+"18827,-15794": [
+[
+"sapinho",
+"restaurant",
+8.4,
+0.1,
+"",
+""
+],
+[
+"Pulpo",
+"restaurant",
+20.5,
+0.7,
+"",
+""
+],
+[
+"Boyle",
+"restaurant",
+20.7,
+8.3,
+"",
+""
+]
+],
+"16254,763": [
+[
+"HEMA",
+"department_store",
+1.5,
+1.3,
+"45",
+"Rue de la Chaussée d'Antin"
+]
+],
+"17891,3026": [
+[
+"Pomme de Pain",
+"fast_food",
+-1.7,
+1.5,
+"",
+""
+],
+[
+"Pharmacie Harrane",
+"pharmacy",
+6.9,
+3.3,
+"",
+""
+]
+],
+"18086,3770": [
+[
+"Cojean",
+"fast_food",
+2.4,
+4.8,
+"",
+""
+],
+[
+"Thierry Marx Boulanger",
+"fast_food",
+31.4,
+4.1,
+"",
+""
+],
+[
+"Pharmacie Haussmann-Opéra",
+"pharmacy",
+55.8,
+5.2,
+"",
+""
+]
+],
+"16880,9214": [
+[
+"Le Quinze Vins",
+"wine",
+0.1,
+3.6,
+"",
+""
+],
+[
+"Pharmacie Opéra Casanova",
+"pharmacy",
+3.3,
+2.8,
+"",
+""
+],
+[
+"Cédric Grolet Café",
+"cafe",
+7.6,
+3.1,
+"6",
+"Rue Danielle Casanova"
+]
+],
+"16277,-8379": [
+[
+"Grande Pharmacie de la Place Blanche",
+"pharmacy",
+-1.0,
+4.2,
+"",
+""
+]
+],
+"17908,-14486": [
+[
+"Pharmacie Lichte",
+"pharmacy",
+8.5,
+3.0,
+"43",
+"Rue Caulaincourt"
+]
+],
+"19519,-7571": [
+[
+"Pharmacie Charrier & Lorenzo",
+"pharmacy",
+4.0,
+2.3,
+"38",
+"Boulevard de Clichy"
+]
+],
+"20206,-5445": [
+[
+"Le Petrin Médiéval",
+"bakery",
+2.7,
+5.0,
+"",
+""
+],
+[
+"Frenchie Pigalle",
+"restaurant",
+3.6,
+2.6,
+"",
+""
+],
+[
+"La cuisine par Giovanni Passerini",
+"restaurant",
+7.9,
+2.7,
+"29",
+"Rue Victor Massé"
+],
+[
+"Pharmacie des Arts",
+"pharmacy",
+8.7,
+4.7,
+"",
+""
+],
+[
+"Le Grand Pigalle",
+"hotel",
+9.5,
+1.6,
+"29",
+"Rue Victor Massé"
+]
+],
+"16920,3900": [
+[
+"Manoukian",
+"clothes",
+13.2,
+6.5,
+"",
+""
+]
+],
+"16237,-8007": [
+[
+"Bistrot du Moulin",
+"restaurant",
+2.9,
+2.7,
+"",
+""
+]
+],
+"-6087,4060": [
+[
+"La Folie des Champs",
+"restaurant",
+3.1,
+3.2,
+"3",
+"Rue Washington"
+],
+[
+"Le Baron",
+"fast_food",
+10.8,
+3.5,
+"",
+""
+]
+],
+"19787,-12607": [
+[
+"Moulin de la Galette",
+"restaurant",
+14.7,
+3.3,
+"83",
+"Rue Lepic"
+]
+],
+"23496,17091": [
+[
+"Urban Outfitters",
+"clothes",
+12.2,
+2.4,
+"146",
+"Rue de Rivoli"
+],
+[
+"King Jouet",
+"toys",
+31.1,
+7.5,
+"146",
+"Rue de Rivoli"
+]
+],
+"22953,17464": [
+[
+"Le Louvre ripaille",
+"restaurant",
+5.5,
+3.2,
+"",
+""
+]
+],
+"23237,17375": [
+[
+"",
+"parking",
+11.5,
+-2.4,
+"",
+""
+],
+[
+"La Coopérative",
+"restaurant",
+15.7,
+5.1,
+"",
+""
+]
+],
+"16791,6267": [
+[
+"Brioche Dorée",
+"bakery",
+2.8,
+2.2,
+"",
+""
+]
+],
+"15096,6456": [
+[
+"Kimpton St Honoré Paris",
+"hotel",
+19.0,
+2.9,
+"27-29",
+"Boulevard des Capucines"
+],
+[
+"Ikks",
+"clothes",
+32.9,
+2.7,
+"",
+""
+]
+],
+"17877,-13060": [
+[
+"L'essentiel",
+"bar",
+7.5,
+0.0,
+"",
+""
+]
+],
+"17838,10131": [
+[
+"Aroma-Zone",
+"perfumery",
+8.0,
+6.4,
+"",
+""
+]
+],
+"20130,-6265": [
+[
+"Kabukicho",
+"bar",
+2.5,
+2.5,
+"",
+""
+],
+[
+"Lulu White",
+"bar",
+8.7,
+2.8,
+"12",
+"Rue Frochot"
+]
+],
+"17864,-14371": [
+[
+"Jour de Fête",
+"restaurant",
+1.6,
+1.6,
+"41",
+"Rue Caulaincourt"
+]
+],
+"22311,-12009": [
+[
+"Ladurée",
+"ice_cream",
+9.4,
+1.5,
+"1T",
+"Rue Norvins"
+]
+],
+"-5668,4625": [
+[
+"Yves Rocher",
+"beauty",
+6.8,
+1.7,
+"102",
+"Avenue des Champs-Élysées"
+],
+[
+"Jeff de Bruges",
+"chocolate",
+18.0,
+1.8,
+"",
+""
+],
+[
+"Lancaster",
+"leather",
+23.2,
+2.1,
+"102",
+"Avenue des Champs-Élysées"
+]
+],
+"16561,5565": [
+[
+"Swatch",
+"watches",
+2.8,
+2.3,
+"",
+""
+],
+[
+"Camper",
+"shoes",
+10.1,
+3.3,
+"7",
+"Place de l'Opéra"
+]
+],
+"-13401,3764": [
+[
+"Prunier",
+"restaurant",
+3.7,
+8.1,
+"",
+""
+]
+],
+"23693,-10622": [
+[
+"Le Corcoran's Sacré Coeur",
+"bar",
+13.0,
+3.5,
+"",
+""
+]
+],
+"22931,16045": [
+[
+"Libanessence",
+"fast_food",
+0.1,
+12.0,
+"",
+""
+],
+[
+"BRED",
+"bank",
+5.4,
+4.8,
+"",
+""
+]
+],
+"-7201,3249": [
+[
+"Kok Ping",
+"restaurant",
+13.8,
+1.7,
+"4",
+"Rue Balzac"
+]
+],
+"-3295,6947": [
+[
+"Pub Élysée",
+"bar",
+4.1,
+2.6,
+"",
+""
+],
+[
+"Wolford",
+"clothes",
+10.3,
+0.9,
+"",
+""
+]
+],
+"10237,7892": [
+[
+"Massimo Dutti",
+"tailor",
+8.0,
+3.1,
+"",
+""
+]
+],
+"-8818,2630": [
+[
+"Le Chiberta",
+"restaurant",
+1.9,
+3.8,
+"",
+""
+]
+],
+"-8685,2503": [
+[
+"BRED",
+"bank",
+10.1,
+9.6,
+"",
+""
+]
+],
+"-9241,2485": [
+[
+"Valege",
+"clothes",
+4.0,
+1.1,
+"",
+""
+]
+],
+"739,7125": [
+[
+"Matignon",
+"pharmacy",
+17.9,
+10.3,
+"",
+""
+],
+[
+"Matignon",
+"restaurant",
+31.3,
+2.7,
+"3",
+"Avenue Matignon"
+]
+],
+"177,6817": [
+[
+"Carven",
+"clothes",
+18.3,
+1.3,
+"",
+""
+]
+],
+"-126,6987": [
+[
+"Zadig & Voltaire",
+"clothes",
+5.5,
+6.5,
+"12",
+"Rond-Point des Champs-Élysées - Marcel Dassault"
+]
+],
+"15508,-10256": [
+[
+"Parking Zenpark Montmartre-Clichy",
+"parking",
+7.9,
+2.3,
+"16",
+"Avenue Rachel"
+]
+],
+"15694,685": [
+[
+"Maker",
+"bar",
+-8.1,
+2.6,
+"",
+""
+],
+[
+"",
+"cafe",
+-7.3,
+2.5,
+"",
+""
+],
+[
+"Copy-Top",
+"copyshop",
+7.6,
+2.0,
+"",
+""
+]
+],
+"17337,3996": [
+[
+"Exki",
+"fast_food",
+6.1,
+1.7,
+"",
+""
+]
+],
+"16766,6023": [
+[
+"Maty",
+"jewelry",
+7.9,
+1.6,
+"",
+""
+]
+],
+"17021,5957": [
+[
+"Orange",
+"mobile_phone",
+6.6,
+1.8,
+"",
+""
+]
+],
+"17277,5891": [
+[
+"Starbucks",
+"cafe",
+6.1,
+1.6,
+"",
+""
+]
+],
+"17152,5924": [
+[
+"Vorwerk",
+"houseware",
+6.9,
+1.4,
+"5",
+"Boulevard des Capucines"
+]
+],
+"16090,1495": [
+[
+"Yokohama",
+"restaurant",
+4.1,
+1.5,
+"",
+""
+]
+],
+"13932,-9909": [
+[
+"Cycles Val et Dam",
+"bicycle",
+6.1,
+2.2,
+"20",
+"Passage de Clichy"
+]
+],
+"15776,6955": [
+[
+"Le Comptoir des Cotonniers",
+"clothes",
+3.5,
+8.1,
+"",
+""
+],
+[
+"Poiray",
+"jewelry",
+5.3,
+0.9,
+"",
+""
+]
+],
+"15988,7060": [
+[
+"Suitsupply",
+"clothes",
+18.4,
+4.6,
+"",
+""
+]
+],
+"-4709,4430": [
+[
+"Le Carpaccio",
+"restaurant",
+3.1,
+1.6,
+"",
+""
+]
+],
+"-298,7053": [
+[
+"Eolfi",
+"company",
+6.4,
+3.3,
+"",
+""
+]
+],
+"19731,-6459": [
+[
+"La Bonne Composition",
+"restaurant",
+3.3,
+2.8,
+"73",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"-8689,3966": [
+[
+"Dinh Van",
+"jewelry",
+5.1,
+3.9,
+"",
+""
+]
+],
+"-6053,5236": [
+[
+"Omega",
+"watches",
+2.6,
+2.8,
+"",
+""
+],
+[
+"The Kooples",
+"clothes",
+18.8,
+3.2,
+"",
+""
+],
+[
+"Al-Jazeera Perfume",
+"perfumery",
+34.0,
+2.7,
+"",
+""
+]
+],
+"17584,3135": [
+[
+"Paul Et Julienne",
+"cafe",
+7.8,
+3.7,
+"4",
+"Rue La Fayette"
+]
+],
+"17715,3096": [
+[
+"Maroquinerie Lafayette",
+"bag",
+4.9,
+1.9,
+"",
+""
+],
+[
+"Ernest & Valentin",
+"bakery",
+11.8,
+2.0,
+"",
+""
+]
+],
+"17805,3046": [
+[
+"Le Royal",
+"bar",
+4.2,
+2.9,
+"",
+""
+]
+],
+"18129,2712": [
+[
+"Excelsior",
+"hotel",
+-4.0,
+8.3,
+"",
+""
+],
+[
+"Le Damier de l'Opéra",
+"games",
+5.4,
+2.4,
+"",
+""
+],
+[
+"The Family",
+"cafe",
+12.3,
+2.2,
+"",
+""
+]
+],
+"18243,2885": [
+[
+"À Côté",
+"restaurant",
+-3.6,
+2.6,
+"",
+""
+],
+[
+"Vivre Mobile",
+"mobile_phone",
+4.6,
+2.1,
+"",
+""
+],
+[
+"Midi 12",
+"restaurant",
+16.9,
+1.6,
+"",
+""
+]
+],
+"18009,2774": [
+[
+"Tivoli",
+"restaurant",
+2.3,
+4.7,
+"5",
+"Rue La Fayette"
+]
+],
+"17953,2985": [
+[
+"Comptoirs Richard",
+"coffee",
+-4.5,
+3.1,
+"10",
+"Rue La Fayette"
+]
+],
+"18079,2934": [
+[
+"Gandhi Jis",
+"restaurant",
+2.9,
+3.1,
+"",
+""
+]
+],
+"18365,-5111": [
+[
+"Bocamexa",
+"restaurant",
+4.6,
+3.6,
+"",
+"Rue Pierre Fontaine"
+]
+],
+"16132,6284": [
+[
+"United Colors of Benetton",
+"clothes",
+8.5,
+1.5,
+"",
+""
+]
+],
+"19536,-5769": [
+[
+"La Baguetterie",
+"musical_instrument",
+19.1,
+4.6,
+"36-38",
+"Rue Victor Massé"
+]
+],
+"-5963,4482": [
+[
+"TAG Heuer",
+"watches",
+5.3,
+2.6,
+"",
+""
+],
+[
+"Alain Afflelou",
+"optician",
+23.0,
+3.1,
+"",
+""
+],
+[
+"Mini Sou",
+"collector",
+35.8,
+3.2,
+"",
+""
+]
+],
+"-6643,4162": [
+[
+"Massimo Dutti",
+"clothes",
+3.0,
+1.0,
+"",
+""
+],
+[
+"Petit Bateau",
+"clothes",
+13.8,
+4.2,
+"",
+""
+]
+],
+"-72,8765": [
+[
+"Grandaudition",
+"hearing_aids",
+5.8,
+5.1,
+"",
+""
+]
+],
+"20106,-5576": [
+[
+"L'Entrée des Artistes",
+"bar",
+3.9,
+1.6,
+"",
+""
+],
+[
+"Bistrot du 9ème",
+"restaurant",
+20.4,
+3.5,
+"",
+""
+]
+],
+"21587,15896": [
+[
+"Relais Poste",
+"post_office",
+9.0,
+3.0,
+"",
+""
+],
+[
+"Franprix",
+"convenience",
+12.2,
+-0.6,
+"2/6",
+"Rue de Marengo"
+],
+[
+"Paris Rivoli",
+"gift",
+39.3,
+8.7,
+"",
+""
+]
+],
+"22067,16248": [
+[
+"L'étoile de Rivoli",
+"restaurant",
+15.8,
+10.9,
+"",
+""
+]
+],
+"22620,16420": [
+[
+"Madura",
+"interior_decoration",
+1.4,
+2.7,
+"156",
+"Rue de Rivoli"
+],
+[
+"Le collectif génération responsable",
+"association",
+29.7,
+2.9,
+"",
+""
+]
+],
+"22830,16773": [
+[
+"Auguste",
+"cafe",
+4.8,
+2.8,
+"",
+""
+]
+],
+"22783,16721": [
+[
+"BRED",
+"bank",
+4.9,
+1.2,
+"",
+""
+]
+],
+"-3393,5729": [
+[
+"Paris Private Experience",
+"company",
+5.2,
+0.8,
+"66",
+"Avenue des Champs-Élysées"
+],
+[
+"Le 66",
+"clothes",
+7.1,
+3.1,
+"",
+""
+],
+[
+"France Immeuble",
+"estate_agent",
+11.5,
+3.0,
+"",
+""
+]
+],
+"-3551,5652": [
+[
+"La Maison Guerlain",
+"cosmetics",
+7.5,
+5.3,
+"68",
+"Avenue des Champs-Élysées"
+]
+],
+"-4998,4954": [
+[
+"Solaris",
+"optician",
+11.6,
+4.7,
+"",
+""
+],
+[
+"PSG CAFÉ",
+"restaurant",
+14.0,
+0.6,
+"",
+""
+],
+[
+"Boutique Paris Saint-Germain Champs-Elysées",
+"fan",
+17.0,
+0.7,
+"92",
+"Avenue des Champs-Élysées"
+],
+[
+"King & Woods Malleson",
+"lawyer",
+20.8,
+2.9,
+"",
+""
+],
+[
+"We Work",
+"coworking",
+20.9,
+0.6,
+"92",
+"Avenue des Champs-Élysées"
+]
+],
+"22859,17036": [
+[
+"Costadoro",
+"cafe",
+4.5,
+1.8,
+"91",
+"Rue de Rivoli"
+],
+[
+"OChrono",
+"watches",
+11.8,
+2.0,
+"",
+""
+],
+[
+"Polette",
+"optician",
+20.2,
+2.5,
+"91",
+"Rue de Rivoli"
+],
+[
+"BO&MIE",
+"bakery",
+27.9,
+2.7,
+"91",
+"Rue de Rivoli"
+]
+],
+"23257,17232": [
+[
+"Brompton Junction",
+"bicycle",
+12.7,
+1.5,
+"85",
+"Rue de Rivoli"
+]
+],
+"8937,9774": [
+[
+"Lecourt",
+"estate_agent",
+1.0,
+1.5,
+"",
+""
+]
+],
+"9057,9518": [
+[
+"Maxim's",
+"restaurant",
+8.9,
+1.7,
+"",
+""
+],
+[
+"Copains Rue Royale",
+"bakery",
+17.0,
+0.4,
+"5",
+"Rue Royale"
+],
+[
+"Minim's",
+"restaurant",
+22.6,
+1.9,
+"",
+""
+]
+],
+"9149,9327": [
+[
+"JL Coquet",
+"houseware",
+1.8,
+3.0,
+"",
+""
+]
+],
+"9198,9227": [
+[
+"Christofle",
+"jewelry",
+4.0,
+3.8,
+"",
+""
+]
+],
+"9273,9071": [
+[
+"Lalique",
+"interior_decoration",
+4.3,
+3.7,
+"",
+""
+],
+[
+"Bernardaud",
+"tableware",
+13.5,
+2.9,
+"",
+""
+]
+],
+"9350,8914": [
+[
+"Saint-Louis",
+"interior_decoration",
+13.2,
+3.3,
+"",
+""
+]
+],
+"9435,8739": [
+[
+"Bonpoint",
+"clothes",
+5.1,
+2.1,
+"",
+""
+],
+[
+"Breitling",
+"watches",
+18.0,
+1.2,
+"",
+""
+],
+[
+"Marli",
+"jewelry",
+23.2,
+1.5,
+"",
+""
+]
+],
+"9739,7949": [
+[
+"Gucci",
+"clothes",
+3.2,
+1.4,
+"",
+""
+],
+[
+"A.P.C.",
+"clothes",
+13.7,
+2.4,
+"",
+""
+]
+],
+"9630,8175": [
+[
+"Gucci",
+"clothes",
+3.0,
+2.9,
+"",
+""
+],
+[
+"Villeroy & Boch",
+"tableware",
+24.1,
+2.4,
+"",
+""
+]
+],
+"9839,7742": [
+[
+"Chanel",
+"clothes",
+5.3,
+3.9,
+"",
+""
+],
+[
+"Dior",
+"clothes",
+23.5,
+3.6,
+"",
+""
+]
+],
+"9388,9487": [
+[
+"Galerie Steinitz",
+"antiques",
+10.4,
+2.5,
+"6",
+"Rue Royale"
+],
+[
+"Arthur Bertrand",
+"jewelry",
+14.0,
+4.0,
+"",
+""
+]
+],
+"9488,9281": [
+[
+"Émile Léon",
+"jewelry",
+2.8,
+3.8,
+"",
+""
+],
+[
+"Herbelin",
+"watches",
+12.1,
+3.5,
+"",
+""
+],
+[
+"Daum & Haviland",
+"tableware",
+21.7,
+3.5,
+"",
+""
+]
+],
+"9597,9056": [
+[
+"Iro",
+"clothes",
+3.3,
+3.9,
+"",
+""
+],
+[
+"Doly",
+"estate_agent",
+12.4,
+5.5,
+"",
+""
+],
+[
+"Royal Quartz",
+"watches",
+21.3,
+3.3,
+"",
+""
+]
+],
+"9986,8411": [
+[
+"Ladurée",
+"bakery",
+3.1,
+3.3,
+"",
+""
+]
+],
+"10057,8265": [
+[
+"Vilebrequin",
+"clothes",
+3.2,
+2.9,
+"",
+""
+],
+[
+"Gérard Darel",
+"clothes",
+10.8,
+3.7,
+"",
+""
+]
+],
+"10116,8142": [
+[
+"Marina Rinaldi",
+"clothes",
+11.2,
+2.7,
+"",
+""
+]
+],
+"9355,8382": [
+[
+"Dolce & Gabbana",
+"clothes",
+13.4,
+2.8,
+"",
+""
+]
+],
+"9202,8314": [
+[
+"Officine Panerai",
+"watches",
+8.4,
+2.8,
+"",
+""
+]
+],
+"9205,8141": [
+[
+"Camper Cellini",
+"shoes",
+-4.1,
+2.3,
+"",
+""
+]
+],
+"22715,16139": [
+[
+"ACE Mart",
+"deli",
+6.1,
+4.0,
+"3",
+"Rue du Louvre"
+],
+[
+"Les Glaciers du Louvre",
+"ice_cream",
+15.4,
+4.1,
+"",
+""
+],
+[
+"Le Relais du Louvre",
+"restaurant",
+22.1,
+4.8,
+"",
+""
+],
+[
+"Optique rue Saint-Honoré",
+"optician",
+28.8,
+8.0,
+"",
+""
+]
+],
+"10235,8808": [
+[
+"Michael Kors",
+"clothes",
+6.2,
+3.9,
+"",
+""
+]
+],
+"10091,8736": [
+[
+"Vilebrequin",
+"clothes",
+5.7,
+4.0,
+"",
+""
+]
+],
+"17999,13620": [
+[
+"Le Royal",
+"restaurant",
+9.6,
+4.0,
+"",
+""
+]
+],
+"17933,13480": [
+[
+"Mod's Hair",
+"hairdresser",
+5.9,
+4.4,
+"",
+""
+]
+],
+"10287,8666": [
+[
+"Braccialini",
+"leather",
+18.7,
+2.2,
+"",
+""
+]
+],
+"10181,8613": [
+[
+"Aquazurra",
+"shoes",
+9.5,
+2.8,
+"",
+""
+]
+],
+"10037,8540": [
+[
+"Wempe",
+"watches",
+5.2,
+1.9,
+"",
+""
+],
+[
+"Lancaster",
+"bag",
+15.4,
+2.9,
+"",
+""
+]
+],
+"-5276,5599": [
+[
+"Longchamp",
+"fashion_accessories",
+6.2,
+4.6,
+"",
+""
+]
+],
+"-839,8782": [
+[
+"Gucci",
+"clothes",
+8.7,
+3.1,
+"",
+""
+],
+[
+"Dolce & Gabbana",
+"clothes",
+25.1,
+2.2,
+"",
+""
+]
+],
+"-556,8561": [
+[
+"Gucci",
+"clothes",
+5.4,
+4.2,
+"",
+""
+]
+],
+"22244,-10919": [
+[
+"La Taverne de Montmartre",
+"restaurant",
+-3.8,
+1.4,
+"25",
+"Rue Gabrielle"
+],
+[
+"L'Artiste",
+"restaurant",
+6.7,
+1.3,
+"27",
+"Rue Gabrielle"
+]
+],
+"-2574,6900": [
+[
+"Café di Roma",
+"restaurant",
+0.8,
+4.1,
+"",
+""
+]
+],
+"16531,-12830": [
+[
+"Petit trésor",
+"restaurant",
+6.1,
+1.5,
+"5",
+"Rue Damrémont"
+]
+],
+"18122,-14863": [
+[
+"Maison Arnaud Larher",
+"chocolate",
+4.0,
+1.0,
+"",
+""
+]
+],
+"17663,9609": [
+[
+"Starbucks",
+"cafe",
+10.1,
+6.0,
+"28",
+"Avenue de l'Opéra"
+]
+],
+"16189,6753": [
+[
+"Christofle",
+"jewelry",
+14.1,
+3.9,
+"",
+""
+]
+],
+"16082,6490": [
+[
+"Baccarat",
+"jewelry",
+16.8,
+2.8,
+"",
+""
+]
+],
+"16460,7535": [
+[
+"Ilang",
+"restaurant",
+4.5,
+2.4,
+"",
+""
+]
+],
+"18106,13877": [
+[
+"Kure Bazaar",
+"beauty",
+3.8,
+4.4,
+"",
+""
+],
+[
+"Franprix",
+"convenience",
+12.0,
+4.5,
+"",
+""
+]
+],
+"19454,-6708": [
+[
+"El Nopal",
+"restaurant",
+6.1,
+2.5,
+"",
+""
+]
+],
+"17336,7991": [
+[
+"ACE Mart Opera",
+"convenience",
+8.8,
+4.6,
+"43",
+"Rue Saint-Augustin"
+],
+[
+"Bonhomme",
+"hairdresser",
+18.2,
+4.2,
+"",
+""
+]
+],
+"21061,-6651": [
+[
+"Mise en Cage - Lingerie",
+"clothes",
+7.3,
+6.3,
+"",
+""
+],
+[
+"O' Yes",
+"fast_food",
+7.7,
+0.5,
+"9",
+"Boulevard de Clichy"
+]
+],
+"19962,-12482": [
+[
+"Le Coq Rico",
+"restaurant",
+4.2,
+1.3,
+"",
+""
+]
+],
+"19394,-5954": [
+[
+"Carrefour City",
+"convenience",
+3.3,
+1.8,
+"",
+""
+],
+[
+"Guitar Legend",
+"musical_instrument",
+10.9,
+2.0,
+"",
+""
+]
+],
+"19112,13341": [
+[
+"La Clef Louvre",
+"hotel",
+7.9,
+4.1,
+"8",
+"Rue de Richelieu"
+],
+[
+"Bruce Field",
+"clothes",
+20.4,
+1.8,
+"",
+""
+]
+],
+"17860,-6825": [
+[
+"Le Carmen",
+"bar",
+-1.7,
+10.1,
+"34",
+"Rue Duperré"
+]
+],
+"19044,-5571": [
+[
+"Chez Moune",
+"nightclub",
+6.8,
+2.2,
+"",
+""
+],
+[
+"Chez Moune",
+"bar",
+11.4,
+3.0,
+"",
+""
+]
+],
+"16245,-2400": [
+[
+"Zinzin",
+"restaurant",
+5.2,
+1.7,
+"5",
+"Rue Jean-Baptiste Pigalle"
+],
+[
+"Via Chocolat",
+"chocolate",
+9.1,
+1.9,
+"",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"25277,-11975": [
+[
+"Hardware Société",
+"restaurant",
+-7.2,
+1.1,
+"",
+""
+],
+[
+"Loulou Montmartre",
+"restaurant",
+3.9,
+1.1,
+"",
+""
+],
+[
+"Le Lamarck",
+"restaurant",
+12.2,
+1.2,
+"",
+""
+]
+],
+"21851,-12300": [
+[
+"Le Consulat",
+"restaurant",
+3.0,
+1.9,
+"",
+""
+]
+],
+"16108,225": [
+[
+"Charm Collection",
+"clothes",
+11.1,
+4.0,
+"",
+""
+]
+],
+"17019,9263": [
+[
+"Cédric et la chocolaterie",
+"chocolate",
+10.2,
+12.0,
+"",
+""
+]
+],
+"-2598,7095": [
+[
+"L'Entrecôte",
+"restaurant",
+5.8,
+1.8,
+"",
+""
+]
+],
+"16265,7407": [
+[
+"Daunou Opéra",
+"hotel",
+8.6,
+2.9,
+"",
+""
+]
+],
+"-12385,2409": [
+[
+"L'Arc",
+"nightclub",
+1.0,
+11.3,
+"12",
+"Rue de Presbourg"
+]
+],
+"-21133,5385": [
+[
+"Ambassade du Honduras",
+"diplomatic",
+20.8,
+4.3,
+"",
+""
+]
+],
+"23047,17129": [
+[
+"JMP - Jean Marc Philippe",
+"clothes",
+4.1,
+2.6,
+"89",
+"Rue de Rivoli"
+]
+],
+"15034,-9009": [
+[
+"The French Flair",
+"bar",
+7.5,
+1.6,
+"75 bis",
+"Boulevard de Clichy"
+],
+[
+"Be Smart",
+"mobile_phone",
+13.7,
+1.5,
+"75 bis",
+"Boulevard de Clichy"
+],
+[
+"Superette Fraîcheur",
+"convenience",
+18.7,
+1.4,
+"75 bis",
+"Boulevard de Clichy"
+]
+],
+"16614,9547": [
+[
+"Kook Il Kwan",
+"restaurant",
+4.3,
+2.2,
+"",
+""
+]
+],
+"17415,-9686": [
+[
+"Vorace",
+"butcher",
+-10.8,
+3.0,
+"18",
+"Rue Lepic"
+],
+[
+"amélie crêperie",
+"restaurant",
+-8.0,
+2.8,
+"",
+""
+],
+[
+"Primeur Lepic",
+"greengrocer",
+1.7,
+3.2,
+"",
+""
+],
+[
+"Délices Lepic",
+"restaurant",
+6.7,
+3.2,
+"14",
+"Rue Lepic"
+],
+[
+"Sylvain Marie",
+"bakery",
+15.7,
+3.9,
+"",
+"Rue Coustou"
+]
+],
+"9476,8274": [
+[
+"Pinko",
+"clothes",
+3.3,
+2.6,
+"",
+""
+]
+],
+"9366,8219": [
+[
+"Prada",
+"clothes",
+6.3,
+2.4,
+"",
+""
+]
+],
+"9104,8269": [
+[
+"Moncler",
+"clothes",
+2.4,
+2.8,
+"",
+""
+],
+[
+"Berluti",
+"shoes",
+11.0,
+3.4,
+"",
+""
+]
+],
+"9482,8439": [
+[
+"Miu Miu",
+"clothes",
+5.2,
+2.5,
+"",
+""
+]
+],
+"23113,-12331": [
+[
+"Bonbons De Montmarte",
+"confectionery",
+-1.6,
+1.3,
+"59",
+"Rue du Chevalier de la Barre"
+],
+[
+"Au Petit Creux",
+"restaurant",
+10.9,
+2.7,
+"",
+""
+]
+],
+"23672,-10738": [
+[
+"Le Café Cœur Sacré",
+"gift",
+0.9,
+1.3,
+"",
+""
+]
+],
+"20212,-5687": [
+[
+"Les Justes",
+"bar",
+18.0,
+2.9,
+"1",
+"Rue Frochot"
+],
+[
+"L'Injuste",
+"bar",
+18.2,
+7.1,
+"1",
+"Rue Frochot"
+]
+],
+"22921,16158": [
+[
+"La Dame de Pic",
+"restaurant",
+8.6,
+1.1,
+"",
+""
+]
+],
+"18676,12505": [
+[
+"Emitravel Paris",
+"travel_agency",
+3.9,
+4.6,
+"",
+""
+],
+[
+"Délices et Gourmandises",
+"fast_food",
+8.3,
+4.4,
+"",
+""
+],
+[
+"Ponpon",
+"cafe",
+12.4,
+5.1,
+"",
+""
+]
+],
+"23438,-12276": [
+[
+"La Virgule",
+"pub",
+-4.7,
+0.8,
+"51",
+"Rue du Chevalier de la Barre"
+],
+[
+"Art-Atak Souvenirs",
+"gift",
+4.9,
+2.0,
+"",
+""
+]
+],
+"18207,-3900": [
+[
+"Plus de Bruit Records",
+"electronics",
+9.0,
+3.8,
+"",
+""
+]
+],
+"15175,-10014": [
+[
+"Tifinagh",
+"restaurant",
+20.3,
+2.7,
+"17",
+"Rachel"
+]
+],
+"17888,3420": [
+[
+"Ulla Popken",
+"clothes",
+3.4,
+5.2,
+"",
+""
+]
+],
+"17458,7386": [
+[
+"Tama Sushi",
+"restaurant",
+2.1,
+4.1,
+"",
+""
+],
+[
+"Avantage Coiffure",
+"hairdresser",
+9.5,
+2.6,
+"",
+""
+]
+],
+"16567,7605": [
+[
+"Hugo Boss",
+"clothes",
+6.9,
+6.4,
+"",
+""
+]
+],
+"18438,-4510": [
+[
+"L'embuscade",
+"restaurant",
+4.9,
+4.1,
+"47",
+"Rue Catherine de La Rochefoucauld"
+]
+],
+"18989,-5970": [
+[
+"Le Pile ou Face",
+"bar",
+2.1,
+1.1,
+"",
+""
+],
+[
+"Guitare Station",
+"musical_instrument",
+8.1,
+1.1,
+"4",
+"Rue de Douai"
+]
+],
+"15408,-1063": [
+[
+"Mûre",
+"restaurant",
+1.7,
+5.2,
+"2",
+"Rue de Clichy"
+]
+],
+"14187,-9862": [
+[
+"Taksim",
+"restaurant",
+6.5,
+4.1,
+"",
+""
+]
+],
+"15059,-9687": [
+[
+"Caterina",
+"restaurant",
+3.3,
+3.3,
+"7",
+"Avenue Rachel"
+]
+],
+"15776,-9198": [
+[
+"Le Sanglier Bleu",
+"restaurant",
+1.8,
+3.5,
+"102",
+"Boulevard de Clichy"
+]
+],
+"15016,-9563": [
+[
+"James Hetfzeld's Pub",
+"bar",
+5.4,
+4.8,
+"",
+""
+]
+],
+"15145,-8957": [
+[
+"Boutique Rugby",
+"clothes",
+1.0,
+0.4,
+"75 bis",
+"Boulevard de Clichy"
+]
+],
+"15990,-9122": [
+[
+"The Station",
+"bar",
+4.2,
+3.1,
+"",
+""
+]
+],
+"-3167,7054": [
+[
+"Daniel Hechter store",
+"clothes",
+7.3,
+2.5,
+"",
+""
+],
+[
+"Vapiano",
+"restaurant",
+17.5,
+-0.3,
+"",
+"Rue Marbeuf"
+]
+],
+"17563,3351": [
+[
+"Bottega Veneta",
+"fashion_accessories",
+5.9,
+1.5,
+"",
+""
+]
+],
+"-6865,5642": [
+[
+"Miss Kō",
+"restaurant",
+9.9,
+6.3,
+"",
+"Avenue George V"
+]
+],
+"-12367,1405": [
+[
+"Le Cristal",
+"restaurant",
+-7.2,
+3.4,
+"",
+""
+]
+],
+"18396,12046": [
+[
+"Mephisto",
+"shoes",
+24.5,
+-1.4,
+"",
+""
+]
+],
+"21318,-7036": [
+[
+"Any Time Food",
+"fast_food",
+11.3,
+3.5,
+"",
+""
+]
+],
+"18042,-3663": [
+[
+"Les Canailles",
+"restaurant",
+9.9,
+3.3,
+"25",
+"Rue La Bruyère"
+]
+],
+"22991,-12456": [
+[
+"Pierre Hermé",
+"pastry",
+1.2,
+5.7,
+"13",
+"Rue du Mont Cenis"
+],
+[
+"Le Deli's",
+"cafe",
+4.3,
+2.2,
+"13",
+"Rue du Mont Cenis"
+]
+],
+"22958,-12320": [
+[
+"Croque Minute",
+"restaurant",
+3.6,
+1.8,
+"",
+""
+],
+[
+"Montmartre Village",
+"gift",
+10.1,
+2.2,
+"13",
+"Rue du Mont Cenis"
+]
+],
+"23002,-12135": [
+[
+"Nougat",
+"confectionery",
+3.9,
+2.2,
+"4",
+"Rue du Mont Cenis"
+]
+],
+"23078,-12029": [
+[
+"Gavroche",
+"restaurant",
+3.2,
+2.9,
+"4",
+"Rue du Mont Cenis"
+]
+],
+"22347,-12093": [
+[
+"Chez Ma Cuisine",
+"cafe",
+2.2,
+1.4,
+"",
+"Rue Norvins"
+]
+],
+"23007,-12543": [
+[
+"L'Art du Festin",
+"restaurant",
+5.7,
+1.9,
+"15",
+"Rue du Mont Cenis"
+]
+],
+"22394,-12054": [
+[
+"Starbucks",
+"cafe",
+11.2,
+2.2,
+"",
+"Rue Norvins"
+],
+[
+"Au Petit Comptoir",
+"fast_food",
+16.7,
+2.9,
+"",
+""
+]
+],
+"21731,-12328": [
+[
+"Galerie Butte Montmartre",
+"gift",
+2.5,
+1.6,
+"1",
+"Rue des Saules"
+]
+],
+"23559,-12311": [
+[
+"Au Cœur Couronné",
+"fast_food",
+-3.3,
+1.4,
+"44",
+"Rue du Chevalier de la Barre"
+],
+[
+"Galerie du Chevalier",
+"gift",
+3.7,
+1.6,
+"42",
+"Rue du Chevalier de la Barre"
+],
+[
+"La Capsule",
+"gift",
+9.2,
+1.3,
+"42",
+"Rue du Chevalier de la Barre"
+]
+],
+"17426,7893": [
+[
+"Buckingham Bar",
+"pub",
+3.9,
+5.0,
+"32",
+"Rue Saint-Augustin"
+]
+],
+"19309,-7800": [
+[
+"Les Apôtres de Pigalle",
+"restaurant",
+4.5,
+2.3,
+"2",
+"Rue Germain Pilon"
+]
+],
+"17246,-12752": [
+[
+"Un amor de bistro",
+"cafe",
+2.3,
+1.7,
+"24",
+"Rue Caulaincourt"
+]
+],
+"-720,8689": [
+[
+"Jacquemus",
+"clothes",
+5.8,
+1.9,
+"",
+""
+]
+],
+"-940,8364": [
+[
+"Marni",
+"clothes",
+-5.3,
+2.4,
+"",
+""
+]
+],
+"-2624,5468": [
+[
+"Burger King",
+"fast_food",
+8.8,
+5.3,
+"",
+""
+]
+],
+"21863,-12146": [
+[
+"Le Tire-Bouchon",
+"restaurant",
+9.5,
+2.1,
+"",
+""
+]
+],
+"15465,80": [
+[
+"Galeries du Diamant",
+"jewelry",
+2.0,
+1.8,
+"",
+""
+],
+[
+"Braun Notes",
+"cafe",
+9.4,
+2.3,
+"31-33",
+"Rue de Mogador"
+]
+],
+"-23388,5357": [
+[
+"CocciMarket",
+"convenience",
+2.6,
+1.9,
+"",
+""
+],
+[
+"Brasserie de la Porte Dauphine",
+"restaurant",
+13.6,
+4.3,
+"",
+""
+]
+],
+"15207,-956": [
+[
+"Lémoni Café - Trinité",
+"restaurant",
+2.9,
+2.2,
+"5",
+"Rue de Clichy"
+]
+],
+"20144,-7311": [
+[
+"Bouillon Pigalle",
+"restaurant",
+5.1,
+3.9,
+"22",
+"Boulevard de Clichy"
+]
+],
+"21857,-12031": [
+[
+"La Brasserie Thai",
+"restaurant",
+6.0,
+1.6,
+"5",
+"Rue Poulbot"
+]
+],
+"17634,3675": [
+[
+"Comutitres",
+"company",
+20.9,
+10.8,
+"",
+""
+]
+],
+"17669,-8415": [
+[
+"Hôtel Le Chat Noir",
+"hotel",
+3.5,
+2.9,
+"68",
+"Boulevard de Clichy"
+],
+[
+"Le Chat Noir",
+"restaurant",
+9.0,
+2.6,
+"68",
+"Boulevard de Clichy"
+]
+],
+"21718,-12230": [
+[
+"La Trouvaille",
+"gift",
+-1.6,
+1.7,
+"",
+""
+]
+],
+"21890,-12375": [
+[
+"La Bonne Franquette",
+"restaurant",
+4.1,
+1.5,
+"18",
+"Rue Saint-Rustique"
+]
+],
+"22299,-12127": [
+[
+"La goutte de lait",
+"ice_cream",
+5.1,
+1.5,
+"",
+"Rue Norvins"
+]
+],
+"22223,-12165": [
+[
+"Le Vieux Chalet",
+"restaurant",
+1.9,
+1.2,
+"14B",
+"Rue Norvins"
+]
+],
+"22147,-12195": [
+[
+"Biscuiterie de Montmartre",
+"confectionery",
+2.7,
+1.9,
+"",
+"Rue Norvins"
+]
+],
+"22114,-12136": [
+[
+"Charme Souvenirs",
+"gift",
+2.2,
+1.5,
+"5",
+"Rue Norvins"
+],
+[
+"Sacré Souvenirs",
+"gift",
+5.1,
+1.4,
+"5",
+"Rue Norvins"
+]
+],
+"23241,-12318": [
+[
+"Le Chat Noir",
+"gift",
+2.5,
+1.3,
+"57",
+"Rue du Chevalier de la Barre"
+]
+],
+"23266,-12381": [
+[
+"Sacré-Cœur Souvenirs",
+"gift",
+2.7,
+1.2,
+"48",
+"Rue du Chevalier de la Barre"
+],
+[
+"Iris Galerie",
+"gift",
+10.3,
+1.5,
+"48",
+"Rue du Chevalier de la Barre"
+],
+[
+"La Savonnerie de Montmartre",
+"gift",
+17.5,
+1.4,
+"46",
+"Rue du Chevalier de la Barre"
+]
+],
+"17030,9367": [
+[
+"Jonak",
+"shoes",
+-5.3,
+6.1,
+"",
+""
+],
+[
+"Midoré",
+"bakery",
+5.3,
+1.5,
+"3",
+"Rue Danielle Casanova"
+]
+],
+"16872,9314": [
+[
+"Bean",
+"restaurant",
+3.3,
+1.7,
+"",
+""
+]
+],
+"16752,9170": [
+[
+"Mister Garden",
+"fast_food",
+8.6,
+4.4,
+"8",
+"Rue Danielle Casanova"
+]
+],
+"16763,9277": [
+[
+"Sista Place",
+"restaurant",
+6.3,
+2.0,
+"",
+""
+],
+[
+"Gems Secret",
+"jewelry",
+13.3,
+2.3,
+"",
+""
+]
+],
+"16548,9206": [
+[
+"Spok",
+"fast_food",
+4.6,
+1.7,
+"",
+"Rue Danielle Casanova"
+],
+[
+"Ilia",
+"restaurant",
+11.0,
+4.1,
+"",
+""
+],
+[
+"Kim",
+"restaurant",
+14.7,
+2.4,
+"",
+""
+]
+],
+"20406,-15211": [
+[
+"Au Rêve",
+"bar",
+2.7,
+1.1,
+"89",
+"Rue Caulaincourt"
+]
+],
+"19057,-4223": [
+[
+"La cave de Lorette",
+"alcohol",
+6.8,
+4.0,
+"",
+""
+]
+],
+"583,6700": [
+[
+"Kinugawa Matignon",
+"restaurant",
+11.2,
+7.8,
+"",
+""
+]
+],
+"18673,-4839": [
+[
+"Komorebi Paris",
+"cafe",
+5.3,
+4.9,
+"56",
+"Rue Catherine de La Rochefoucauld"
+],
+[
+"Kikou",
+"restaurant",
+11.0,
+1.6,
+"",
+""
+]
+],
+"17796,9658": [
+[
+"Komikku",
+"anime",
+5.6,
+4.3,
+"",
+""
+]
+],
+"19472,-14956": [
+[
+"Tonton de la Butte",
+"restaurant",
+30.4,
+3.4,
+"",
+""
+],
+[
+"Café de la Butte",
+"cafe",
+38.2,
+4.9,
+"",
+""
+]
+],
+"16634,9234": [
+[
+"Atelier Du Veau",
+"fast_food",
+6.4,
+2.1,
+"",
+""
+]
+],
+"-4133,6742": [
+[
+"Le Pichet de Paris",
+"restaurant",
+-3.0,
+3.4,
+"",
+""
+],
+[
+"Montale Parfums",
+"cosmetics",
+5.7,
+3.6,
+"",
+"Rue Pierre Charron"
+]
+],
+"-4605,5145": [
+[
+"Foncière Lyonaise",
+"bank",
+3.0,
+11.8,
+"",
+""
+],
+[
+"86 Champs",
+"cafe",
+27.5,
+1.7,
+"",
+""
+],
+[
+"Hermès",
+"clothes",
+49.2,
+1.8,
+"",
+""
+],
+[
+"DRAEGER",
+"clothes",
+50.0,
+9.8,
+"",
+""
+]
+],
+"17667,7853": [
+[
+"Terres d'Aventure",
+"travel_agent",
+2.6,
+1.9,
+"",
+""
+]
+],
+"14819,-9931": [
+[
+"Le Grand Phénicien",
+"restaurant",
+12.4,
+1.9,
+"4",
+"Rue Caulaincourt"
+]
+],
+"23311,-12311": [
+[
+"Grenouilles",
+"fast_food",
+2.8,
+1.4,
+"55",
+"Rue du Chevalier de la Barre"
+]
+],
+"21938,-12143": [
+[
+"Le Poulbot",
+"restaurant",
+4.8,
+1.9,
+"3",
+"Rue Poulbot"
+]
+],
+"15338,1177": [
+[
+"Wok Addict",
+"restaurant",
+-8.7,
+2.9,
+"",
+""
+]
+],
+"19349,-7180": [
+[
+"Sexodrome",
+"erotic",
+8.0,
+3.0,
+"23",
+"Boulevard de Clichy"
+]
+],
+"19564,-7082": [
+[
+"Lingerie Lust",
+"erotic",
+3.3,
+2.2,
+"19",
+"Boulevard de Clichy"
+]
+],
+"18874,-7394": [
+[
+"Galactica",
+"erotic",
+4.3,
+1.5,
+"31",
+"Boulevard de Clichy"
+]
+],
+"18712,-7467": [
+[
+"Super Market",
+"convenience",
+3.2,
+1.7,
+"33",
+"Boulevard de Clichy"
+],
+[
+"Le 33",
+"erotic",
+6.9,
+1.2,
+"33",
+"Boulevard de Clichy"
+],
+[
+"Sex Shop",
+"erotic",
+16.3,
+1.5,
+"33 bis",
+"Boulevard de Clichy"
+],
+[
+"Sex Shop Video",
+"erotic",
+22.4,
+1.4,
+"33 bis",
+"Boulevard de Clichy"
+]
+],
+"19006,-7334": [
+[
+"Cassandra",
+"erotic",
+10.4,
+2.2,
+"29",
+"Boulevard de Clichy"
+],
+[
+"La Nuit Blanche",
+"restaurant",
+16.7,
+2.4,
+"39",
+"Boulevard de Clichy"
+]
+],
+"18506,-7560": [
+[
+"Love Story",
+"erotic",
+6.1,
+1.5,
+"37",
+"Boulevard de Clichy"
+],
+[
+"Toys Palace",
+"erotic",
+14.3,
+1.4,
+"37",
+"Boulevard de Clichy"
+]
+],
+"17188,-8154": [
+[
+"Toys Star",
+"erotic",
+2.9,
+2.1,
+"53",
+"Boulevard de Clichy"
+]
+],
+"17292,-8107": [
+[
+"Porno Shop",
+"erotic",
+5.6,
+2.9,
+"51",
+"Boulevard de Clichy"
+]
+],
+"17402,-8058": [
+[
+"Fantasy",
+"erotic",
+4.6,
+2.9,
+"51",
+"Boulevard de Clichy"
+],
+[
+"Sex Shop",
+"erotic",
+11.9,
+2.9,
+"51",
+"Boulevard de Clichy"
+]
+],
+"18055,-7764": [
+[
+"Sexy Store",
+"erotic",
+9.8,
+2.4,
+"41",
+"Boulevard de Clichy"
+],
+[
+"Sex Shop",
+"erotic",
+14.9,
+2.6,
+"41",
+"Boulevard de Clichy"
+]
+],
+"17360,-8551": [
+[
+"Apou Market",
+"convenience",
+1.5,
+2.5,
+"74",
+"Boulevard de Clichy"
+],
+[
+"Drasti Souvenir",
+"gift",
+6.5,
+2.6,
+"74",
+"Boulevard de Clichy"
+]
+],
+"17451,-8511": [
+[
+"Be You Apart'Hotel",
+"hotel",
+4.1,
+2.6,
+"72",
+"Boulevard de Clichy"
+]
+],
+"17551,-8467": [
+[
+"Sex Shop",
+"erotic",
+2.6,
+2.5,
+"70",
+"Boulevard de Clichy"
+]
+],
+"15366,-8904": [
+[
+"Les Cocottes",
+"erotic",
+2.7,
+3.3,
+"75",
+"Boulevard de Clichy"
+],
+[
+"Maison Ernest",
+"shoes",
+7.0,
+3.8,
+"75",
+"Boulevard de Clichy"
+]
+],
+"15630,-8811": [
+[
+"Sex Toys",
+"erotic",
+6.7,
+3.1,
+"71",
+"Boulevard de Clichy"
+]
+],
+"18490,-8037": [
+[
+"Sex Shop",
+"erotic",
+2.4,
+2.3,
+"52",
+"Boulevard de Clichy"
+]
+],
+"19082,-7768": [
+[
+"Hôtel Leon",
+"hotel",
+2.0,
+2.1,
+"40",
+"Boulevard de Clichy"
+],
+[
+"Souvenirs Sexy",
+"erotic",
+4.9,
+1.9,
+"40",
+"Boulevard de Clichy"
+]
+],
+"19472,-7124": [
+[
+"CocciMarket",
+"convenience",
+4.0,
+2.1,
+"",
+""
+],
+[
+"Mercure Paris Pigalle Sacré Cœur",
+"hotel",
+9.1,
+2.4,
+"21",
+"Boulevard de Clichy"
+]
+],
+"17019,-8703": [
+[
+"Réauté Chocolat",
+"chocolate",
+27.5,
+2.2,
+"78",
+"Boulevard de Clichy"
+]
+],
+"19657,-7004": [
+[
+"Les Vedettes",
+"restaurant",
+1.0,
+2.6,
+"13",
+""
+]
+],
+"19814,-7435": [
+[
+"Kebab Fresh Tacos",
+"fast_food",
+2.7,
+2.1,
+"28",
+"Boulevard de Clichy"
+]
+],
+"19934,-7382": [
+[
+"Aux Noctambules",
+"bar",
+3.1,
+2.5,
+"24",
+"Boulevard de Clichy"
+]
+],
+"19151,-7737": [
+[
+"L'Époque",
+"cafe",
+6.0,
+1.9,
+"",
+""
+]
+],
+"16095,-8554": [
+[
+"Rouge Bis",
+"restaurant",
+11.1,
+3.4,
+"2",
+"Rue de Bruxelles"
+]
+],
+"15728,-8776": [
+[
+"New Girls",
+"erotic",
+6.7,
+3.2,
+"69",
+"Boulevard de Clichy"
+]
+],
+"17471,8885": [
+[
+"Banque BCP",
+"bank",
+1.4,
+2.2,
+"",
+""
+]
+],
+"17192,8006": [
+[
+"De Fursac",
+"clothes",
+9.1,
+4.7,
+"",
+""
+]
+],
+"17197,9988": [
+[
+"Mephisto",
+"shoes",
+8.1,
+6.4,
+"",
+""
+]
+],
+"15502,-8856": [
+[
+"Black and White",
+"fast_food",
+4.4,
+3.7,
+"73",
+"Boulevard de Clichy"
+],
+[
+"Les Princesses",
+"erotic",
+13.7,
+2.9,
+"73",
+"Boulevard de Clichy"
+]
+],
+"20418,-7244": [
+[
+"Bouillon Service Pigalle",
+"convenience",
+4.1,
+3.8,
+"18",
+"Boulevard de Clichy"
+]
+],
+"19631,-7521": [
+[
+"Chope-Moi",
+"restaurant",
+3.7,
+1.4,
+"32",
+"Boulevard de Clichy"
+]
+],
+"18314,-8117": [
+[
+"MG Opticiens",
+"optician",
+9.3,
+2.6,
+"56",
+"Boulevard de Clichy"
+],
+[
+"Dounia",
+"fast_food",
+13.1,
+2.6,
+"56",
+"Boulevard de Clichy"
+]
+],
+"18198,-8169": [
+[
+"Couche Tard Market",
+"convenience",
+2.6,
+2.6,
+"60",
+"Boulevard de Clichy"
+]
+],
+"18064,-8230": [
+[
+"Falafel Salle au 1er Étage",
+"fast_food",
+11.2,
+2.6,
+"62",
+"Boulevard de Clichy"
+],
+[
+"Tabac Totem",
+"tobacco",
+16.6,
+2.7,
+"62",
+"Boulevard de Clichy"
+]
+],
+"16698,-8906": [
+[
+"Crêperie Elo",
+"fast_food",
+0.5,
+1.7,
+"1",
+"Rue Lepic"
+],
+[
+"Rania Souvenir",
+"gift",
+3.8,
+2.2,
+"1",
+"Rue Lepic"
+]
+],
+"15918,-9147": [
+[
+"Théâtre des Deux Ânes",
+"theatre",
+-2.7,
+3.8,
+"100",
+"Boulevard de Clichy"
+],
+[
+"Rani Mode",
+"clothes",
+4.5,
+2.8,
+"",
+""
+]
+],
+"15675,-9234": [
+[
+"IT Trattoria",
+"restaurant",
+5.0,
+3.5,
+"104",
+"Boulevard de Clichy"
+]
+],
+"15544,-9279": [
+[
+"Marinisa",
+"restaurant",
+3.3,
+3.1,
+"106",
+"Boulevard de Clichy"
+],
+[
+"Scuderia Del Mulino",
+"restaurant",
+10.7,
+3.3,
+"106",
+"Boulevard de Clichy"
+]
+],
+"15410,-9327": [
+[
+"Le Black Pearl",
+"bar",
+3.4,
+3.2,
+"108",
+"Boulevard de Clichy"
+],
+[
+"Le Boucan",
+"bar",
+10.5,
+2.9,
+"108",
+"Boulevard de Clichy"
+]
+],
+"14912,-9503": [
+[
+"The Harp Bar",
+"bar",
+4.0,
+2.4,
+"",
+""
+]
+],
+"14781,-9549": [
+[
+"Safia Souvenir",
+"gift",
+9.5,
+2.4,
+"",
+""
+]
+],
+"16115,-8428": [
+[
+"BBP Pigalle",
+"bar",
+14.0,
+2.2,
+"",
+""
+]
+],
+"15758,1185": [
+[
+"Matmut",
+"insurance",
+2.1,
+1.6,
+"",
+""
+],
+[
+"Mian Fan",
+"fast_food",
+23.0,
+2.0,
+"20;21",
+"Rue de Mogador"
+]
+],
+"-9139,2426": [
+[
+"Café de Paris",
+"cafe",
+-3.1,
+1.5,
+"",
+""
+]
+],
+"17029,10798": [
+[
+"Sanjo",
+"restaurant",
+10.9,
+2.2,
+"",
+""
+]
+],
+"16944,9338": [
+[
+"Seoul Opera",
+"restaurant",
+3.6,
+1.1,
+"5",
+"Rue Danielle Casanova"
+]
+],
+"15806,1484": [
+[
+"Comme à Lisbonne",
+"deli",
+-0.3,
+1.9,
+"20",
+"Rue de Mogador"
+],
+[
+"Joubert Voyages",
+"travel_agency",
+7.2,
+1.6,
+"",
+""
+]
+],
+"16614,-12317": [
+[
+"Nathan Supermarket",
+"convenience",
+10.3,
+3.0,
+"",
+""
+],
+[
+"Biocoop",
+"supermarket",
+29.0,
+2.3,
+"11-13",
+"Rue Caulaincourt"
+]
+],
+"18284,9830": [
+[
+"Larry",
+"optician",
+-8.7,
+3.3,
+"",
+""
+],
+[
+"Pedone",
+"cafe",
+-3.1,
+2.9,
+"",
+""
+],
+[
+"Coiffirst Opéra",
+"hairdresser",
+3.6,
+2.7,
+"53",
+"Rue des Petits Champs"
+],
+[
+"Coco",
+"cafe",
+9.0,
+2.6,
+"53",
+"Rue des Petits Champs"
+]
+],
+"16834,871": [
+[
+"Kongfu Pâte",
+"restaurant",
+6.6,
+1.8,
+"",
+""
+]
+],
+"23529,17400": [
+[
+"miliboo",
+"furniture",
+3.2,
+4.2,
+"",
+""
+]
+],
+"16867,-7761": [
+[
+"La descente du Moulin",
+"bar",
+6.6,
+3.6,
+"37",
+"Rue Pierre Fontaine"
+]
+],
+"16202,1596": [
+[
+"Le Dahlia",
+"restaurant",
+2.8,
+1.7,
+"",
+""
+],
+[
+"Café Nata",
+"restaurant",
+7.5,
+1.7,
+"5",
+"Rue Joubert"
+],
+[
+"Shiki Sushi",
+"restaurant",
+13.6,
+1.5,
+"",
+""
+]
+],
+"16185,1499": [
+[
+"American body art",
+"tattoo",
+2.9,
+1.4,
+"",
+""
+],
+[
+"Shanghai Saveur",
+"restaurant",
+8.2,
+1.3,
+"",
+""
+]
+],
+"20758,-7587": [
+[
+"Les Rituelles",
+"clothes",
+2.8,
+1.9,
+"6",
+"Rue Houdon"
+]
+],
+"16822,-7847": [
+[
+"Hôtel Moulin Plaza",
+"hotel",
+4.3,
+3.5,
+"39",
+"Rue Pierre Fontaine"
+]
+],
+"18636,-13811": [
+[
+"Marcel",
+"restaurant",
+1.6,
+2.9,
+"1",
+"Villa Léandre"
+]
+],
+"-12285,1348": [
+[
+"Aston Martin",
+"car",
+2.7,
+2.7,
+"",
+""
+]
+],
+"-12456,3566": [
+[
+"Zadig & Voltaire",
+"clothes",
+6.1,
+2.9,
+"",
+""
+],
+[
+"Fruttini",
+"pastry",
+20.5,
+2.7,
+"3",
+"Avenue Victor Hugo"
+],
+[
+"Apostrophe",
+"clothes",
+31.3,
+2.4,
+"",
+""
+]
+],
+"17764,8124": [
+[
+"K1ze",
+"pub",
+5.0,
+2.8,
+"15",
+"Rue Gaillon"
+]
+],
+"19206,-15138": [
+[
+"Mignon café",
+"restaurant",
+4.9,
+1.8,
+"",
+""
+]
+],
+"16662,9645": [
+[
+"Per lei",
+"jewelry",
+3.0,
+3.2,
+"",
+""
+],
+[
+"Pokégo Saint Honoré",
+"restaurant",
+9.7,
+3.3,
+"",
+""
+],
+[
+"Marc Le Bihan",
+"optician",
+20.0,
+3.7,
+"",
+""
+]
+],
+"18127,-14431": [
+[
+"Pâtisserie Boulangerie Boris Lumé",
+"bakery",
+2.8,
+0.9,
+"48",
+"Rue Caulaincourt"
+]
+],
+"15579,-8248": [
+[
+"Rufezahoq",
+"computer",
+2.0,
+1.1,
+"9",
+"Rue de Bruxelles"
+]
+],
+"-3040,6961": [
+[
+"Coiffirst Marbeuf",
+"hairdresser",
+4.7,
+2.6,
+"",
+""
+],
+[
+"Fortwenger",
+"deli",
+10.0,
+2.9,
+"",
+""
+]
+],
+"-1633,6001": [
+[
+"La Cervoise",
+"restaurant",
+4.6,
+3.9,
+"",
+""
+],
+[
+"Moka Brunch & Coffee",
+"cafe",
+7.2,
+0.4,
+"11",
+"Rue du Colisée"
+]
+],
+"22838,16398": [
+[
+"Wagyu Restaurant 1129",
+"restaurant",
+-4.0,
+5.5,
+"",
+""
+],
+[
+"Martine et Nous",
+"second_hand",
+3.5,
+2.1,
+"",
+""
+],
+[
+"Chez Alexandre",
+"fast_food",
+17.9,
+4.1,
+"",
+""
+]
+],
+"15141,-1139": [
+[
+"Quai des Pêcheurs",
+"restaurant",
+9.2,
+4.9,
+"",
+""
+],
+[
+"Raphaël H.",
+"fast_food",
+17.6,
+2.4,
+"",
+""
+],
+[
+"Jacaranda De Madagascar",
+"travel_agency",
+29.1,
+2.5,
+"",
+""
+]
+],
+"15243,-10162": [
+[
+"Paris Montmartre 18ème",
+"hotel",
+-0.3,
+-2.1,
+"",
+""
+]
+],
+"18283,9705": [
+[
+"Boulangerie Joseph",
+"bakery",
+2.2,
+3.0,
+"",
+""
+],
+[
+"Baboo Tea",
+"cafe",
+8.7,
+3.0,
+"",
+""
+]
+],
+"15576,695": [
+[
+"Green Notes",
+"fast_food",
+18.5,
+2.1,
+"",
+""
+],
+[
+"Mian Fan",
+"fast_food",
+23.8,
+2.4,
+"",
+""
+],
+[
+"Mogador Voyages",
+"travel_agency",
+28.7,
+2.5,
+"27",
+"Rue de Mogador"
+]
+],
+"18061,-14310": [
+[
+"Mastino",
+"restaurant",
+2.1,
+2.8,
+"46",
+"Rue Caulaincourt"
+]
+],
+"17594,-9100": [
+[
+"Hair Ben's",
+"hairdresser",
+2.2,
+7.2,
+"6",
+"Rue Coustou"
+],
+[
+"Top Style",
+"hairdresser",
+2.4,
+2.3,
+"6",
+"Rue Coustou"
+]
+],
+"17173,-9327": [
+[
+"Pizza Pépone",
+"restaurant",
+3.2,
+2.4,
+"10",
+"Rue Lepic"
+],
+[
+"Franck Provost",
+"hairdresser",
+9.9,
+3.4,
+"10",
+"Rue Lepic"
+]
+],
+"17933,12961": [
+[
+"Métal Flaque",
+"clothes",
+9.2,
+5.5,
+"",
+""
+],
+[
+"Havas Voyages",
+"travel_agency",
+23.2,
+1.3,
+"11",
+"Rue de l'Échelle"
+]
+],
+"17596,12826": [
+[
+"Mee",
+"restaurant",
+6.9,
+2.6,
+"",
+"Rue d'Argenteuil"
+],
+[
+"Cohle Gallery",
+"art",
+13.9,
+3.3,
+"",
+""
+],
+[
+"Christophe Chiron",
+"insurance",
+18.7,
+4.0,
+"",
+""
+]
+],
+"16863,9627": [
+[
+"Gambino",
+"restaurant",
+4.5,
+3.5,
+"",
+""
+]
+],
+"16169,-7750": [
+[
+"Tsubame",
+"restaurant",
+1.2,
+1.3,
+"40",
+"Rue de Douai"
+],
+[
+"Carte blanche",
+"bar",
+13.3,
+-0.0,
+"",
+""
+]
+],
+"17597,-1070": [
+[
+"Phoenix 孔雀",
+"restaurant",
+10.1,
+1.8,
+"54",
+"Rue Saint-Lazare"
+]
+],
+"16542,5319": [
+[
+"Zara",
+"clothes",
+10.4,
+1.7,
+"",
+""
+]
+],
+"-2655,6871": [
+[
+"Maje",
+"clothes",
+5.0,
+5.0,
+"",
+""
+]
+],
+"21075,-7089": [
+[
+"Abuela",
+"bar",
+-2.3,
+2.2,
+"",
+""
+],
+[
+"Edward & Sons",
+"pub",
+1.6,
+3.1,
+"",
+""
+]
+],
+"20907,-7127": [
+[
+"Noor",
+"fast_food",
+5.2,
+3.0,
+"",
+""
+]
+],
+"19229,-5910": [
+[
+"Le Quetzal",
+"fast_food",
+5.9,
+2.6,
+"",
+""
+]
+],
+"18201,-4818": [
+[
+"Les Quatre Saisons",
+"greengrocer",
+8.4,
+1.6,
+"",
+""
+],
+[
+"Le 17.45 Pigalle",
+"restaurant",
+15.6,
+2.7,
+"1",
+"Rue Chaptal"
+]
+],
+"20711,-7170": [
+[
+"Pigalle Souvenirs",
+"gift",
+6.9,
+1.6,
+"",
+""
+]
+],
+"18063,-4517": [
+[
+"Frescolet",
+"cheese",
+3.7,
+1.2,
+"",
+""
+]
+],
+"17246,-3575": [
+[
+"Momoka",
+"restaurant",
+10.0,
+1.6,
+"24",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"17682,-4093": [
+[
+"Guinot",
+"beauty",
+4.8,
+1.4,
+"",
+""
+]
+],
+"16856,-3100": [
+[
+"L'Atelier d'Agnès",
+"florist",
+2.8,
+1.7,
+"16",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"17995,10645": [
+[
+"Avalon",
+"bag",
+17.2,
+11.4,
+"",
+""
+],
+[
+"Mario Dessuti",
+"clothes",
+20.4,
+7.2,
+"",
+""
+],
+[
+"Birkenstock",
+"shoes",
+22.8,
+2.7,
+"",
+""
+]
+],
+"18004,10544": [
+[
+"Banque Palatine",
+"bank",
+3.8,
+3.8,
+"24bis",
+"Avenue de l'Opéra"
+]
+],
+"17684,3377": [
+[
+"France Chaussures",
+"shoes",
+1.8,
+1.8,
+"",
+""
+],
+[
+"Flores",
+"bar",
+5.4,
+0.6,
+"34",
+"Boulevard Haussmann"
+]
+],
+"20061,-5486": [
+[
+"Luppolo Bar À Bière Paris",
+"bar",
+6.3,
+2.8,
+"31",
+"Rue Victor Massé"
+]
+],
+"16453,-2715": [
+[
+"L'Inattendu",
+"restaurant",
+17.1,
+3.0,
+"9b",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"18305,-4773": [
+[
+"Les 3 Coqs",
+"butcher",
+14.2,
+0.4,
+"",
+""
+]
+],
+"17781,-4212": [
+[
+"Léa Lee",
+"hairdresser",
+3.1,
+0.2,
+"",
+""
+]
+],
+"19060,-5766": [
+[
+"La Maison Lautrec",
+"restaurant",
+1.4,
+1.5,
+"",
+""
+]
+],
+"18815,-5176": [
+[
+"Lavpro",
+"laundry",
+3.3,
+1.5,
+"",
+""
+],
+[
+"SwissLife",
+"insurance",
+10.2,
+0.8,
+"",
+""
+]
+],
+"17955,13763": [
+[
+"Café de la Régence",
+"cafe",
+7.5,
+3.7,
+"",
+""
+]
+],
+"20433,-14749": [
+[
+"CIC",
+"bank",
+16.4,
+5.1,
+"",
+""
+]
+],
+"20033,-14777": [
+[
+"CIC",
+"bank",
+11.4,
+4.4,
+"",
+""
+]
+],
+"19511,-15157": [
+[
+"Vue sur Montmartre",
+"optician",
+3.9,
+5.8,
+"",
+""
+],
+[
+"Café de la Butte",
+"cafe",
+8.9,
+4.8,
+"",
+""
+]
+],
+"19932,-15182": [
+[
+"Nicolas",
+"alcohol",
+10.0,
+3.5,
+"",
+""
+]
+],
+"20273,-14837": [
+[
+"Librarie l'Attrape Cœur",
+"books",
+21.2,
+3.0,
+"",
+""
+]
+],
+"15095,-8640": [
+[
+"Capil'Hair Partners Diffusion",
+"hairdresser",
+12.8,
+4.4,
+"6",
+"Rue Pierre Haret"
+]
+],
+"16263,6660": [
+[
+"Caisse d'Épargne",
+"bank",
+2.3,
+4.3,
+"",
+""
+]
+],
+"18326,-15016": [
+[
+"Aname",
+"restaurant",
+3.6,
+2.7,
+"57",
+"Rue Caulaincourt"
+]
+],
+"16777,-7934": [
+[
+"Dulcinea",
+"restaurant",
+4.5,
+2.3,
+"",
+""
+]
+],
+"18210,-14612": [
+[
+"La Cave Caulaincourt",
+"wine",
+10.0,
+2.1,
+"",
+""
+]
+],
+"16773,-3000": [
+[
+"Le Cabanon Pigalle",
+"bar",
+7.6,
+2.2,
+"14",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"17640,-3790": [
+[
+"Uncino",
+"restaurant",
+3.1,
+2.8,
+"31",
+"Rue La Bruyère"
+],
+[
+"Ola Kala",
+"restaurant",
+8.9,
+2.5,
+"31",
+"Rue La Bruyère"
+]
+],
+"17201,11331": [
+[
+"Maison de la Nouvelle Aquitaine",
+"information",
+5.7,
+3.0,
+"",
+""
+]
+],
+"17038,10097": [
+[
+"Or Coiffure",
+"hairdresser",
+5.2,
+1.8,
+"",
+""
+],
+[
+"Brûlerie Saint Roch",
+"coffee",
+10.7,
+1.9,
+"",
+""
+]
+],
+"16946,10562": [
+[
+"Comptoir Sud Pacifique",
+"perfumery",
+-5.4,
+9.6,
+"",
+""
+],
+[
+"Maison Cocoon",
+"beauty",
+-2.8,
+1.6,
+"",
+""
+],
+[
+"Veronica Marucci",
+"fashion_accessories",
+2.5,
+1.9,
+"",
+""
+]
+],
+"17151,11154": [
+[
+"Yamato Transport",
+"motorcycle",
+2.8,
+2.2,
+"",
+""
+]
+],
+"18377,10674": [
+[
+"On the Bab",
+"restaurant",
+11.7,
+2.3,
+"",
+""
+]
+],
+"18569,-5220": [
+[
+"Monkey Pigalle",
+"bar",
+2.8,
+1.6,
+"",
+""
+],
+[
+"Omri",
+"estate_agent",
+6.9,
+0.8,
+"",
+""
+],
+[
+"Lash Studio",
+"beauty",
+8.5,
+0.4,
+"",
+""
+],
+[
+"MC serrurerie",
+"locksmith",
+11.0,
+0.5,
+"",
+""
+]
+],
+"18206,-4669": [
+[
+"Le Mondain",
+"pub",
+1.6,
+0.2,
+"",
+""
+],
+[
+"Le Subterfuge",
+"bar",
+4.3,
+0.3,
+"",
+""
+],
+[
+"Monsieur Le Zinc Pigalle",
+"bar",
+6.5,
+-0.7,
+"",
+""
+]
+],
+"17994,-4445": [
+[
+"Kanna Tanna",
+"restaurant",
+-0.0,
+-0.5,
+"",
+""
+],
+[
+"Informatique Consommables Imprimantes",
+"computer",
+1.2,
+-0.3,
+"",
+""
+]
+],
+"16634,-2989": [
+[
+"Assistance Audit Action Informatique",
+"computer",
+12.2,
+2.8,
+"",
+""
+]
+],
+"16364,-2579": [
+[
+"Mingyue",
+"massage",
+8.5,
+1.7,
+"",
+""
+]
+],
+"16308,-2494": [
+[
+"Bistrot Albert",
+"restaurant",
+2.6,
+1.3,
+"",
+""
+],
+[
+"Styles et Creation",
+"clothes",
+8.1,
+1.8,
+"",
+""
+]
+],
+"23139,17174": [
+[
+"Subdued",
+"clothes",
+5.7,
+1.3,
+"87",
+"Rue de Rivoli"
+]
+],
+"-5557,5484": [
+[
+"Nike",
+"clothes",
+2.9,
+4.9,
+"",
+""
+]
+],
+"-6479,5430": [
+[
+"Hôtel Barrière Le Fouquet's",
+"hotel",
+15.2,
+6.7,
+"",
+""
+]
+],
+"-5070,5919": [
+[
+"Le Bar Ladurée",
+"pastry",
+7.9,
+2.6,
+"",
+""
+]
+],
+"-5740,5766": [
+[
+"Paillettes",
+"restaurant",
+71.6,
+2.2,
+"",
+""
+]
+],
+"-6885,5516": [
+[
+"Kenzo",
+"clothes",
+4.6,
+1.8,
+"",
+""
+]
+],
+"-7173,4913": [
+[
+"Raspoutine",
+"nightclub",
+22.6,
+6.7,
+"",
+""
+]
+],
+"19356,-15147": [
+[
+"Le Bistrot du Maquis",
+"restaurant",
+9.1,
+1.5,
+"",
+""
+]
+],
+"18549,-13921": [
+[
+"Junot Immobilier",
+"estate_agent",
+8.6,
+4.1,
+"",
+""
+]
+],
+"19331,-13262": [
+[
+"Jean-Pierre Quemoun",
+"accountant",
+3.9,
+3.7,
+"",
+""
+],
+[
+"Junot Immobilier",
+"estate_agent",
+16.3,
+4.0,
+"",
+""
+]
+],
+"20612,-7308": [
+[
+"Subway",
+"fast_food",
+4.2,
+2.3,
+"",
+""
+],
+[
+"KFC",
+"fast_food",
+16.2,
+3.1,
+"16",
+"Boulevard de Clichy"
+]
+],
+"18644,-13650": [
+[
+"Junot Immobilier",
+"estate_agent",
+8.9,
+2.6,
+"",
+""
+]
+],
+"17990,13364": [
+[
+"Pendino",
+"restaurant",
+5.4,
+3.7,
+"",
+""
+]
+],
+"17401,11427": [
+[
+"Home",
+"furniture",
+4.2,
+3.9,
+"",
+""
+]
+],
+"17281,7602": [
+[
+"Body Minute",
+"beauty",
+5.3,
+5.8,
+"",
+""
+]
+],
+"18028,-14713": [
+[
+"Video Club de la Butte",
+"video",
+4.4,
+0.9,
+"",
+""
+]
+],
+"19711,-6302": [
+[
+"Les Trois Roses",
+"bar",
+1.5,
+0.9,
+"64",
+"Rue Jean-Baptiste Pigalle"
+],
+[
+"Dumbo",
+"fast_food",
+4.3,
+1.1,
+"64",
+"Rue Jean-Baptiste Pigalle"
+],
+[
+"Si Tai",
+"massage",
+7.8,
+0.6,
+"",
+""
+]
+],
+"18101,-4711": [
+[
+"Peco peco futaba",
+"restaurant",
+4.5,
+1.9,
+"47",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"16296,-7680": [
+[
+"Pretty beauté",
+"beauty",
+4.0,
+1.4,
+"",
+""
+],
+[
+"Aux bons copains",
+"restaurant",
+14.3,
+4.1,
+"",
+""
+]
+],
+"22782,16641": [
+[
+"Café du Musée",
+"cafe",
+0.9,
+5.4,
+"",
+""
+]
+],
+"18197,9482": [
+[
+"Café Dalayrac",
+"cafe",
+1.9,
+4.5,
+"",
+""
+]
+],
+"17151,-3942": [
+[
+"Dong Nails",
+"beauty",
+3.1,
+2.4,
+"",
+""
+],
+[
+"Banh Mi Kim",
+"restaurant",
+8.5,
+2.5,
+"37",
+"Rue La Bruyère"
+]
+],
+"15854,-2735": [
+[
+"Café Du Théatre",
+"bar",
+9.9,
+4.6,
+"",
+""
+]
+],
+"16466,-257": [
+[
+"Joya",
+"estate_agent",
+5.3,
+2.6,
+"",
+""
+]
+],
+"-2505,7626": [
+[
+"Le Marignan",
+"restaurant",
+11.8,
+1.6,
+"",
+""
+]
+],
+"19657,-6380": [
+[
+"Mitao",
+"restaurant",
+4.8,
+4.1,
+"73",
+"Rue Jean-Baptiste Pigalle"
+],
+[
+"Can Alegria",
+"restaurant",
+10.2,
+2.1,
+"",
+""
+]
+],
+"19101,-5905": [
+[
+"Guitare Collection",
+"musical_instrument",
+2.9,
+1.3,
+"2",
+"Rue de Douai"
+],
+[
+"The French Bastards",
+"bakery",
+13.6,
+1.8,
+"65",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"18494,10716": [
+[
+"Man & Travel",
+"travel_agency",
+4.5,
+1.9,
+"",
+""
+]
+],
+"16899,10370": [
+[
+"Paris Seine Immobilier",
+"estate_agent",
+12.9,
+1.1,
+"49",
+"Rue Saint-Roch"
+]
+],
+"17841,13702": [
+[
+"RedLine",
+"jewelry",
+2.4,
+2.0,
+"",
+""
+],
+[
+"Éric Kayser",
+"bakery",
+7.7,
+9.0,
+"",
+""
+]
+],
+"16697,9573": [
+[
+"Rosella",
+"hairdresser",
+2.7,
+2.8,
+"10",
+"Rue Gomboust"
+],
+[
+"Berliner - Saint Honoré",
+"fast_food",
+8.2,
+1.9,
+"10",
+"Rue Gomboust"
+]
+],
+"18063,-14779": [
+[
+"Orpi",
+"estate_agent",
+2.0,
+2.0,
+"",
+""
+]
+],
+"18911,-15447": [
+[
+"Caulaincourt Square Hotel",
+"hostel",
+11.8,
+1.0,
+"",
+""
+]
+],
+"20690,-7457": [
+[
+"L'Institut des Abbesses",
+"beauty",
+3.2,
+1.6,
+"",
+""
+],
+[
+"Raphaël",
+"hairdresser",
+11.1,
+1.2,
+"",
+""
+]
+],
+"20659,-7593": [
+[
+"Vestiaire des Parisiennes",
+"clothes",
+3.0,
+2.9,
+"5",
+"Rue Houdon"
+],
+[
+"Ayutthaya",
+"restaurant",
+10.5,
+2.5,
+"5",
+"Rue Houdon"
+]
+],
+"20807,-7875": [
+[
+"Shenaz",
+"restaurant",
+4.9,
+2.3,
+"11",
+"Rue Houdon"
+],
+[
+"Hôtel Luxelthe",
+"hotel",
+11.6,
+3.8,
+"",
+""
+]
+],
+"20773,-7809": [
+[
+"Hôtel du Trône",
+"hotel",
+3.0,
+3.6,
+"9",
+"Rue Houdon"
+]
+],
+"20724,-7716": [
+[
+"Amber M",
+"jewelry",
+3.9,
+3.2,
+"7",
+"Rue Houdon"
+],
+[
+"Le L.A.B Français",
+"deli",
+9.6,
+2.4,
+"7",
+"Rue Houdon"
+]
+],
+"16871,5995": [
+[
+"Huawei",
+"mobile_phone",
+2.4,
+3.3,
+"9",
+"Boulevard des Capucines"
+]
+],
+"18753,-5959": [
+[
+"Lao Bar",
+"bar",
+6.3,
+3.9,
+"7",
+"Rue de Douai"
+],
+[
+"Metal Guitar",
+"musical_instrument",
+9.4,
+4.2,
+"7",
+"Rue de Douai"
+]
+],
+"17755,8012": [
+[
+"Kintaro Café",
+"restaurant",
+5.8,
+1.5,
+"15",
+"Rue Gaillon"
+]
+],
+"22873,16244": [
+[
+"1129 iiniku",
+"restaurant",
+1.8,
+1.0,
+"",
+""
+],
+[
+"Duluc Détective",
+"private_investigator",
+4.2,
+1.0,
+"",
+""
+]
+],
+"17110,6939": [
+[
+"TravelWifi",
+"electronics",
+1.6,
+2.0,
+"38",
+"Avenue de l'Opéra"
+],
+[
+"Advolis Orfis",
+"accountant",
+16.9,
+2.8,
+"",
+""
+]
+],
+"17772,8331": [
+[
+"Immopret",
+"bank",
+18.6,
+3.4,
+"14",
+"Rue Gaillon"
+]
+],
+"-12657,2076": [
+[
+"Les jardins de Presbourg",
+"restaurant",
+5.3,
+5.7,
+"3",
+"Avenue de la Grande Armée"
+]
+],
+"22238,-12110": [
+[
+"La Belle Gabrielle",
+"gift",
+10.6,
+1.7,
+"3",
+"Rue Norvins"
+]
+],
+"22404,-11937": [
+[
+"Le Singe qui Lit",
+"gift",
+-3.7,
+2.3,
+"17",
+"Place du Tertre"
+]
+],
+"21776,-11816": [
+[
+"Au Clair De La Lune",
+"bar",
+4.9,
+2.6,
+"",
+""
+]
+],
+"17551,7270": [
+[
+"Mari Mari",
+"fast_food",
+7.4,
+2.2,
+"23",
+"Rue d'Antin"
+]
+],
+"15956,1490": [
+[
+"O31",
+"restaurant",
+3.0,
+1.6,
+"8",
+"Rue Joubert"
+],
+[
+"Galerie Kebab",
+"fast_food",
+8.9,
+1.4,
+"",
+""
+],
+[
+"Crêpes City",
+"fast_food",
+16.2,
+1.4,
+"",
+""
+]
+],
+"17796,-4552": [
+[
+"Maison Pigalle",
+"hotel",
+6.5,
+3.2,
+"41",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"17308,6414": [
+[
+"Planet clop",
+"e-cigarette",
+2.3,
+3.4,
+"",
+""
+],
+[
+"PMU Opéra",
+"bookmaker",
+17.5,
+3.7,
+"28",
+"Rue du Quatre Septembre"
+]
+],
+"-940,6898": [
+[
+"Galerie Elysées-26",
+"mall",
+2.4,
+2.2,
+"",
+""
+]
+],
+"18783,-5450": [
+[
+"Pratz",
+"alcohol",
+3.9,
+0.7,
+"",
+""
+],
+[
+"Pigalle Country Club",
+"nightclub",
+10.5,
+1.2,
+"",
+""
+]
+],
+"17164,-3475": [
+[
+"Charpenel Patrimoine Conseil",
+"tax_advisor",
+2.2,
+1.4,
+"",
+""
+]
+],
+"17447,11307": [
+[
+"Bistrot Pyramide",
+"restaurant",
+2.2,
+4.1,
+"",
+""
+]
+],
+"15786,7366": [
+[
+"Bank Saderat Iran",
+"bank",
+5.3,
+5.1,
+"",
+""
+]
+],
+"175,6585": [
+[
+"Virginie Serpeau de Buttet",
+"notary",
+-5.4,
+1.1,
+"",
+""
+],
+[
+"La maison de l'homme",
+"clothes",
+-2.4,
+1.4,
+"",
+""
+],
+[
+"Franprix",
+"convenience",
+11.7,
+1.4,
+"4",
+"Avenue Franklin Delano Roosevelt"
+]
+],
+"17732,7546": [
+[
+"Zakuro",
+"restaurant",
+4.2,
+2.5,
+"4",
+"Rue de Port Mahon"
+]
+],
+"22312,15929": [
+[
+"Hôtel Louvre Saint-Honoré",
+"hotel",
+1.2,
+12.0,
+"",
+""
+],
+[
+"Le Thé",
+"cafe",
+4.1,
+1.1,
+"8",
+"Rue de l'Oratoire"
+]
+],
+"17129,900": [
+[
+"Maison Départementale des Personnes Handicapées",
+"government",
+6.4,
+2.0,
+"69",
+"Rue de la Victoire"
+]
+],
+"16816,-13201": [
+[
+"Agence Principale",
+"estate_agent",
+-0.2,
+3.9,
+"",
+""
+]
+],
+"17429,-12541": [
+[
+"Digital Smoker",
+"e-cigarette",
+3.9,
+2.1,
+"",
+""
+]
+],
+"16062,1590": [
+[
+"Snack World",
+"fast_food",
+2.9,
+1.2,
+"",
+""
+],
+[
+"Caldelari",
+"hairdresser",
+9.0,
+1.6,
+"",
+""
+]
+],
+"20210,-7742": [
+[
+"Hong Kong Bien-Être",
+"massage",
+5.6,
+1.5,
+"6",
+"Rue André Antoine"
+],
+[
+"Le Bar Fondamental (LBF)",
+"bar",
+14.5,
+1.0,
+"6",
+"Rue André Antoine"
+]
+],
+"17369,-3994": [
+[
+"Oinari",
+"restaurant",
+7.1,
+0.8,
+"",
+""
+]
+],
+"18201,13517": [
+[
+"Crédit Mutuel",
+"bank",
+22.5,
+4.0,
+"",
+""
+]
+],
+"18118,13618": [
+[
+"Souvenirs of Paris",
+"gift",
+11.6,
+3.9,
+"",
+""
+]
+],
+"18022,12779": [
+[
+"O'31",
+"cafe",
+17.9,
+3.3,
+"",
+""
+],
+[
+"Jangal",
+"nightclub",
+23.3,
+4.0,
+"",
+""
+]
+],
+"17599,13671": [
+[
+"Café de Paris",
+"cafe",
+-3.1,
+3.3,
+"",
+""
+],
+[
+"Le Musset",
+"bar",
+10.5,
+7.8,
+"",
+""
+]
+],
+"17363,7502": [
+[
+"Gatt",
+"restaurant",
+5.9,
+4.2,
+"19",
+"Rue d'Antin"
+]
+],
+"18550,12655": [
+[
+"Agence nationale de l’habitat",
+"government",
+10.4,
+9.8,
+"",
+""
+]
+],
+"23360,-12301": [
+[
+"Art Tableaux",
+"gift",
+2.7,
+1.2,
+"53",
+"Rue du Chevalier de la Barre"
+]
+],
+"19678,-5543": [
+[
+"La Pédale",
+"musical_instrument",
+10.1,
+3.0,
+"37",
+"Rue Victor Massé"
+]
+],
+"18138,-4952": [
+[
+"La Padellina",
+"restaurant",
+20.2,
+3.3,
+"",
+""
+]
+],
+"18859,-5281": [
+[
+"Allianz",
+"insurance",
+1.9,
+1.8,
+"",
+""
+]
+],
+"14858,85": [
+[
+"Angélique",
+"coffee",
+2.5,
+3.1,
+"",
+""
+],
+[
+"Braun Notes",
+"cafe",
+9.7,
+2.1,
+"",
+""
+]
+],
+"15619,249": [
+[
+"Casa Cosa",
+"restaurant",
+15.2,
+1.2,
+"30",
+"Rue de Mogador"
+]
+],
+"17731,-12578": [
+[
+"La Cueva",
+"restaurant",
+0.1,
+0.6,
+"68",
+"Rue Lepic"
+]
+],
+"15768,1578": [
+[
+"Le Bex",
+"restaurant",
+4.3,
+2.5,
+"",
+""
+],
+[
+"Mian Fan - Les petites cocottes",
+"fast_food",
+5.6,
+9.1,
+"",
+""
+]
+],
+"17250,-9438": [
+[
+"Lux Bar",
+"bar",
+1.8,
+2.8,
+"12",
+"Rue Lepic"
+],
+[
+"Tabac Lepic",
+"tobacco",
+7.1,
+2.2,
+"12",
+"Rue Lepic"
+],
+[
+"Da May Fa",
+"restaurant",
+12.0,
+2.8,
+"12",
+"Rue Lepic"
+]
+],
+"23037,17437": [
+[
+"Ocarat bijoux",
+"jewelry",
+4.3,
+3.1,
+"3",
+"Rue Perrault"
+]
+],
+"18077,-5661": [
+[
+"Le Barbiche La Réplique - Pigalle",
+"bar",
+3.5,
+3.9,
+"",
+""
+]
+],
+"18008,-5793": [
+[
+"Appart de Famille Immobilier",
+"estate_agent",
+-5.5,
+2.9,
+"16",
+"Rue Pierre Fontaine"
+],
+[
+"La Serenissima",
+"restaurant",
+5.9,
+4.5,
+"",
+""
+]
+],
+"18468,-5112": [
+[
+"Nicolas",
+"alcohol",
+1.5,
+1.6,
+"",
+""
+]
+],
+"17125,6362": [
+[
+"Tiger Sugar",
+"cafe",
+6.6,
+3.1,
+"",
+""
+]
+],
+"23231,17473": [
+[
+"Notaires du Louvre - Lacotte , Massuelle et Associé",
+"notary",
+7.3,
+1.9,
+"4",
+"Rue Perrault"
+]
+],
+"21675,15637": [
+[
+"V.EYE.P Opticiens",
+"optician",
+2.2,
+1.1,
+"149",
+"Rue Saint-Honoré"
+]
+],
+"18366,14072": [
+[
+"Maroc",
+"travel_agency",
+4.1,
+3.6,
+"",
+""
+]
+],
+"15945,914": [
+[
+"La Vue Parisienne",
+"optician",
+3.6,
+2.6,
+"",
+""
+]
+],
+"15495,246": [
+[
+"Momentea",
+"cafe",
+-4.4,
+1.6,
+"",
+""
+]
+],
+"15912,1058": [
+[
+"Le Petit Carlat",
+"bar",
+1.9,
+2.0,
+"",
+""
+]
+],
+"18491,-4408": [
+[
+"La Cantine de Sam",
+"restaurant",
+9.1,
+3.5,
+"50",
+"Rue Catherine de La Rochefoucauld"
+]
+],
+"18091,-14822": [
+[
+"Le Bio de la Butte",
+"deli",
+1.7,
+1.6,
+"",
+""
+]
+],
+"18261,-14702": [
+[
+"Caulancourt Cuisines",
+"kitchen",
+6.7,
+1.9,
+"",
+""
+]
+],
+"18151,-14499": [
+[
+"Le Carafon",
+"restaurant",
+4.5,
+1.8,
+"",
+""
+]
+],
+"17869,-12579": [
+[
+"Montmartre Galabru",
+"theatre",
+-4.0,
+1.4,
+"",
+""
+]
+],
+"18318,-5200": [
+[
+"Nissi",
+"fast_food",
+5.5,
+3.3,
+"",
+""
+]
+],
+"17577,-5273": [
+[
+"Onepark",
+"company",
+6.0,
+11.6,
+"",
+""
+],
+[
+"Fagerhult",
+"company",
+18.5,
+8.9,
+"",
+""
+]
+],
+"15215,-897": [
+[
+"Upper Café",
+"cafe",
+3.7,
+2.4,
+"",
+""
+]
+],
+"10156,8771": [
+[
+"Tumi",
+"bag",
+3.7,
+3.9,
+"",
+""
+]
+],
+"16635,4989": [
+[
+"Caroll",
+"clothes",
+3.3,
+2.9,
+"",
+""
+],
+[
+"Intimissimi",
+"clothes",
+12.8,
+3.4,
+"",
+""
+]
+],
+"16589,5154": [
+[
+"Sephora",
+"cosmetics",
+8.3,
+2.3,
+"",
+""
+]
+],
+"18451,-4306": [
+[
+"Baba",
+"restaurant",
+4.7,
+3.7,
+"48",
+"Rue Catherine de La Rochefoucauld"
+],
+[
+"Yum Sake Bar",
+"restaurant",
+15.8,
+3.5,
+"",
+""
+],
+[
+"Sax Machine",
+"musical_instrument",
+22.9,
+2.6,
+"46",
+"rue de la Rochefoucauld"
+]
+],
+"18838,-5910": [
+[
+"Le Cancan Pigalle",
+"bar",
+3.0,
+2.9,
+"",
+""
+]
+],
+"13872,-9441": [
+[
+"Saint-Hilaire",
+"clothes",
+1.6,
+2.9,
+"",
+""
+],
+[
+"Benjamin",
+"clothes",
+6.2,
+2.4,
+"",
+""
+]
+],
+"13538,-9115": [
+[
+"Gerald Appere, Bettina Swierszczyk",
+"architect",
+28.2,
+4.7,
+"",
+""
+]
+],
+"14031,-9595": [
+[
+"Chamas Tacos",
+"fast_food",
+5.3,
+3.3,
+"",
+""
+]
+],
+"13793,-9364": [
+[
+"Souvenirs de Paris",
+"general",
+6.2,
+4.1,
+"",
+""
+]
+],
+"-2609,7182": [
+[
+"Sayhar",
+"perfumery",
+4.1,
+3.5,
+"",
+""
+]
+],
+"18480,-4620": [
+[
+"Lavotronic",
+"laundry",
+10.2,
+0.1,
+"49",
+"Rue Catherine de La Rochefoucauld"
+],
+[
+"Dame Charlotte",
+"restaurant",
+15.4,
+0.0,
+"",
+"Rue Catherine de La Rochefoucauld"
+]
+],
+"-25177,5713": [
+[
+"Guichet Transilien",
+"ticket",
+7.0,
+7.0,
+"",
+""
+]
+],
+"-12807,2471": [
+[
+"A+Glass",
+"car_repair",
+6.7,
+7.7,
+"",
+""
+]
+],
+"17687,7237": [
+[
+"Im Thaï Gourmet",
+"restaurant",
+6.9,
+2.1,
+"8",
+"Rue de Port Mahon"
+]
+],
+"18079,-5418": [
+[
+"Crumbles",
+"cafe",
+2.5,
+2.2,
+"3",
+"Rue Pierre Fontaine"
+],
+[
+"Ovanac",
+"bar",
+8.3,
+2.1,
+"",
+""
+]
+],
+"17941,9865": [
+[
+"Marionnaud",
+"perfumery",
+25.1,
+3.4,
+"59",
+"Rue des Petits Champs"
+]
+],
+"16915,-8944": [
+[
+"All’Antico Vinaio",
+"fast_food",
+13.1,
+2.1,
+"2",
+"Rue Lepic"
+]
+],
+"16663,-4240": [
+[
+"CGT 09",
+"union",
+7.0,
+1.0,
+"",
+""
+]
+],
+"16340,-7835": [
+[
+"Nouilles vivantes",
+"restaurant",
+-0.2,
+0.4,
+"",
+""
+]
+],
+"15898,-2563": [
+[
+"Book Nook",
+"books",
+4.8,
+3.5,
+"11",
+"Rue Blanche"
+]
+],
+"-3313,7161": [
+[
+"Pub Elysees",
+"pub",
+2.5,
+-1.1,
+"",
+""
+]
+],
+"-3921,5474": [
+[
+"Zara",
+"clothes",
+11.3,
+4.9,
+"",
+""
+]
+],
+"19759,-6355": [
+[
+"Cosmo Bar",
+"bar",
+1.4,
+0.9,
+"64",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"17278,-12568": [
+[
+"Bistrot Baguette",
+"bakery",
+17.9,
+4.6,
+"22",
+"Rue Caulaincourt"
+]
+],
+"17824,-14325": [
+[
+"L'hydropathe",
+"bar",
+3.4,
+0.3,
+"",
+""
+]
+],
+"15928,-8365": [
+[
+"La Calle Loca",
+"bar",
+9.9,
+3.7,
+"",
+""
+]
+],
+"18849,-7874": [
+[
+"Pink Fizz",
+"restaurant",
+2.2,
+1.9,
+"46",
+"Boulevard de Clichy"
+]
+],
+"17909,-8419": [
+[
+"Mezzanine",
+"bar",
+10.4,
+-1.7,
+"",
+""
+]
+],
+"20096,-7699": [
+[
+"Le Picoti Bar",
+"bar",
+2.9,
+1.3,
+"5",
+"Rue André Antoine"
+],
+[
+"Hôtel Saint-Georges",
+"hotel",
+7.1,
+1.8,
+"5",
+"Rue André Antoine"
+]
+],
+"20148,-7584": [
+[
+"Hôtel des Beaux Arts",
+"hotel",
+4.3,
+1.5,
+"",
+""
+],
+[
+"Le Katre",
+"bar",
+10.7,
+0.7,
+"4",
+"Rue André Antoine"
+]
+],
+"18929,-7838": [
+[
+"MA Telecom",
+"mobile_phone",
+1.8,
+2.8,
+"44",
+"Boulevard de Clichy"
+],
+[
+"La Vague",
+"cannabis",
+8.6,
+3.1,
+"44",
+"Boulevard de Clichy"
+]
+],
+"17907,-7830": [
+[
+"Naturalia",
+"supermarket",
+6.9,
+3.3,
+"43",
+"Boulevard de Clichy"
+]
+],
+"20060,-7608": [
+[
+"Quilles & Canons",
+"bar",
+5.3,
+1.5,
+"3",
+"Rue André Antoine"
+]
+],
+"18141,-7715": [
+[
+"Clara Morgane Store",
+"erotic",
+1.3,
+2.5,
+"41",
+"Boulevard de Clichy"
+]
+],
+"17454,-9001": [
+[
+"Naked Kokum",
+"restaurant",
+1.5,
+3.6,
+"10",
+"Rue Puget"
+],
+[
+"Dosamaa",
+"fast_food",
+7.5,
+2.2,
+"10",
+"Rue Puget"
+]
+],
+"17625,-8776": [
+[
+"Atelier Théâtre de Montmartre",
+"theatre",
+4.2,
+3.5,
+"7",
+"Rue Coustou"
+]
+],
+"17598,-8845": [
+[
+"Yin Yang Massage",
+"massage",
+4.3,
+3.5,
+"9",
+"Rue Coustou"
+]
+],
+"16997,-9065": [
+[
+"Jonak",
+"shoes",
+3.4,
+1.9,
+"4",
+"Rue Lepic"
+],
+[
+"Vietnam Kitchen",
+"restaurant",
+10.2,
+1.7,
+"4",
+"Rue Lepic"
+]
+],
+"17064,-9165": [
+[
+"Okaïdi",
+"clothes",
+5.2,
+2.1,
+"6",
+"Rue Lepic"
+]
+],
+"15827,-8741": [
+[
+"Hôtel Beauquartier Moulin Rouge",
+"hotel",
+5.1,
+3.4,
+"67",
+"Boulevard de Clichy"
+]
+],
+"16757,-8965": [
+[
+"Hôtel Manolita",
+"hotel",
+5.8,
+2.3,
+"1",
+"Rue Lepic"
+]
+],
+"15124,-9868": [
+[
+"ExpresShop",
+"convenience",
+2.7,
+1.9,
+"9",
+"Avenue Rachel"
+]
+],
+"20524,-7333": [
+[
+"Fondation du Bénévolat",
+"foundation",
+16.2,
+7.3,
+"1",
+"Rue Houdon"
+]
+],
+"19237,-7230": [
+[
+"Waffles by Point G",
+"fast_food",
+2.5,
+2.1,
+"25",
+"Boulevard de Clichy"
+],
+[
+"Point G",
+"erotic",
+7.0,
+2.2,
+"25",
+"Boulevard de Clichy"
+]
+],
+"23137,-12534": [
+[
+"Merde",
+"gift",
+3.9,
+1.5,
+"12",
+"Rue du Mont Cenis"
+]
+],
+"15839,1581": [
+[
+"CoCo Fresh Tea & Juice",
+"cafe",
+2.0,
+1.9,
+"",
+""
+],
+[
+"Bento Taiwanais",
+"restaurant",
+4.3,
+-0.0,
+"11",
+"Rue Joubert"
+],
+[
+"Palmarium",
+"restaurant",
+7.1,
+1.6,
+"",
+""
+]
+],
+"15945,1585": [
+[
+"Gourmandine",
+"fast_food",
+2.7,
+1.2,
+"",
+""
+],
+[
+"Domicar, épaviste gratuit Paris",
+"car_repair",
+6.7,
+3.2,
+"",
+""
+]
+],
+"16333,1600": [
+[
+"Jia Hao",
+"fast_food",
+2.2,
+1.0,
+"",
+""
+],
+[
+"Yumi bao",
+"fast_food",
+7.6,
+0.9,
+"",
+""
+]
+],
+"19503,-6074": [
+[
+"Shakespeare Brunch",
+"cafe",
+1.8,
+2.5,
+"60",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"22928,-12207": [
+[
+"Le Grenier",
+"restaurant",
+2.9,
+1.8,
+"7",
+"Rue du Mont Cenis"
+]
+],
+"18753,-4417": [
+[
+"Hindbag",
+"clothes",
+5.5,
+3.4,
+"",
+""
+]
+],
+"20334,-5697": [
+[
+"Villa Yora",
+"restaurant",
+10.8,
+4.7,
+"2",
+"Rue Frochot"
+]
+],
+"16882,2415": [
+[
+"Chen Market",
+"supermarket",
+5.8,
+1.9,
+"",
+""
+]
+],
+"16685,-8108": [
+[
+"Crêpes Tacos Panini",
+"fast_food",
+6.6,
+3.8,
+"45",
+"Rue Pierre Fontaine"
+]
+],
+"18136,-5327": [
+[
+"Les Trois Fontaines",
+"bar",
+4.1,
+2.8,
+"",
+""
+]
+],
+"18035,-5502": [
+[
+"Mirano",
+"bar",
+5.4,
+2.3,
+"",
+""
+]
+],
+"18578,-7996": [
+[
+"Rosso",
+"bar",
+3.2,
+2.1,
+"50",
+"Boulevard de Clichy"
+]
+],
+"18669,-7979": [
+[
+"O'Chicken",
+"fast_food",
+1.9,
+1.7,
+"50",
+"Boulevard de Clichy"
+]
+],
+"19701,-7490": [
+[
+"Pigallerie",
+"bar",
+3.9,
+1.7,
+"",
+""
+]
+],
+"17681,-5106": [
+[
+"AXA",
+"insurance",
+18.8,
+2.3,
+"",
+""
+]
+],
+"18331,-4236": [
+[
+"Benjamin Schmitt Restaurant",
+"restaurant",
+6.5,
+1.0,
+"41-43",
+"Rue Catherine de La Rochefoucauld"
+]
+],
+"17152,3907": [
+[
+"Deskeo",
+"company",
+6.9,
+2.2,
+"",
+""
+]
+],
+"-8872,3878": [
+[
+"Samsung",
+"electronics",
+10.4,
+1.5,
+"125",
+"Avenue des Champs-Élysées"
+]
+],
+"17932,-4380": [
+[
+"Gaijin Ramen - The Restaurant",
+"restaurant",
+3.0,
+2.1,
+"40",
+"Rue Jean-Baptiste Pigalle"
+]
+],
+"18107,13123": [
+[
+"Café du Louvre",
+"cafe",
+1.7,
+2.7,
+"",
+""
+]
+],
+"-12701,3440": [
+[
+"Ann Tuil",
+"clothes",
+-3.2,
+2.4,
+"",
+""
+]
+],
+"17632,-4200": [
+[
+"Hôtel Eden Opéra",
+"hotel",
+1.0,
+10.5,
+"35",
+"Rue Jean-Baptiste Pigalle"
+],
+[
+"",
+"restaurant",
+2.4,
+1.2,
+"",
+""
+]
+],
+"16206,-7892": [
+[
+"Aura Beauté",
+"beauty",
+2.3,
+0.2,
+"",
+""
+]
+],
+"16265,-8114": [
+[
+"Crêperie L'étoile",
+"restaurant",
+2.5,
+0.2,
+"",
+""
+],
+[
+"DawaCroq",
+"fast_food",
+9.5,
+-0.1,
+"",
+""
+]
+],
+"16382,-7983": [
+[
+"DawaStreet",
+"fast_food",
+3.0,
+0.1,
+"",
+""
+]
+],
+"16833,-8528": [
+[
+"Kiosque vert",
+"kiosk",
+10.2,
+1.2,
+"",
+""
+]
+],
+"17913,10238": [
+[
+"Olfeo",
+"it",
+11.2,
+2.3,
+"4",
+"Rue de Ventadour"
+]
+],
+"-217,7015": [
+[
+"iC Consult France SARL",
+"it",
+3.6,
+4.6,
+"12/14",
+"Rond-Point des Champs-Élysées - Marcel Dassault"
+]
+],
+"17641,8457": [
+[
+"Kiji",
+"cafe",
+0.8,
+2.2,
+"5",
+"Rue Gaillon"
+],
+[
+"Hôtel Gaillon Opéra",
+"hotel",
+10.1,
+4.6,
+"9",
+"Rue Gaillon"
+]
+],
+"18846,-14835": [
+[
+"Century 21",
+"estate_agent",
+12.4,
+4.0,
+"",
+""
+]
+],
+"23272,16981": [
+[
+"Saibā Café",
+"bar",
+1.7,
+2.2,
+"",
+""
+]
+],
+"16516,-12713": [
+[
+"Lmt ongles",
+"beauty",
+2.1,
+0.3,
+"",
+""
+],
+[
+"Panier gaïa",
+"deli",
+6.4,
+0.3,
+"",
+""
+]
+],
+"16684,-12852": [
+[
+"Réal syndic de copropriété",
+"property_management",
+13.1,
+2.2,
+"",
+""
+]
+],
+"16665,-12704": [
+[
+"Mj coif",
+"hairdresser",
+11.7,
+2.4,
+"",
+""
+]
+],
+"16506,-12638": [
+[
+"Ceramicrea",
+"pottery",
+4.1,
+0.5,
+"",
+""
+]
+],
+"18771,12391": [
+[
+"Cibus",
+"restaurant",
+2.6,
+3.8,
+"",
+""
+]
+],
+"18851,12295": [
+[
+"Takara",
+"restaurant",
+16.3,
+1.4,
+"",
+""
+]
+],
+"20772,-15235": [
+[
+"Étude Constantin Pecqueur Gestion",
+"property_management",
+4.1,
+2.1,
+"",
+""
+],
+[
+"Levier Optic Et Audition",
+"optician",
+10.7,
+2.1,
+"",
+""
+],
+[
+"BNP Paribas",
+"bank",
+21.9,
+2.8,
+"",
+""
+]
+],
+"20111,-15193": [
+[
+"Little Opta",
+"optician",
+3.4,
+2.4,
+"",
+""
+]
+],
+"20516,-15218": [
+[
+"Point Soleil",
+"beauty",
+7.2,
+2.5,
+"",
+""
+]
+],
+"20221,-15625": [
+[
+"Extraction coffee",
+"coffee",
+2.7,
+1.7,
+"",
+"Rue Lamarck"
+],
+[
+"Compagnie Des Mers",
+"clothes",
+18.0,
+1.6,
+"",
+""
+]
+],
+"16716,-4095": [
+[
+"Soho House Paris",
+"hotel",
+27.8,
+5.6,
+"45",
+"Rue La Bruyère"
+]
+],
+"-14963,1871": [
+[
+"Résidence Chalgrin",
+"hotel",
+-5.2,
+1.5,
+"",
+""
+]
+],
+"15187,-10288": [
+[
+"",
+"restaurant",
+2.9,
+1.6,
+"",
+""
+]
+],
+"14140,-10111": [
+[
+"Chez Meng",
+"restaurant",
+18.3,
+0.6,
+"5",
+"Rue Forest"
+]
+],
+"18735,-4627": [
+[
+"Rapid'Market",
+"convenience",
+1.8,
+1.4,
+"",
+""
+],
+[
+"Les 2 singes",
+"bar",
+19.0,
+1.8,
+"",
+""
+]
+],
+"18206,-5414": [
+[
+"Lav Speed",
+"laundry",
+3.7,
+3.9,
+"",
+""
+]
+],
+"18437,9757": [
+[
+"Akita",
+"restaurant",
+2.2,
+3.0,
+"40",
+"Rue des Petits Champs"
+],
+[
+"Novettino Focaccia",
+"fast_food",
+20.7,
+3.0,
+"",
+""
+]
+],
+"16642,8713": [
+[
+"Sokcho",
+"restaurant",
+7.5,
+2.5,
+"6",
+"Rue d'Antin"
+]
+],
+"16780,9600": [
+[
+"Berliner Das Original",
+"fast_food",
+2.6,
+2.8,
+"8",
+"Rue Gomboust"
+]
+],
+"17148,9832": [
+[
+"L’Emil",
+"restaurant",
+3.8,
+2.5,
+"",
+""
+]
+],
+"18352,10474": [
+[
+"Paris Louvre Opéra",
+"hotel",
+3.1,
+4.1,
+"",
+""
+]
+],
+"18161,9578": [
+[
+"Courty Et Fils",
+"weapons",
+12.5,
+2.4,
+"",
+""
+]
+],
+"18316,10575": [
+[
+"EmilGroup Lab",
+"fashion_accessories",
+13.2,
+1.4,
+"",
+""
+]
+],
+"17036,9683": [
+[
+"BilletDiscount",
+"travel_agency",
+5.1,
+3.0,
+"",
+""
+]
+],
+"18113,-5092": [
+[
+"Maison Blavette",
+"bakery",
+10.1,
+1.0,
+"",
+""
+]
+],
+"18665,-5324": [
+[
+"Hôtel de Paris Saint-Georges",
+"hotel",
+7.8,
+0.5,
+"",
+""
+],
+[
+"Ines Becker",
+"wigs",
+11.7,
+0.5,
+"",
+""
+]
+],
+"20015,-6238": [
+[
+"Le Pigalle",
+"coffee",
+5.1,
+2.1,
+"9",
+"Rue Frochot"
+],
+[
+"Le Pigalle",
+"hotel",
+8.5,
+1.8,
+"",
+""
+]
+],
+"18618,-4913": [
+[
+"CBD Institut",
+"e-cigarette",
+13.3,
+2.1,
+"",
+""
+]
+],
+"20827,-7145": [
+[
+"Star Souvenirs",
+"gift",
+6.2,
+0.8,
+"",
+""
+],
+[
+"Frishop",
+"clothes",
+9.6,
+1.2,
+"",
+""
+]
+],
+"18546,-4845": [
+[
+"Square's",
+"estate_agent",
+3.1,
+2.0,
+"",
+""
+]
+],
+"19106,13084": [
+[
+"Tracé",
+"restaurant",
+5.8,
+3.3,
+"",
+""
+]
+],
+"18718,13327": [
+[
+"LCL",
+"bank",
+0.4,
+2.4,
+"",
+""
+],
+[
+"Stella Forest",
+"clothes",
+9.3,
+2.1,
+"",
+""
+],
+[
+"Sèvres",
+"art",
+19.4,
+2.3,
+"",
+""
+]
+],
+"20132,-7790": [
+[
+"May Flower",
+"restaurant",
+2.3,
+0.8,
+"7",
+"Rue André Antoine"
+],
+[
+"Chez Guilhem",
+"bar",
+7.6,
+1.2,
+"7",
+"Rue André Antoine"
+]
+],
+"17633,-3886": [
+[
+"Le lotus rouge",
+"massage",
+11.7,
+4.6,
+"",
+""
+]
+],
+"17601,-3996": [
+[
+"Bœuf à la mode",
+"cafe",
+11.1,
+4.0,
+"",
+""
+]
+],
+"17894,-3803": [
+[
+"Château Sablé",
+"deli",
+3.6,
+4.3,
+"",
+""
+]
+],
+"18055,-3752": [
+[
+"La Maison des Bulles",
+"wine",
+3.1,
+3.5,
+"",
+""
+],
+[
+"L’ATELIER Beauté by Mélodie.",
+"beauty",
+7.3,
+3.5,
+"",
+""
+]
+],
+"17323,-209": [
+[
+"Garance",
+"insurance",
+-9.4,
+1.4,
+"",
+""
+]
+],
+"17272,-424": [
+[
+"Vaneau Patrimoine",
+"estate_agent",
+26.8,
+3.3,
+"",
+""
+]
+],
+"17028,11719": [
+[
+"L'Ingénieur Chevallier",
+"optician",
+6.9,
+2.5,
+"17",
+"Rue des Pyramides"
+]
+],
+"16819,-9057": [
+[
+"Opta",
+"optician",
+1.2,
+0.8,
+"",
+""
+]
+],
+"17118,-9245": [
+[
+"VB Diffusion",
+"gift",
+3.6,
+1.9,
+"",
+""
+]
+],
+"17574,8638": [
+[
+"Kiji",
+"cafe",
+6.9,
+1.6,
+"",
+""
+]
+],
+"17748,-3756": [
+[
+"Hôtel Joyce Astotel",
+"hotel",
+5.4,
+3.3,
+"29",
+"Rue La Bruyère"
+]
+],
+"17481,4488": [
+[
+"Opera Vision",
+"optician",
+7.1,
+2.9,
+"",
+""
+]
+],
+"15364,6386": [
+[
+"Meermin",
+"shoes",
+2.6,
+4.5,
+"25",
+"Boulevard des Capucines"
+]
+],
+"17100,11572": [
+[
+"Tunisian Foreign Bank",
+"bank",
+7.8,
+2.4,
+"",
+""
+]
+],
+"-3361,6532": [
+[
+"Renault",
+"car",
+13.1,
+7.0,
+"",
+""
+]
+],
+"16975,895": [
+[
+"Le Relais de la Victoire",
+"restaurant",
+11.6,
+3.0,
+"",
+""
+]
+],
+"19619,-6202": [
+[
+"Chez Prince - Pigalle",
+"bar",
+6.0,
+3.6,
+"",
+""
+]
+],
+"20918,-11413": [
+[
+"Argile Libre",
+"pottery",
+21.3,
+1.2,
+"18",
+"Rue Ravignan"
+]
+],
+"17343,6748": [
+[
+"Stellar",
+"yes",
+4.6,
+7.3,
+"",
+""
+]
+],
+"19414,-8085": [
+[
+"Bel'air",
+"bar",
+6.1,
+1.5,
+"6",
+"Rue Germain Pilon"
+]
+],
+"17773,3395": [
+[
+"Haussmann À Paris",
+"gift",
+3.5,
+0.8,
+"",
+""
+]
+],
+"-8459,4959": [
+[
+"Midi12 Champs Élysée",
+"restaurant",
+26.8,
+10.7,
+"56",
+"Rue Galilée"
+],
+[
+"L'étoile marocaine",
+"restaurant",
+32.7,
+1.5,
+"",
+""
+]
+],
+"17175,7732": [
+[
+"Tikamoon",
+"furniture",
+3.1,
+7.9,
+"",
+""
+]
+],
+"-3668,6402": [
+[
+"J.M. Weston",
+"shoes",
+1.3,
+4.6,
+"",
+""
+]
+],
+"-839,6946": [
+[
+"Bacha Coffee",
+"cafe",
+2.9,
+4.8,
+"",
+""
+]
+],
+"19132,-4129": [
+[
+"La Petite Charlotte",
+"restaurant",
+1.6,
+1.4,
+"",
+""
+]
+],
+"16731,-8022": [
+[
+"Umi Ramen",
+"restaurant",
+2.2,
+2.4,
+"",
+""
+],
+[
+"Crispy soul",
+"fast_food",
+6.8,
+3.3,
+"",
+""
+]
+],
+"16888,-7952": [
+[
+"Olivéa",
+"fast_food",
+19.2,
+1.0,
+"",
+""
+]
+],
+"16914,-7673": [
+[
+"HK Alimentation générale",
+"convenience",
+-2.7,
+3.2,
+"",
+""
+],
+[
+"",
+"parking",
+-1.2,
+-2.0,
+"",
+""
+]
+],
+"19024,-15876": [
+[
+"immobilier montmartre",
+"estate_agent",
+-10.6,
+2.3,
+"",
+""
+],
+[
+"retouche tout vêtement",
+"sewing",
+-2.4,
+2.3,
+"",
+""
+]
+],
+"18881,-6034": [
+[
+"Ukiyo Ramen",
+"restaurant",
+7.9,
+2.1,
+"",
+""
+]
+],
+"-1735,6058": [
+[
+"K-Mart",
+"convenience",
+9.3,
+2.0,
+"9",
+"Rue du Colisée"
+]
+],
+"17457,-1059": [
+[
+"Casterman",
+"company",
+6.2,
+0.6,
+"",
+""
+]
+],
+"19806,-14719": [
+[
+"Matcha Room",
+"cafe",
+19.4,
+2.5,
+"",
+""
+]
+],
+"16956,-9260": [
+[
+"Terre Adélice",
+"ice_cream",
+6.9,
+-1.8,
+"7",
+"Rue Lepic"
+]
+],
+"17108,3753": [
+[
+"Etam",
+"clothes",
+9.5,
+4.9,
+"",
+""
+]
+],
+"-4025,6212": [
+[
+"Arabian Oud",
+"perfumery",
+14.4,
+3.4,
+"63",
+"Avenue des Champs-Élysées"
+]
+],
+"-1679,6561": [
+[
+"Salomon",
+"clothes",
+6.2,
+1.5,
+"",
+""
+]
+],
+"-115,8631": [
+[
+"Elie Saab",
+"clothes",
+3.7,
+2.6,
+"",
+""
+]
+],
+"-11587,4171": [
+[
+"SCOR SE",
+"company",
+23.8,
+-2.4,
+"5",
+"Avenue Kléber"
+]
+],
+"-2618,7255": [
+[
+"Panam' optic",
+"optician",
+3.5,
+1.8,
+"",
+""
+]
+],
+"-12818,1960": [
+[
+"Optical Center",
+"optician",
+13.2,
+8.3,
+"",
+""
+]
+],
+"-1563,6617": [
+[
+"Lululemon",
+"clothes",
+7.4,
+6.1,
+"",
+""
+]
+],
+"17143,4706": [
+[
+"Le Patio Opera",
+"restaurant",
+7.6,
+3.2,
+"5",
+"Rue Meyerbeer"
+]
+],
+"-1833,7268": [
+[
+"Onitsuka tiger",
+"shoes",
+-7.8,
+4.0,
+"",
+""
+]
+],
+"-65,9009": [
+[
+"Stéphane Rolland",
+"clothes",
+13.1,
+6.4,
+"",
+""
+]
+],
+"16319,8237": [
+[
+"La Pépinière Théâtre",
+"theatre",
+10.1,
+3.5,
+"7",
+"Rue Louis Le Grand"
+]
+],
+"17497,-4038": [
+[
+"Cafe Loto tabac",
+"cafe",
+5.3,
+7.2,
+"",
+""
+]
+],
+"17268,-3902": [
+[
+"Chamar",
+"hotel",
+6.2,
+4.7,
+"35",
+"Rue La Bruyère"
+]
+],
+"19922,-5628": [
+[
+"Hôtel Victor Massé",
+"hotel",
+8.0,
+5.2,
+"",
+""
+]
+],
+"16077,7402": [
+[
+"Théâtre Daunou",
+"theatre",
+6.3,
+9.5,
+"",
+""
+]
+],
+"16713,868": [
+[
+"Hôtel Hélios Opéra",
+"hotel",
+5.8,
+11.0,
+"",
+""
+]
+],
+"17769,-3843": [
+[
+"Monterosa",
+"hotel",
+6.0,
+8.5,
+"",
+""
+]
+],
+"18098,-7549": [
+[
+"Royal Fromentin",
+"hotel",
+5.9,
+9.9,
+"",
+""
+]
+],
+"17247,3689": [
+[
+"Sephora",
+"cosmetics",
+5.3,
+5.8,
+"",
+""
+]
+],
+"-2754,6824": [
+[
+"BNP Paribas",
+"bank",
+7.2,
+2.6,
+"",
+""
+]
+],
+"-6173,4379": [
+[
+"Swatch",
+"watches",
+3.4,
+4.0,
+"",
+""
+]
+],
+"-1444,6031": [
+[
+"Oh My Noodle",
+"fast_food",
+2.1,
+11.5,
+"",
+""
+]
+],
+"22741,17425": [
+[
+"",
+"parking",
+11.5,
+-2.5,
+"",
+""
+]
+],
+"23839,17235": [
+[
+"",
+"parking",
+-5.7,
+-0.3,
+"",
+""
+]
+],
+"-3869,6541": [
+[
+"LCL",
+"bank",
+32.1,
+6.1,
+"",
+""
+]
+]
+}

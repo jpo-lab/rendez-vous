@@ -1,0 +1,10 @@
+node_modules/
+shots/
+dist/
+backups/
+data/raw*/
+.claude/
+.codex/
+.env*
+.DS_Store
+Before and after*/

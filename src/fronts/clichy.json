@@ -1,0 +1,4533 @@
+{
+"19143,-7272": {
+"wall": "render",
+"color": "#e4ded0",
+"ground": 3.6,
+"up": 3,
+"x": [
+1.0,
+3.9,
+5.4,
+7.0,
+8.6
+],
+"win": [
+0.9,
+2.0
+],
+"panes": 2,
+"frame": "white",
+"rail": "bars",
+"ledges": [
+1,
+2,
+3,
+4
+],
+"cornice": "small",
+"tall": 15.5,
+"over": {
+"3": {
+"x": [
+1.0,
+3.9,
+7.0,
+8.6
+]
+},
+"4": {
+"x": [
+1.0,
+4.1,
+7.1,
+8.6
+]
+}
+},
+"sure": 0.45,
+"note": "ground floor hidden by buses, trees"
+},
+"19312,-8011": {
+"wall": "render",
+"color": "#d5c6a8",
+"ground": 3.8,
+"up": 1,
+"x": [
+3.2
+],
+"win": [
+1.1,
+2.0
+],
+"shutters": "brown",
+"frame": "white",
+"cornice": "none",
+"shops": [
+{
+"x": [
+1.4,
+3.4
+],
+"k": "window",
+"w": 2.0,
+"h": 0.8,
+"y": 1.9
+}
+],
+"sure": 0.4,
+"note": "ivy hides much of the front",
+"tall": 7.4,
+"plinth": "stone"
+},
+"19287,-7943": {
+"wall": "render",
+"color": "#d8ccb2",
+"ground": 4.3,
+"up": 4,
+"bays": 4,
+"win": [
+1.1,
+2.1
+],
+"panes": 3,
+"frame": "white",
+"shutters": "white",
+"heads": {
+"1": "flat"
+},
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.1,
+3.5
+],
+"k": "shop",
+"c": "#33456b",
+"n": "COIFFURE SOINS"
+},
+{
+"x": [
+4.9,
+7.3
+],
+"k": "window",
+"w": 2.3,
+"h": 1.6,
+"y": 2.2
+},
+{
+"x": [
+8.3,
+9.6
+],
+"k": "gate",
+"c": "#2c2a26"
+}
+],
+"sure": 0.35,
+"note": "upper floors barely seen, ivy at right",
+"plinth": "channel"
+},
+"19256,-7858": {
+"wall": "render",
+"color": "#e3d6b8",
+"ground": 4.5,
+"up": 4,
+"bays": 3,
+"win": [
+1.1,
+2.2
+],
+"panes": 3,
+"frame": "white",
+"shutters": "white",
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0,
+0.8
+],
+"k": "window",
+"w": 0.8,
+"h": 2.0,
+"y": 0.9,
+"bars": true
+},
+{
+"x": [
+1.4,
+5.6
+],
+"k": "roller",
+"c": "#24201f",
+"n": "RED KISS",
+"ink": "#d8a0a0",
+"awn": "#1f1a1a"
+},
+{
+"x": [
+7.2,
+8.2
+],
+"k": "door",
+"c": "#2a2320"
+}
+],
+"sure": 0.4
+},
+"19225,-7774": {
+"wall": "render",
+"color": "#e8e0cf",
+"ground": 4.5,
+"up": 4,
+"x": [
+2.3,
+5.4,
+8.3
+],
+"win": [
+1.0,
+1.6
+],
+"panes": 2,
+"frame": "white",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+9.6
+],
+"k": "cafe",
+"c": "#1e2c26",
+"n": "L'ÉPOQUE",
+"ink": "#e0b060",
+"awn": "#b8552f",
+"font": "serif",
+"lit": true
+}
+],
+"sure": 0.4,
+"note": "upper storeys only partly seen"
+},
+"19151,-7737": {
+"wall": "render",
+"color": "#e8e1d0",
+"ground": 4.3,
+"up": 4,
+"x": [
+1.1,
+5.0,
+7.2
+],
+"win": [
+1.0,
+1.7
+],
+"panes": 2,
+"frame": "white",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0,
+8.4
+],
+"k": "cafe",
+"c": "#1e2320",
+"n": "L'ÉPOQUE",
+"ink": "#e0b060",
+"awn": "#c4572c",
+"font": "serif",
+"lit": true
+}
+],
+"sure": 0.55
+},
+"19371,-7968": {
+"wall": "render",
+"color": "#ddcdaa",
+"trim": "#e6dcc4",
+"ground": 3.5,
+"up": 3,
+"x": [
+0.4,
+2.9,
+5.6,
+8.3,
+10.8
+],
+"win": [
+0.9,
+1.9
+],
+"panes": 2,
+"frame": "white",
+"surround": true,
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "big",
+"tall": 13.2,
+"shops": [
+{
+"x": [
+0,
+3.0
+],
+"k": "roller",
+"c": "#8a7a66"
+},
+{
+"x": [
+3.4,
+4.8
+],
+"k": "door",
+"c": "#2d3b36",
+"h": 3.0
+},
+{
+"x": [
+6.6,
+11.8
+],
+"k": "roller",
+"c": "#8a7a66"
+}
+],
+"sure": 0.8
+},
+"19082,-7768": {
+"wall": "render",
+"color": "#e8e2d4",
+"ground": 4.3,
+"up": 4,
+"bays": 3,
+"win": [
+1.0,
+1.8
+],
+"panes": 2,
+"frame": "white",
+"heads": {
+"2": "tri",
+"3": "flat"
+},
+"ledges": [
+1,
+4
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+6.8
+],
+"k": "shop",
+"c": "#1f3a7a",
+"n": "SEX SHOP",
+"ink": "#ffd040",
+"lit": true,
+"font": "bold"
+}
+],
+"sure": 0.5
+},
+"19018,-7797": {
+"wall": "render",
+"color": "#e4ddce",
+"ground": 4.3,
+"up": 5,
+"x": [
+2.3,
+5.7
+],
+"win": [
+1.2,
+1.6
+],
+"panes": 2,
+"frame": "white",
+"balcony": {
+"2": "each",
+"3": "each",
+"4": "each",
+"5": "each"
+},
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+6.7
+],
+"k": "shop",
+"c": "#3a3550",
+"lit": true
+}
+],
+"sure": 0.45,
+"note": "projecting bay on the left half; ground floor behind a van"
+},
+"18929,-7838": {
+"wall": "render",
+"color": "#cfc8b4",
+"ground": 4.6,
+"up": 1,
+"bays": 0,
+"tall": 7.0,
+"cornice": "none",
+"shops": [
+{
+"x": [
+0,
+3.8
+],
+"k": "shop",
+"c": "#e07a30",
+"n": "CHANGE",
+"ink": "#1c3f8f",
+"lit": true
+},
+{
+"x": [
+4.2,
+10.3
+],
+"k": "shop",
+"c": "#17181a",
+"n": "LA VAGUE CBD",
+"ink": "#ffffff"
+},
+{
+"x": [
+10.5,
+12.7
+],
+"k": "roller",
+"c": "#2c4c98"
+}
+],
+"sure": 0.6,
+"note": "single storey of shops, shrubs on its roof"
+},
+"18314,-8117": {
+"wall": "render",
+"color": "#e6e1d4",
+"ground": 3.6,
+"up": 5,
+"bays": 5,
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"shutters": "white",
+"balcony": {
+"5": "run"
+},
+"ledges": [
+1,
+5
+],
+"cornice": "small",
+"tall": 17.5,
+"shops": [
+{
+"x": [
+0.1,
+5.1
+],
+"k": "roller",
+"c": "#35373a",
+"n": "O'TACOS",
+"ink": "#ffc838",
+"font": "bold",
+"lit": true
+},
+{
+"x": [
+5.5,
+6.9
+],
+"k": "door",
+"c": "#2e6fa0"
+},
+{
+"x": [
+7.4,
+10.6
+],
+"k": "shop",
+"c": "#1b1b1e",
+"n": "MC OPTICIENS"
+},
+{
+"x": [
+10.8,
+13.6
+],
+"k": "cafe",
+"c": "#3a2c28",
+"n": "DOUNIA",
+"awn": "#c4572c"
+},
+{
+"x": [
+13.8,
+15.0
+],
+"k": "roller",
+"c": "#55565a"
+}
+],
+"sure": 0.8,
+"note": "mansard with dormers above eaves"
+},
+"18506,-7560": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.6,
+"ground": 5.4,
+"up": 6,
+"bays": 5,
+"win": [
+1.2,
+2.2
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"4": [
+3,
+5
+]
+},
+"heads": {
+"1": "flat"
+},
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.4,
+7.9
+],
+"k": "shop",
+"c": "#17161a",
+"n": "LOVE STORY",
+"ink": "#f0a050",
+"lit": true,
+"font": "bold"
+},
+{
+"x": [
+8.5,
+10.8
+],
+"k": "gate",
+"c": "#2a2622"
+},
+{
+"x": [
+11.8,
+18.2
+],
+"k": "shop",
+"c": "#1a1614",
+"n": "PALACE",
+"ink": "#d8b868",
+"font": "serif",
+"lit": true
+}
+],
+"sure": 0.55,
+"note": "upper storeys out of frame"
+},
+"18353,-7629": {
+"wall": "render",
+"color": "#e5dfd0",
+"ground": 5.2,
+"up": 4,
+"x": [
+1.1,
+3.4,
+5.6,
+7.8,
+11.3,
+13.8
+],
+"win": [
+0.9,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"heads": {
+"1": "flat"
+},
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+15.0
+],
+"k": "cafe",
+"c": "#2a1a16",
+"n": "La Nuit Blanche",
+"awn": "#c4472c",
+"ink": "#ffffff",
+"font": "script",
+"lit": true
+}
+],
+"sure": 0.6,
+"note": "top storeys out of frame"
+},
+"18238,-7592": {
+"wall": "render",
+"color": "#e5dfd0",
+"ground": 5.2,
+"up": 4,
+"bays": 5,
+"win": [
+1.0,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"ledges": [
+1,
+2,
+3
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+6.0
+],
+"k": "cafe",
+"c": "#2a1a16",
+"n": "LA NUIT BLANCHE",
+"awn": "#c4472c",
+"ink": "#ffffff",
+"lit": true
+}
+],
+"sure": 0.25,
+"note": "mostly hidden by a parked container"
+},
+"18132,-7653": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.45,
+"ground": 4.8,
+"up": 4,
+"bays": 3,
+"win": [
+1.1,
+2.2
+],
+"panes": 3,
+"frame": "white",
+"ledges": [
+1,
+2
+],
+"shops": [
+{
+"x": [
+2.5,
+9.7
+],
+"k": "shop",
+"c": "#1c1a1e",
+"awn": "#b8657a",
+"lit": true
+}
+],
+"sure": 0.4,
+"note": "flower garland over shopfront; upper floors unseen"
+},
+"18055,-7764": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.45,
+"ground": 5.0,
+"up": 4,
+"x": [
+1.2,
+4.2,
+6.8,
+8.8,
+11.4,
+14.5
+],
+"win": [
+1.0,
+2.1
+],
+"panes": 3,
+"frame": "white",
+"heads": {
+"1": "flat",
+"2": "flat"
+},
+"ledges": [
+1,
+2
+],
+"shops": [
+{
+"x": [
+0.2,
+6.5
+],
+"k": "shop",
+"c": "#1c1a1e",
+"awn": "#b8657a",
+"lit": true
+},
+{
+"x": [
+8.3,
+13.0
+],
+"k": "shop",
+"c": "#7a4a90",
+"lit": true
+},
+{
+"x": [
+13.6,
+17.3
+],
+"k": "shop",
+"c": "#2a2222",
+"n": "SEX SHOP",
+"ink": "#ffe040",
+"lit": true
+}
+],
+"sure": 0.5
+},
+"17907,-7830": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.7,
+"ground": 5.8,
+"up": 6,
+"x": [
+1.8,
+5.2,
+8.8,
+12.6
+],
+"win": [
+1.1,
+2.2
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run"
+},
+"surround": true,
+"heads": {
+"1": "key"
+},
+"ledges": [
+1
+],
+"shops": [
+{
+"x": [
+0.3,
+6.0
+],
+"k": "shop",
+"c": "#b8482a",
+"n": "NATURALIA",
+"ink": "#ffffff",
+"h": 4.6
+},
+{
+"x": [
+6.4,
+8.6
+],
+"k": "door",
+"c": "#4a4a48",
+"arch": true,
+"h": 3.6
+},
+{
+"x": [
+9.0,
+14.8
+],
+"k": "shop",
+"c": "#b8482a",
+"n": "NATURALIA",
+"ink": "#ffffff",
+"h": 4.6
+}
+],
+"sure": 0.65
+},
+"18760,-7914": {
+"parts": [
+{
+"wall": "render",
+"color": "#e8e1cf",
+"ground": 4.0,
+"up": 3,
+"x": [
+1.2,
+3.8,
+6.8,
+10.0
+],
+"win": [
+1.0,
+2.1
+],
+"panes": 3,
+"frame": "white",
+"shutters": "white",
+"ledges": [
+1,
+3
+],
+"tall": 14.5,
+"shops": [
+{
+"x": [
+0,
+11.4
+],
+"k": "cafe",
+"c": "#241c1a",
+"n": "ACÀ",
+"awn": "#45475a",
+"ink": "#ffffff"
+}
+],
+"from": 0
+},
+{
+"wall": "render",
+"color": "#e8e1cf",
+"ground": 4.0,
+"up": 3,
+"x": [
+1.3
+],
+"win": [
+1.0,
+2.1
+],
+"panes": 3,
+"frame": "white",
+"ledges": [
+1
+],
+"shops": [
+{
+"x": [
+0,
+2.7
+],
+"k": "cafe",
+"c": "#3a201c",
+"n": "PINK FIZZ",
+"awn": "#c04a3a",
+"ink": "#ffffff"
+}
+],
+"from": 11.7
+}
+],
+"sure": 0.65
+},
+"18849,-7874": {
+"wall": "render",
+"color": "#e2dac6",
+"ground": 4.4,
+"up": 2,
+"x": [
+1.5
+],
+"win": [
+0.9,
+1.6
+],
+"frame": "white",
+"shops": [
+{
+"x": [
+0.2,
+4.8
+],
+"k": "shop",
+"c": "#6a2c22",
+"n": "CHANGE",
+"ink": "#ffffff",
+"awn": "#c0452a",
+"lit": true
+}
+],
+"sure": 0.3,
+"note": "ivy on right part"
+},
+"18725,-8122": {
+"wall": "render",
+"color": "#e4d8bd",
+"ground": 4.2,
+"up": 4,
+"x": [
+1.8,
+5.6
+],
+"win": [
+0.9,
+1.7
+],
+"frame": "white",
+"ledges": [
+1
+],
+"shops": [
+{
+"x": [
+2.7,
+3.9
+],
+"k": "door",
+"c": "#6a2e22"
+},
+{
+"x": [
+5.0,
+6.4
+],
+"k": "door",
+"c": "#8a7a60"
+}
+],
+"sure": 0.35,
+"note": "narrow lane, upper floors unseen"
+},
+"18669,-7979": {
+"wall": "render",
+"color": "#e6dcc4",
+"ground": 5.5,
+"up": 1,
+"x": [
+2.5
+],
+"win": [
+1.0,
+1.7
+],
+"frame": "white",
+"shops": [
+{
+"x": [
+0,
+4.3
+],
+"k": "cafe",
+"c": "#151313",
+"n": "O'CHICKEN",
+"ink": "#f09030",
+"lit": true,
+"h": 4.0
+}
+],
+"sure": 0.65
+},
+"18578,-7996": {
+"wall": "render",
+"color": "#e8e3d6",
+"ground": 3.8,
+"up": 5,
+"x": [
+1.3,
+3.1,
+5.0,
+6.9,
+8.9
+],
+"win": [
+1.0,
+1.9
+],
+"panes": 3,
+"frame": "white",
+"shutters": "white",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+2.8
+],
+"k": "shop",
+"c": "#7a3426",
+"awn": "#c0452a"
+},
+{
+"x": [
+3.0,
+7.0
+],
+"k": "cafe",
+"c": "#181616",
+"lit": true
+},
+{
+"x": [
+7.2,
+10.3
+],
+"k": "cafe",
+"c": "#151313",
+"n": "O'CHICKEN",
+"ink": "#f09030",
+"lit": true
+}
+],
+"sure": 0.65
+},
+"18712,-7467": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.6,
+"ground": 4.6,
+"up": 6,
+"bays": 10,
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"ledges": [
+1,
+2,
+5
+],
+"shops": [
+{
+"x": [
+4.3,
+7.5
+],
+"k": "shop",
+"c": "#7c818a"
+},
+{
+"x": [
+7.7,
+13.2
+],
+"k": "shop",
+"c": "#2a5aa8",
+"n": "SUPERMARKET",
+"ink": "#ffffff",
+"lit": true
+},
+{
+"x": [
+16.6,
+19.0
+],
+"k": "gate",
+"c": "#2f6a52"
+},
+{
+"x": [
+20.2,
+26.5
+],
+"k": "shop",
+"c": "#7a2a20",
+"n": "SEX SHOP",
+"ink": "#ffd040",
+"lit": true
+}
+],
+"sure": 0.25,
+"note": "carved stone house, balcony on corbels: photo b9f0d2ae of November 2024",
+"balcony": {
+"2": "run",
+"3": "each",
+"5": "run"
+},
+"heads": {
+"1": "flat",
+"2": "flat"
+},
+"channel": true,
+"rail": "scroll",
+"cornice": "big",
+"surround": true
+},
+"18416,-8070": {
+"wall": "render",
+"color": "#e6e2d8",
+"ground": 4.3,
+"up": 4,
+"bays": 3,
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"tall": 16.5,
+"shops": [
+{
+"x": [
+0.2,
+1.2
+],
+"k": "door",
+"c": "#27304a"
+},
+{
+"x": [
+1.8,
+6.6
+],
+"k": "shop",
+"c": "#17181a",
+"n": "LIVE SHOW",
+"ink": "#e05040",
+"lit": true
+}
+],
+"sure": 0.4,
+"note": "mansard with dormers; middle storeys hidden by tree"
+},
+"18490,-8037": {
+"wall": "render",
+"color": "#e8e4da",
+"ground": 4.4,
+"up": 4,
+"bays": 3,
+"win": [
+1.1,
+2.1
+],
+"panes": 3,
+"frame": "white",
+"balcony": {
+"2": "run",
+"3": "each",
+"4": "each"
+},
+"rail": "scroll",
+"tall": 17.0,
+"shops": [
+{
+"x": [
+1.6,
+4.8
+],
+"k": "shop",
+"c": "#8a2a20",
+"n": "SEX SHOP",
+"ink": "#ffd040",
+"lit": true
+},
+{
+"x": [
+5.4,
+8.8
+],
+"k": "shop",
+"c": "#e4e2dc",
+"n": "CHANGE",
+"ink": "#22304a"
+}
+],
+"sure": 0.35,
+"note": "mostly behind a tree; mansard above"
+},
+"18198,-8169": {
+"wall": "brick",
+"color": "#a9755a",
+"trim": "#ddd2bc",
+"ground": 5.8,
+"up": 4,
+"bays": 3,
+"win": [
+1.2,
+2.2
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"3": "run",
+"4": "stone"
+},
+"heads": {
+"*": "flat"
+},
+"surround": true,
+"quoins": true,
+"channel": true,
+"ledges": "all",
+"cornice": "big",
+"tall": 18.5,
+"shops": [
+{
+"x": [
+4.0,
+6.6
+],
+"k": "gate",
+"c": "#2a2a2c",
+"arch": true,
+"h": 4.6
+},
+{
+"x": [
+7.0,
+9.6
+],
+"k": "gate",
+"c": "#2a2a2c",
+"arch": true,
+"h": 4.6
+}
+],
+"sure": 0.6,
+"note": "stone and brick, carved attic and mansard above"
+},
+"17292,-8107": {
+"parts": [
+{
+"wall": "render",
+"color": "#e4e0d6",
+"ground": 3.8,
+"up": 3,
+"x": [
+2.6
+],
+"win": [
+1.6,
+2.8
+],
+"panes": "steel",
+"frame": "dark",
+"ledges": [
+1,
+3
+],
+"tall": 13.0,
+"shops": [
+{
+"x": [
+1.0,
+5.3
+],
+"k": "shop",
+"c": "#6a6458",
+"n": "TOYS STAR",
+"ink": "#ffd8c0",
+"lit": true
+}
+],
+"from": 0
+},
+{
+"wall": "render",
+"color": "#eae8e2",
+"ground": 3.8,
+"up": 3,
+"x": [
+1.7
+],
+"win": [
+1.8,
+2.8
+],
+"panes": "steel",
+"frame": "dark",
+"ledges": [
+1,
+3
+],
+"tall": 13.0,
+"shops": [
+{
+"x": [
+0.6,
+2.6
+],
+"k": "roller",
+"c": "#55565a",
+"h": 2.5
+}
+],
+"from": 5.8
+}
+],
+"sure": 0.4,
+"note": "upper storeys out of frame"
+},
+"17402,-8058": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.5,
+"ground": 4.6,
+"up": 4,
+"x": [
+1.8,
+5.2,
+8.8,
+12.2
+],
+"win": [
+2.2,
+2.4
+],
+"panes": 2,
+"frame": "dark",
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.3,
+5.1
+],
+"k": "shop",
+"c": "#2a282a",
+"ink": "#e06060"
+},
+{
+"x": [
+5.3,
+9.4
+],
+"k": "shop",
+"c": "#3a1a14",
+"n": "SEX",
+"ink": "#ff5048",
+"lit": true,
+"font": "serif",
+"h": 4.3
+},
+{
+"x": [
+9.5,
+13.6
+],
+"k": "shop",
+"c": "#e8c830",
+"lit": true,
+"h": 4.2
+}
+],
+"sure": 0.55
+},
+"18064,-8230": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.7,
+"ground": 5.2,
+"up": 6,
+"bays": 7,
+"win": [
+1.2,
+2.3
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "each",
+"3": "each"
+},
+"heads": {
+"1": "arch",
+"2": "flat",
+"3": "tri"
+},
+"surround": true,
+"ledges": [
+1,
+3
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.2,
+4.0
+],
+"k": "shop",
+"c": "#5a5850"
+},
+{
+"x": [
+5.6,
+8.0
+],
+"k": "gate",
+"c": "#2a2622",
+"arch": true
+},
+{
+"x": [
+8.4,
+13.0
+],
+"k": "cafe",
+"c": "#7a2a1c",
+"awn": "#a03a28",
+"lit": true
+},
+{
+"x": [
+14.0,
+18.8
+],
+"k": "shop",
+"c": "#2a5a40",
+"n": "MARKET",
+"ink": "#ffffff",
+"awn": "#2a6a48"
+}
+],
+"sure": 0.55,
+"note": "upper storeys out of frame or behind trees"
+},
+"17738,-7907": {
+"wall": "render",
+"color": "#e2dccb",
+"ground": 5.0,
+"up": 6,
+"bays": 7,
+"win": [
+2.6,
+1.6
+],
+"panes": 1,
+"frame": "grey",
+"rail": "bars",
+"guards": false,
+"balcony": {
+"2": "run",
+"3": "run",
+"4": "run",
+"5": "run",
+"6": "run"
+},
+"ledges": [
+1
+],
+"cornice": "none",
+"shops": [
+{
+"x": [
+0.5,
+3.2
+],
+"k": "door",
+"c": "#c8c8c4",
+"w": 2.2
+},
+{
+"x": [
+3.6,
+16.5
+],
+"k": "shop",
+"c": "#3a3a3c"
+},
+{
+"x": [
+17.0,
+22.0
+],
+"k": "shop",
+"c": "#2c2e34",
+"n": "LA POSTE",
+"ink": "#ffd000"
+}
+],
+"sure": 0.75
+},
+"17551,-7991": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 5.2,
+"up": 5,
+"x": [
+1.3,
+3.6,
+6.0,
+8.3,
+10.7,
+12.9,
+15.3,
+17.6
+],
+"win": [
+1.1,
+2.2
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"4": "run"
+},
+"heads": {
+"1": "flat"
+},
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.6,
+7.8
+],
+"k": "cafe",
+"c": "#1c3a30",
+"awn": "#245a48",
+"lit": true
+},
+{
+"x": [
+8.4,
+10.4
+],
+"k": "door",
+"c": "#7a6a50",
+"h": 3.4
+},
+{
+"x": [
+11.4,
+18.3
+],
+"k": "shop",
+"c": "#283050"
+}
+],
+"sure": 0.65
+},
+"17724,-8515": {
+"wall": "render",
+"color": "#e4dccb",
+"ground": 4.3,
+"up": 7,
+"bays": 7,
+"win": [
+0.9,
+1.2
+],
+"panes": 1,
+"frame": "dark",
+"guards": false,
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.5,
+12.0
+],
+"k": "wall",
+"c": "#b8ac98"
+}
+],
+"sure": 0.3,
+"note": "hotel block; one photo washed out, the other under scaffolding"
+},
+"17747,-8399": {
+"wall": "render",
+"color": "#e6ddc8",
+"ground": 4.3,
+"up": 8,
+"x": [
+2.0
+],
+"win": [
+1.6,
+2.1
+],
+"panes": 2,
+"frame": "white",
+"rail": "bars",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0,
+4.0
+],
+"k": "cafe",
+"c": "#2a1a14",
+"n": "Le Chat Noir",
+"ink": "#f09030",
+"awn": "#c4522a",
+"font": "script",
+"lit": true
+}
+],
+"sure": 0.8,
+"note": "narrow hotel corner, glazed attic above"
+},
+"17669,-8415": {
+"wall": "render",
+"color": "#ddd0b4",
+"ground": 4.3,
+"up": 7,
+"x": [
+6.2,
+12.0
+],
+"win": [
+0.8,
+1.1
+],
+"panes": 1,
+"frame": "white",
+"guards": false,
+"cornice": "none",
+"shops": [
+{
+"x": [
+0,
+13.5
+],
+"k": "cafe",
+"c": "#2a1a14",
+"n": "Le Chat Noir",
+"ink": "#f09030",
+"awn": "#c4522a",
+"font": "script",
+"lit": true
+}
+],
+"sure": 0.55,
+"note": "mostly blank flank with small windows"
+},
+"17360,-8551": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.65,
+"ground": 4.4,
+"up": 5,
+"x": [
+0.8,
+2.8,
+4.9,
+8.0
+],
+"win": [
+1.1,
+2.2
+],
+"panes": 3,
+"frame": "white",
+"shutters": "white",
+"rail": "scroll",
+"balcony": {
+"2": [
+1,
+3
+]
+},
+"heads": {
+"1": "tri",
+"2": "flat"
+},
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.2,
+2.8
+],
+"k": "roller",
+"c": "#6a3430"
+},
+{
+"x": [
+3.2,
+10.0
+],
+"k": "cafe",
+"c": "#17161a",
+"n": "BE YOU",
+"awn": "#1c1b20",
+"ink": "#ffffff"
+}
+],
+"sure": 0.45
+},
+"17188,-8154": {
+"wall": "render",
+"color": "#e6e3dc",
+"ground": 9.2,
+"up": 5,
+"bays": 0,
+"cornice": "none",
+"shops": [
+{
+"x": [
+0.4,
+12.3
+],
+"k": "shop",
+"c": "#2b3036",
+"h": 8.8,
+"board": 0.5
+}
+],
+"sure": 0.45,
+"note": "modern block: two-storey dark glazed shop, blank ribbed white wall above"
+},
+"17551,-8467": {
+"wall": "render",
+"color": "#e6e0d2",
+"ground": 4.4,
+"up": 4,
+"bays": 5,
+"win": [
+1.0,
+1.8
+],
+"panes": 3,
+"frame": "white",
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.3,
+4.6
+],
+"k": "shop",
+"c": "#a03038",
+"n": "SHOP",
+"ink": "#ff9030",
+"lit": true
+},
+{
+"x": [
+5.0,
+9.4
+],
+"k": "shop",
+"c": "#b03048",
+"n": "SEXY GIRLS",
+"ink": "#ffffff",
+"lit": true
+},
+{
+"x": [
+9.8,
+12.0
+],
+"k": "door",
+"c": "#1c1a1c"
+}
+],
+"sure": 0.25,
+"note": "seen far, through trees"
+},
+"17451,-8511": {
+"wall": "render",
+"color": "#e8e2d2",
+"ground": 4.4,
+"up": 5,
+"x": [
+1.7,
+4.0,
+6.2,
+8.4
+],
+"win": [
+1.0,
+1.9
+],
+"panes": 3,
+"frame": "white",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+9.6
+],
+"k": "shop",
+"c": "#1e1c20",
+"lit": true
+}
+],
+"sure": 0.35,
+"note": "seen far, through trees"
+},
+"17267,-8592": {
+"wall": "render",
+"color": "#e8e3d4",
+"ground": 4.5,
+"up": 5,
+"bays": 4,
+"win": [
+1.0,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run"
+},
+"heads": {
+"1": "arch"
+},
+"ledges": [
+1,
+2
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+3.8
+],
+"k": "shop",
+"c": "#5a3a34",
+"lit": true
+},
+{
+"x": [
+4.4,
+6.4
+],
+"k": "door",
+"c": "#8a2c20",
+"arch": true,
+"h": 3.4
+},
+{
+"x": [
+6.8,
+10.0
+],
+"k": "shop",
+"c": "#24408a"
+}
+],
+"sure": 0.3,
+"note": "seen far, behind a tree"
+},
+"17165,-8622": {
+"wall": "render",
+"color": "#e8e0cc",
+"ground": 4.2,
+"up": 8,
+"bays": 1,
+"win": [
+5.6,
+1.4
+],
+"panes": 1,
+"frame": "dark",
+"guards": false,
+"ledges": "all",
+"cornice": "none",
+"shops": [
+{
+"x": [
+0.4,
+6.3
+],
+"k": "shop",
+"c": "#4a2c20",
+"n": "RÉAUTÉ CHOCOLAT",
+"ink": "#ffffff"
+}
+],
+"sure": 0.6,
+"note": "faceted projecting bay with window bands"
+},
+"17023,-8830": {
+"wall": "render",
+"color": "#2a2526",
+"ground": 4,
+"up": 1,
+"bays": 0,
+"cornice": "none",
+"sure": 0.6,
+"note": "the same, back along Rue Puget seen only at a slant"
+},
+"16915,-8944": {
+"wall": "render",
+"color": "#e6e2d6",
+"ground": 4,
+"up": 1,
+"bays": 0,
+"cornice": "none",
+"sure": 0.9,
+"note": "the same"
+},
+"16980,-8898": {
+"wall": "render",
+"color": "#e6e2d6",
+"ground": 4,
+"up": 1,
+"bays": 0,
+"cornice": "none",
+"sure": 0.9,
+"note": "the same"
+},
+"16590,-8910": {
+"wall": "render",
+"color": "#e8e2d2",
+"ground": 3.6,
+"up": 2,
+"x": [
+1.6,
+5.2,
+8.9
+],
+"win": [
+3.0,
+2.4
+],
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"over": {
+"2": {
+"x": [
+2.4,
+4.9,
+7.3,
+9.6
+],
+"win": [
+0.8,
+0.9
+],
+"panes": 1
+}
+},
+"cornice": "small",
+"tall": 10.3,
+"shops": [
+{
+"x": [
+0.3,
+10.7
+],
+"k": "shop",
+"c": "#d8d2c4"
+}
+],
+"sure": 0.85,
+"note": "low building, far lower than outline"
+},
+"16878,-9144": {
+"wall": "render",
+"color": "#e2d9c6",
+"ground": 4.2,
+"up": 3,
+"bays": 5,
+"win": [
+1.0,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"shutters": "white",
+"rail": "bars",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+4.6
+],
+"k": "shop",
+"c": "#a02828",
+"n": "AU PALAIS DES SOUVENIRS",
+"ink": "#ffffff",
+"awn": "#a82a2a"
+},
+{
+"x": [
+5.0,
+9.0
+],
+"k": "shop",
+"c": "#24262c",
+"n": "COMPTOIR JOYEUX",
+"ink": "#e8e4da"
+},
+{
+"x": [
+9.4,
+11.1
+],
+"k": "door",
+"c": "#7a241c",
+"h": 3.2
+}
+],
+"sure": 0.7,
+"note": "attic balcony and dormers above eaves"
+},
+"16819,-9057": {
+"wall": "render",
+"color": "#e4e1d8",
+"ground": 4.2,
+"up": 4,
+"bays": 4,
+"win": [
+1.0,
+1.9
+],
+"panes": 2,
+"frame": "white",
+"rail": "scroll",
+"ledges": [
+1,
+2
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+2.3,
+4.5
+],
+"k": "shop",
+"c": "#1e2a52",
+"lit": true,
+"n": "LES LUNETIERS DE MONTMARTRE",
+"ink": "#d8b25a"
+},
+{
+"x": [
+4.7,
+7.8
+],
+"k": "shop",
+"c": "#1e2a52",
+"n": "OPTA",
+"ink": "#e0c070",
+"lit": true
+},
+{
+"x": [
+8.1,
+9.5
+],
+"k": "door",
+"c": "#3a3428"
+}
+],
+"sure": 0.55,
+"note": "mansard dormers above eaves"
+},
+"16757,-8965": {
+"wall": "render",
+"color": "#e2e0da",
+"ground": 4.2,
+"up": 5,
+"x": [
+2.0,
+5.0,
+7.8,
+10.6
+],
+"win": [
+1.1,
+2.1
+],
+"panes": 2,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"1": "each",
+"2": "each",
+"3": "each",
+"4": "each",
+"5": "run"
+},
+"cornice": "small",
+"shops": [
+{
+"x": [
+1.0,
+10.6
+],
+"k": "shop",
+"c": "#3a2c20",
+"awn": "#d9b46a",
+"ink": "#d8b25a"
+},
+{
+"x": [
+10.9,
+12.2
+],
+"k": "door",
+"c": "#24201c"
+}
+],
+"sure": 0.6,
+"note": "corner hotel, mansard above"
+},
+"16698,-8906": {
+"wall": "render",
+"color": "#efebe1",
+"ground": 4.6,
+"up": 5,
+"bays": 2,
+"win": [
+1.0,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"5": "run",
+"3": "each"
+},
+"ledges": [
+1,
+2
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0,
+5.0
+],
+"k": "shop",
+"c": "#4a3424",
+"awn": "#d8b060",
+"lit": true,
+"n": "SOUVENIR DE PARIS",
+"ink": "#5a3a10"
+}
+],
+"sure": 0.85
+},
+"16135,-9071": {
+"wall": "render",
+"color": "#e8e5dc",
+"ground": 5.0,
+"up": 4,
+"bays": 6,
+"win": [
+1.0,
+1.8
+],
+"panes": 3,
+"frame": "white",
+"shutters": "white",
+"balcony": {
+"4": "run"
+},
+"ledges": [
+1,
+4
+],
+"cornice": "small",
+"tall": 14.8,
+"shops": [
+{
+"x": [
+2.6,
+17.6
+],
+"k": "cafe",
+"c": "#161618",
+"n": "O'SULLIVANS",
+"ink": "#ffffff",
+"lit": true,
+"awn": "#7ab8d0",
+"h": 4.8
+}
+],
+"sure": 0.7,
+"note": "mansard with dormers above eaves"
+},
+"15990,-9122": {
+"wall": "render",
+"color": "#e6dfd0",
+"ground": 5.8,
+"up": 2,
+"x": [
+2.5,
+4.6,
+6.6
+],
+"win": [
+1.1,
+1.7
+],
+"panes": 2,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"1": "each",
+"2": "each"
+},
+"heads": {
+"*": "flat"
+},
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.2,
+7.4
+],
+"k": "cafe",
+"c": "#2a2020",
+"n": "THE STATION",
+"ink": "#e05030",
+"awn": "#d8702c",
+"lit": true,
+"h": 5.4,
+"board": 1.0
+}
+],
+"sure": 0.75
+},
+"15827,-8741": {
+"wall": "render",
+"color": "#e6e6e2",
+"trim": "#c8c8c4",
+"ground": 4.4,
+"up": 3,
+"x": [
+1.3,
+4.8,
+8.2
+],
+"win": [
+0.9,
+1.8
+],
+"panes": 1,
+"frame": "dark",
+"guards": false,
+"balcony": {
+"2": [
+2,
+2
+]
+},
+"cornice": "none",
+"shops": [
+{
+"x": [
+0.6,
+3.2
+],
+"k": "window",
+"w": 2.4,
+"h": 1.2,
+"y": 1.1
+},
+{
+"x": [
+4.2,
+6.0
+],
+"k": "door",
+"c": "#8a8d90",
+"h": 2.9
+},
+{
+"x": [
+7.0,
+9.6
+],
+"k": "window",
+"w": 2.4,
+"h": 1.2,
+"y": 1.1
+}
+],
+"sure": 0.75,
+"note": "hotel; grey mosaic panel around the middle"
+},
+"15918,-9147": {
+"wall": "stone",
+"tone": 0.95,
+"warm": 0.5,
+"ground": 5.0,
+"up": 4,
+"bays": 3,
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"3": "each",
+"4": "each"
+},
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.3,
+7.5
+],
+"k": "shop",
+"c": "#24262c",
+"awn": "#283458",
+"lit": true
+}
+],
+"sure": 0.6
+},
+"15776,-9198": {
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.45,
+"ground": 5.0,
+"up": 5,
+"bays": 3,
+"win": [
+1.1,
+2.1
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"heads": {
+"1": "flat"
+},
+"ledges": [
+1,
+2
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+7.6
+],
+"k": "cafe",
+"c": "#15161c",
+"n": "LE SANGLIER BLEU",
+"ink": "#e8e4da",
+"awn": "#1c2440",
+"font": "serif"
+}
+],
+"sure": 0.6
+},
+"15728,-8776": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.6,
+"up": 5,
+"bays": 4,
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"4": "run"
+},
+"heads": {
+"1": "flat"
+},
+"surround": true,
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.5,
+4.5
+],
+"k": "shop",
+"c": "#3a3a3e"
+},
+{
+"x": [
+5.2,
+10.0
+],
+"k": "shop",
+"c": "#161214",
+"lit": true,
+"n": "NEW GIRL'S",
+"ink": "#d8342c"
+}
+],
+"sure": 0.4,
+"note": "photos blurred"
+},
+"15630,-8811": {
+"parts": [
+{
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 4.6,
+"up": 4,
+"x": [
+1.0,
+2.8
+],
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"ledges": [
+1
+],
+"cornice": "small",
+"balcony": {
+"2": "run",
+"3": "run"
+},
+"shops": [
+{
+"x": [
+0.3,
+3.4
+],
+"k": "shop",
+"c": "#241c1c"
+}
+],
+"from": 0
+},
+{
+"from": 3.8,
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.65,
+"ground": 4.6,
+"up": 4,
+"tall": 14.5,
+"x": [
+1.8,
+4.6
+],
+"win": [
+1.0,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"rail": "bars",
+"ledges": [
+1
+],
+"cornice": "small",
+"over": {
+"3": {
+"x": [
+2.4,
+5.0
+],
+"win": [
+2.4,
+3.0
+],
+"panes": "steel"
+}
+},
+"shops": [
+{
+"x": [
+0.2,
+6.1
+],
+"k": "shop",
+"c": "#2a3f8a",
+"n": "SEX TOYS",
+"ink": "#ffffff",
+"lit": true
+}
+]
+}
+],
+"sure": 0.35,
+"note": "right house has a large studio window"
+},
+"15502,-8856": {
+"parts": [
+{
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.5,
+"ground": 4.5,
+"up": 6,
+"x": [
+1.3,
+3.5,
+5.7,
+8.0
+],
+"win": [
+1.1,
+1.9
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"ledges": [
+1,
+2
+],
+"cornice": "small",
+"balcony": {
+"3": "each",
+"4": "each",
+"5": "each",
+"6": "run"
+},
+"shops": [
+{
+"x": [
+0.3,
+4.2
+],
+"k": "roller",
+"c": "#24262a"
+},
+{
+"x": [
+4.6,
+6.2
+],
+"k": "gate",
+"c": "#2a2826"
+},
+{
+"x": [
+6.8,
+9.8
+],
+"k": "shop",
+"c": "#17130f",
+"n": "PRINCESSES",
+"ink": "#d8b25a"
+}
+],
+"from": 0
+},
+{
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.5,
+"ground": 4.5,
+"up": 6,
+"x": [
+1.0,
+3.1,
+5.3
+],
+"win": [
+1.1,
+1.9
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"ledges": [
+1,
+2
+],
+"cornice": "big",
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"surround": true,
+"heads": {
+"*": "flat"
+},
+"shops": [
+{
+"x": [
+0.6,
+3.8
+],
+"k": "shop",
+"c": "#b8306a",
+"n": "COCOTTES",
+"ink": "#ffffff"
+},
+{
+"x": [
+4.2,
+6.4
+],
+"k": "shop",
+"c": "#1c2a5a"
+}
+],
+"from": 10.0
+}
+],
+"sure": 0.7
+},
+"15034,-9009": {
+"parts": [
+{
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.5,
+"ground": 4.5,
+"up": 6,
+"x": [
+1.4,
+4.0,
+6.6,
+9.3,
+12.0
+],
+"win": [
+1.2,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"ledges": [
+1,
+2
+],
+"cornice": "small",
+"balcony": {
+"2": "run",
+"3": "each",
+"4": "each",
+"5": "each"
+},
+"shops": [
+{
+"x": [
+0.2,
+6.0
+],
+"k": "cafe",
+"c": "#a8642c",
+"awn": "#1f5a4c",
+"n": "THE FRENCH FLAIR"
+},
+{
+"x": [
+6.4,
+10.6
+],
+"k": "shop",
+"c": "#141516",
+"n": "BE SMART",
+"ink": "#ffffff",
+"lit": true
+},
+{
+"x": [
+10.9,
+13.4
+],
+"k": "shop",
+"c": "#24262a",
+"n": "SUPERETTE",
+"ink": "#ffffff",
+"awn": "#1f6a4a"
+}
+],
+"from": 0
+},
+{
+"from": 13.6,
+"wall": "brick",
+"color": "#c4b296",
+"trim": "#ddd6c6",
+"ground": 4.5,
+"up": 6,
+"x": [
+2.2,
+6.3
+],
+"win": [
+2.8,
+2.1
+],
+"panes": 2,
+"frame": "white",
+"rail": "bars",
+"cornice": "small",
+"shops": [
+{
+"x": [
+2.0,
+4.0
+],
+"k": "gate",
+"c": "#3a3430",
+"arch": true
+},
+{
+"x": [
+5.2,
+8.6
+],
+"k": "window",
+"c": "#3a3a38",
+"w": 3.0,
+"h": 2.2,
+"y": 0.9,
+"bars": true
+}
+]
+}
+],
+"sure": 0.65
+},
+"15675,-9234": {
+"wall": "render",
+"color": "#e8e6de",
+"ground": 4.4,
+"up": 4,
+"x": [
+1.7,
+3.7,
+5.7,
+7.8,
+9.8,
+12.2
+],
+"win": [
+0.9,
+1.9
+],
+"panes": 3,
+"frame": "white",
+"shutters": "white",
+"ledges": [
+1,
+4
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.4,
+9.8
+],
+"k": "cafe",
+"c": "#1c1a1a",
+"awn": "#1c1c22",
+"n": "IT RISTORANTE",
+"ink": "#ffffff"
+},
+{
+"x": [
+10.8,
+12.9
+],
+"k": "gate",
+"c": "#3a3a3e"
+}
+],
+"sure": 0.75
+},
+"15366,-8904": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"ground": 4.5,
+"up": 6,
+"bays": 4,
+"win": [
+1.2,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"1": "each",
+"2": "each",
+"3": "each",
+"5": "run"
+},
+"heads": {
+"*": "flat"
+},
+"surround": true,
+"ledges": [
+1
+],
+"cornice": "big",
+"shops": [
+{
+"x": [
+0.2,
+2.8
+],
+"k": "shop",
+"c": "#b8306a"
+},
+{
+"x": [
+3,
+7.9
+],
+"k": "shop",
+"c": "#24262a"
+},
+{
+"x": [
+8.4,
+12
+],
+"k": "shop",
+"c": "#1888d8",
+"n": "CHANGE",
+"ink": "#ffffff",
+"lit": true
+}
+],
+"sure": 0.55,
+"note": "corner to a side street; top hidden by tree"
+},
+"15254,-9527": {
+"wall": "stone",
+"tone": 1.1,
+"warm": 0.55,
+"ground": 3.9,
+"up": 5,
+"bays": 10,
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"1": "each"
+},
+"ledges": [
+1,
+2
+],
+"shops": [
+{
+"x": [
+0.5,
+27.0
+],
+"k": "cafe",
+"c": "#20302c",
+"awn": "#2f5a52",
+"lit": true,
+"n": "CORCORAN'S",
+"ink": "#d8a13a"
+}
+],
+"sure": 0.4,
+"note": "long restaurant with green awning; upper floors hidden by trees"
+},
+"15410,-9327": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"ground": 4.5,
+"up": 6,
+"bays": 5,
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"ledges": [
+1
+],
+"shops": [
+{
+"x": [
+0.3,
+9.6
+],
+"k": "shop",
+"c": "#5c2420",
+"n": "BLACK PEARL",
+"awn": "#24201e"
+},
+{
+"x": [
+9.9,
+11.4
+],
+"k": "door",
+"c": "#d8d0bc",
+"arch": true
+},
+{
+"x": [
+11.8,
+13.9
+],
+"k": "shop",
+"c": "#e0671f",
+"lit": true,
+"n": "BOUCAN",
+"ink": "#1d1c1a"
+}
+],
+"sure": 0.35,
+"note": "far, behind trees"
+},
+"15275,-9374": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.4,
+"up": 5,
+"bays": 5,
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"3": "each"
+},
+"ledges": [
+1,
+2
+],
+"shops": [
+{
+"x": [
+6.8,
+13.2
+],
+"k": "cafe",
+"c": "#1f4a47",
+"n": "CORCORAN'S IRISH PUB",
+"ink": "#d8a13a",
+"awn": "#2b6f66"
+}
+],
+"sure": 0.3,
+"note": "far, partly hidden by poster column and trees"
+},
+"15544,-9279": {
+"wall": "render",
+"color": "#e8e3d4",
+"ground": 4.4,
+"up": 5,
+"bays": 5,
+"win": [
+1.0,
+1.9
+],
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "each"
+},
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.3,
+5.8
+],
+"k": "shop",
+"c": "#17130f",
+"awn": "#e0b838",
+"n": "DOGAS",
+"ink": "#e8802a"
+},
+{
+"x": [
+6.2,
+7.4
+],
+"k": "door",
+"c": "#3a3028"
+},
+{
+"x": [
+7.8,
+13.8
+],
+"k": "cafe",
+"c": "#2a2020",
+"awn": "#d0583a",
+"n": "SCUDERIA DEL MULINO"
+}
+],
+"sure": 0.35,
+"note": "far, upper floors behind trees"
+},
+"14912,-9503": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.8,
+"up": 5,
+"sure": 0.35,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 6,
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"shops": [
+{
+"x": [
+0.3,
+6.6
+],
+"k": "cafe",
+"c": "#a0602a",
+"n": "THE HARP BAR",
+"awn": "#4f7d6a"
+},
+{
+"x": [
+7.1,
+8.2
+],
+"k": "door",
+"c": "#2a2420"
+},
+{
+"x": [
+8.6,
+15.2
+],
+"k": "cafe",
+"c": "#171514",
+"n": "HETFIELD'S PUB",
+"ink": "#ffffff"
+}
+]
+},
+"15016,-9563": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.6,
+"up": 5,
+"sure": 0.35,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 7,
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"note": "behind trees",
+"shops": [
+{
+"x": [
+0.5,
+13.5
+],
+"k": "cafe",
+"c": "#171514",
+"n": "HETFIELD'S PUB",
+"ink": "#ffffff",
+"awn": "#c8692c"
+},
+{
+"x": [
+14,
+18
+],
+"k": "cafe",
+"c": "#1c3a2c",
+"awn": "#1c3a2c"
+}
+]
+},
+"14781,-9549": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.5,
+"up": 6,
+"sure": 0.4,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 4,
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"shops": [
+{
+"x": [
+0.3,
+4.5
+],
+"k": "cafe",
+"c": "#3a1c14",
+"awn": "#c4572c"
+},
+{
+"x": [
+5,
+11.6
+],
+"k": "cafe",
+"c": "#1c2030",
+"awn": "#1f2d5c"
+}
+]
+},
+"14679,-9585": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.5,
+"up": 6,
+"sure": 0.35,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 3,
+"balcony": {
+"2": "each",
+"4": "each",
+"5": "run"
+},
+"note": "corner, mansard above",
+"shops": [
+{
+"x": [
+0.2,
+9.4
+],
+"k": "cafe",
+"c": "#2a1a16",
+"awn": "#b83024",
+"lit": true
+}
+]
+},
+"14031,-9595": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 4,
+"sure": 0.75,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 5,
+"balcony": {
+"2": "run",
+"4": "run"
+},
+"note": "mansard above",
+"shops": [
+{
+"x": [
+0.3,
+4.8
+],
+"k": "cafe",
+"c": "#1a1a1c",
+"n": "CAVE A BIÈRES",
+"ink": "#ffffff",
+"lit": true
+},
+{
+"x": [
+5.2,
+10.8
+],
+"k": "cafe",
+"c": "#141416",
+"n": "CHAMAS TACOS",
+"ink": "#ffffff",
+"lit": true
+}
+]
+},
+"14093,-9656": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 5,
+"sure": 0.8,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"x": [
+2.0,
+5.0
+],
+"balcony": {
+"2": [
+2,
+2
+],
+"5": "run"
+},
+"shops": [
+{
+"x": [
+0.1,
+5.0
+],
+"k": "cafe",
+"c": "#141416",
+"n": "CHAMAS TACOS",
+"ink": "#ffffff",
+"lit": true
+},
+{
+"x": [
+5.3,
+6.4
+],
+"k": "door",
+"c": "#5a2a1c"
+}
+]
+},
+"14158,-9717": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 5,
+"sure": 0.6,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"x": [
+1.2,
+3.7
+],
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"quoins": true,
+"shops": [
+{
+"x": [
+0.2,
+4.7
+],
+"k": "cafe",
+"c": "#3a2418",
+"n": "BEL AMI",
+"awn": "#a8702c",
+"ink": "#f0c060",
+"lit": true
+}
+]
+},
+"14148,-9674": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 5,
+"sure": 0.65,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"x": [
+1.1,
+3.0
+],
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"shops": [
+{
+"x": [
+0,
+4.0
+],
+"k": "cafe",
+"c": "#3a2418",
+"n": "BEL AMI",
+"awn": "#a8702c",
+"ink": "#f0c060",
+"lit": true
+}
+]
+},
+"14081,-9800": {
+"wall": "brick",
+"color": "#8a7360",
+"ground": 4.5,
+"up": 5,
+"x": [
+10.0
+],
+"win": [
+0.6,
+1.6
+],
+"panes": 1,
+"frame": "dark",
+"guards": false,
+"cornice": "none",
+"quoins": true,
+"sure": 0.6,
+"note": "bare rubble gable wall with one slot of small windows"
+},
+"14187,-9862": {
+"wall": "render",
+"color": "#e4ddcc",
+"ground": 4.0,
+"up": 4,
+"x": [
+1.5,
+4.9,
+8.4,
+11.9
+],
+"balcony": {
+"4": "run"
+},
+"sure": 0.8,
+"note": "mansard above; restaurant and grill signs",
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"shutters": "beige",
+"rail": "bars",
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+4.0
+],
+"k": "cafe",
+"c": "#8a241c",
+"lit": true,
+"n": "RESTAURANT"
+},
+{
+"x": [
+4.3,
+13.6
+],
+"k": "cafe",
+"c": "#1a1616",
+"lit": true,
+"n": "TAKSIM GRILL"
+}
+],
+"over": {
+"2": {
+"shutters": "brown"
+}
+}
+},
+"14167,-9972": {
+"wall": "render",
+"color": "#e4ddcc",
+"ground": 4.0,
+"up": 4,
+"bays": 3,
+"balcony": {
+"4": "run"
+},
+"sure": 0.75,
+"win": [
+1.1,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"shutters": "beige",
+"rail": "bars",
+"ledges": [
+1
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.4,
+1.8
+],
+"k": "door",
+"c": "#2a241e",
+"h": 3.0
+},
+{
+"x": [
+4.6,
+6.0
+],
+"k": "door",
+"c": "#d8d0bc",
+"h": 3.0
+}
+],
+"over": {
+"2": {
+"shutters": "brown"
+}
+}
+},
+"14724,-9867": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 5,
+"sure": 0.45,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 2,
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"shops": [
+{
+"x": [
+0.2,
+5.9
+],
+"k": "cafe",
+"c": "#1a1a1e",
+"awn": "#2a3358"
+}
+]
+},
+"14819,-9931": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 5,
+"sure": 0.65,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 6,
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"shops": [
+{
+"x": [
+0.2,
+2.6
+],
+"k": "shop",
+"c": "#8a2a24",
+"n": "LA FONDA",
+"ink": "#ffffff"
+},
+{
+"x": [
+2.9,
+5.4
+],
+"k": "shop",
+"c": "#1c1a1c",
+"n": "VAQUEROS"
+},
+{
+"x": [
+5.7,
+7.7
+],
+"k": "gate",
+"c": "#6a4a2c",
+"arch": true
+},
+{
+"x": [
+8.1,
+15.8
+],
+"k": "cafe",
+"c": "#1e1c1c",
+"n": "LE GRAND PHÉNICIEN",
+"awn": "#a83024"
+}
+]
+},
+"14934,-10042": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.8,
+"up": 5,
+"sure": 0.75,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 6,
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"shops": [
+{
+"x": [
+0.5,
+7.6
+],
+"k": "roller",
+"c": "#9a9a98",
+"n": "RESTAURANT PARIS ISTANBUL",
+"ink": "#2a4a8a"
+},
+{
+"x": [
+8.0,
+9.8
+],
+"k": "gate",
+"c": "#4a2418"
+},
+{
+"x": [
+10.4,
+14.8
+],
+"k": "shop",
+"c": "#3a4a9a",
+"lit": true,
+"n": "CITY TEL",
+"ink": "#ffffff"
+}
+]
+},
+"15063,-10168": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 4,
+"sure": 0.7,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 6,
+"balcony": {
+"1": "each",
+"2": "each",
+"3": "each",
+"4": "each"
+},
+"shops": [
+{
+"x": [
+0.3,
+6.5
+],
+"k": "roller",
+"c": "#e4e0d8",
+"n": "BARBERIA PELIGRO",
+"ink": "#9c2a2e"
+},
+{
+"x": [
+10.0,
+17.0
+],
+"k": "cafe",
+"c": "#1e1a18",
+"n": "NOTRE CANTINE",
+"ink": "#e8d8a8",
+"lit": true
+},
+{
+"x": [
+17.6,
+19.6
+],
+"k": "door",
+"c": "#6a2a20"
+}
+]
+},
+"14829,-10345": {
+"wall": "render",
+"color": "#e4e0d6",
+"ground": 9.0,
+"up": 6,
+"bays": 12,
+"win": [
+1.2,
+1.3
+],
+"panes": 1,
+"frame": "dark",
+"guards": false,
+"cornice": "none",
+"sure": 0.65,
+"note": "1980s hotel block with a dark two-storey base",
+"shops": [
+{
+"x": [
+0.8,
+4.5
+],
+"k": "gate",
+"c": "#2a2a2e",
+"arch": true,
+"h": 6.0
+},
+{
+"x": [
+6,
+16.5
+],
+"k": "shop",
+"c": "#5a4a40",
+"h": 4.2,
+"dark": true
+},
+{
+"x": [
+17,
+28.5
+],
+"k": "shop",
+"c": "#17171a",
+"n": "SOUVENIRS DE PARIS",
+"ink": "#ffffff",
+"awn": "#1c1c20",
+"h": 4.2
+},
+{
+"x": [
+30.5,
+35
+],
+"k": "gate",
+"c": "#2a2a2e",
+"arch": true,
+"h": 6.0
+}
+]
+},
+"15531,-10400": {
+"wall": "render",
+"color": "#d8c6a0",
+"ground": 3.8,
+"up": 1,
+"x": [
+3.4
+],
+"win": [
+1.0,
+2.0
+],
+"panes": 3,
+"frame": "white",
+"guards": true,
+"cornice": "small",
+"tall": 6.6,
+"sure": 0.85,
+"note": "small house on a rough stone base, hipped roof",
+"shops": [
+{
+"x": [
+0,
+10.2
+],
+"k": "wall",
+"c": "#8c7a62",
+"h": 3.5
+}
+]
+},
+"15508,-10256": {
+"wall": "render",
+"color": "#eae8e2",
+"ground": 3.8,
+"up": 5,
+"bays": 6,
+"win": [
+1.0,
+1.3
+],
+"panes": 1,
+"frame": "grey",
+"guards": false,
+"cornice": "none",
+"sure": 0.3,
+"note": "modern block behind trees",
+"shops": [
+{
+"x": [
+0.5,
+7.0
+],
+"k": "window",
+"c": "#8a8d90",
+"w": 6.0,
+"h": 1.6,
+"y": 1.0
+},
+{
+"x": [
+9.0,
+11.5
+],
+"k": "door",
+"c": "#8a7a60"
+}
+]
+},
+"15317,-9700": {
+"wall": "render",
+"color": "#e4ded0",
+"ground": 3.8,
+"up": 7,
+"bays": 3,
+"win": [
+1.6,
+1.8
+],
+"panes": 1,
+"frame": "white",
+"balcony": {
+"1": "run",
+"2": "run",
+"3": "run",
+"4": "run",
+"5": "run",
+"6": "run",
+"7": "run"
+},
+"rail": "bars",
+"cornice": "none",
+"sure": 0.25,
+"note": "upper floors hidden by trees",
+"shops": [
+{
+"x": [
+0.4,
+4.2
+],
+"k": "roller",
+"c": "#3a3a38"
+},
+{
+"x": [
+4.8,
+8.8
+],
+"k": "cafe",
+"c": "#24443a",
+"awn": "#24443a"
+}
+]
+},
+"16895,-11691": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 4,
+"sure": 0.65,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 12,
+"balcony": {
+"1": "stone",
+"4": "run"
+},
+"surround": true,
+"note": "hotel; high wall and bushes stand in front of the right third",
+"shops": [
+{
+"x": [
+0.8,
+4.0
+],
+"k": "gate",
+"c": "#1c1c1e",
+"arch": true,
+"h": 3.8
+},
+{
+"x": [
+5.0,
+22.0
+],
+"k": "window",
+"c": "#3a3a3a",
+"w": 1.2,
+"h": 2.2,
+"y": 0.9
+}
+]
+},
+"16630,-12128": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.6,
+"up": 5,
+"sure": 0.95,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"x": [
+2.5,
+6.2
+],
+"balcony": {
+"3": "run"
+},
+"heads": {
+"4": "flat"
+},
+"shops": [
+{
+"x": [
+0.6,
+7.4
+],
+"k": "shop",
+"c": "#2c4a9a",
+"n": "BIOCOOP",
+"ink": "#ffffff",
+"lit": true
+}
+]
+},
+"16751,-12273": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.6,
+"up": 4,
+"sure": 0.6,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 13,
+"balcony": {
+"2": "run",
+"4": "run"
+},
+"shops": [
+{
+"x": [
+0.5,
+8.0
+],
+"k": "shop",
+"c": "#2a3a6a"
+},
+{
+"x": [
+14.3,
+16.9
+],
+"k": "shop",
+"c": "#4a1e1c"
+},
+{
+"x": [
+17.6,
+24.4
+],
+"k": "cafe",
+"c": "#22305a",
+"lit": true
+},
+{
+"x": [
+25.8,
+26.9
+],
+"k": "door",
+"c": "#8a5a28"
+},
+{
+"x": [
+27.2,
+33.0
+],
+"k": "shop",
+"c": "#e07a20",
+"n": "CER",
+"ink": "#ffffff"
+}
+]
+},
+"16880,-12088": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 7,
+"sure": 0.55,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.2,
+1.9
+],
+"ledges": [
+1,
+2
+],
+"bays": 6,
+"balcony": {
+"2": "run",
+"3": "each",
+"4": "each",
+"5": "each",
+"6": "run"
+},
+"note": "bare tree and street works in front",
+"shops": [
+{
+"x": [
+1.6,
+2.8
+],
+"k": "door",
+"c": "#2a2420"
+},
+{
+"x": [
+3.3,
+4.4
+],
+"k": "window",
+"c": "#b08a4a",
+"w": 1.0,
+"h": 2.0,
+"y": 1.0
+},
+{
+"x": [
+4.8,
+7.2
+],
+"k": "window",
+"c": "#b08a4a",
+"w": 2.2,
+"h": 2.0,
+"y": 1.0
+},
+{
+"x": [
+8.2,
+10.2
+],
+"k": "gate",
+"c": "#2a2a2c",
+"arch": true
+},
+{
+"x": [
+11,
+13.4
+],
+"k": "window",
+"c": "#b08a4a",
+"w": 2.2,
+"h": 2.0,
+"y": 1.0
+},
+{
+"x": [
+13.9,
+16.2
+],
+"k": "window",
+"c": "#b08a4a",
+"w": 2.1,
+"h": 2.0,
+"y": 1.0
+}
+]
+},
+"16958,-12238": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 6,
+"sure": 0.45,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 7,
+"balcony": {
+"2": "each",
+"4": "each"
+},
+"note": "top storeys partly red brick; photos blurred",
+"shops": [
+{
+"x": [
+1.0,
+2.4
+],
+"k": "window",
+"c": "#3a3a38",
+"w": 1.2,
+"h": 2.0,
+"y": 1.2,
+"bars": true
+},
+{
+"x": [
+4.0,
+5.6
+],
+"k": "door",
+"c": "#2a2624"
+},
+{
+"x": [
+7.0,
+8.4
+],
+"k": "window",
+"c": "#3a3a38",
+"w": 1.2,
+"h": 2.0,
+"y": 1.2,
+"bars": true
+},
+{
+"x": [
+10.0,
+11.4
+],
+"k": "window",
+"c": "#3a3a38",
+"w": 1.2,
+"h": 2.0,
+"y": 1.2,
+"bars": true
+}
+]
+},
+"16868,-12492": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.6,
+"up": 5,
+"sure": 0.65,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 5,
+"balcony": {
+"2": [
+1,
+3
+],
+"3": [
+4,
+5
+]
+},
+"shops": [
+{
+"x": [
+0.3,
+3.6
+],
+"k": "shop",
+"c": "#222226"
+},
+{
+"x": [
+5,
+6.2
+],
+"k": "door",
+"c": "#8a5a2a"
+},
+{
+"x": [
+7.4,
+10.8
+],
+"k": "shop",
+"c": "#6e2a22"
+},
+{
+"x": [
+11.2,
+13.7
+],
+"k": "shop",
+"c": "#17181a",
+"n": "ATELIER DE RÉPARATION",
+"ink": "#ffffff",
+"lit": true
+}
+]
+},
+"17049,-12410": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 5.0,
+"up": 5,
+"sure": 0.75,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 8,
+"balcony": {
+"2": "run",
+"3": "each",
+"4": "each",
+"5": "run"
+},
+"shops": [
+{
+"x": [
+0.5,
+7.4
+],
+"k": "shop",
+"c": "#141c1c",
+"n": "LE MARCHÉ D'À CÔTÉ",
+"ink": "#ffffff",
+"lit": true,
+"awn": "#5a7a7a"
+},
+{
+"x": [
+9.0,
+10.8
+],
+"k": "door",
+"c": "#2a2622"
+},
+{
+"x": [
+12.0,
+21.0
+],
+"k": "shop",
+"c": "#e4e0d6",
+"n": "CENTRE D'ÉCHOGRAPHIE CAULAINCOURT",
+"ink": "#2a2a30"
+}
+]
+},
+"16929,-12608": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.55,
+"ground": 4.6,
+"up": 5,
+"sure": 0.45,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "small",
+"win": [
+1.1,
+2.1
+],
+"ledges": [
+1,
+2
+],
+"bays": 4,
+"balcony": {
+"2": [
+2,
+3
+]
+},
+"note": "photos blurred, bare trees",
+"shops": [
+{
+"x": [
+0.4,
+4.2
+],
+"k": "shop",
+"c": "#1c1c1e"
+},
+{
+"x": [
+5.0,
+6.4
+],
+"k": "door",
+"c": "#5a3420"
+},
+{
+"x": [
+7.0,
+10.0
+],
+"k": "shop",
+"c": "#22201e"
+}
+]
+},
+"16876,-8867": {
+"wall": "render",
+"color": "#e6e2d6",
+"ground": 4,
+"up": 1,
+"bays": 0,
+"cornice": "none",
+"sure": 0.9,
+"note": "white pastry shop, windows drawn in src/clichy-blanche.js"
+},
+"16909,-8771": {
+"wall": "render",
+"color": "#2a2526",
+"ground": 4,
+"up": 1,
+"bays": 0,
+"cornice": "none",
+"sure": 0.85,
+"note": "cabaret La Diva, drawn in src/clichy-blanche.js"
+},
+"17019,-8703": {
+"wall": "render",
+"color": "#2a2526",
+"ground": 4,
+"up": 1,
+"bays": 0,
+"cornice": "none",
+"sure": 0.9,
+"note": "the same"
+},
+"16658,-8895": {
+"wall": "render",
+"color": "#efebe1",
+"ground": 4.6,
+"up": 5,
+"bays": 1,
+"win": [
+1.0,
+2.2
+],
+"panes": 2,
+"frame": "white",
+"rail": "scroll",
+"balcony": {
+"2": "run",
+"5": "run"
+},
+"ledges": [
+1,
+2
+],
+"cornice": "small",
+"shops": [
+{
+"x": [
+0,
+3.2
+],
+"k": "shop",
+"c": "#1c1a19",
+"h": 4.2
+}
+],
+"sure": 0.8,
+"note": "1 Rue Lepic, left bay behind the crepe stand"
+}
+}

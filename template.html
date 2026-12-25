@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>C'était un rendez-vous: the game</title>
+<style>
+/*FONTS*/
+  :root{--film:Optima,"Libertinus Sans",Candara,sans-serif} /* the film's title card looks like Optima: Apple devices have it, the embedded Libertinus Sans (OFL) stands in elsewhere */
+  html,body{margin:0;height:100%;overflow:hidden;background:#0d1117;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:#f3efe6}
+  #view canvas{display:block}
+  .panel{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;background:radial-gradient(ellipse at 70% 30%,rgba(240,180,150,.18),rgba(13,17,23,.86) 62%);z-index:10;overflow:auto}
+  #still,#veil{position:fixed;inset:0;pointer-events:none}
+  #still{z-index:1;background:#0b0a07 url(/*STILL*/) center/cover;transition:opacity 1.2s ease}
+  #still.gone{opacity:0;visibility:hidden;transition:opacity 1.2s ease,visibility 0s 1.2s}
+  #veil{z-index:4;background:#000;opacity:0}
+  #veil.lift{animation:lift .7s ease-out}
+  @keyframes lift{0%,15%{opacity:1}100%{opacity:0}}
+  /* the menu lies over the moving tunnel: dark at the top and at the bottom, where the words are, and open in the middle, where the road is */
+  #title{background:linear-gradient(rgba(6,7,8,.8),rgba(6,7,8,.34) 30%,rgba(6,7,8,.12) 44%,rgba(6,7,8,.62) 66%,rgba(6,7,8,.94));justify-content:space-between;box-sizing:border-box;padding:clamp(18px,5.5vh,64px) 24px clamp(44px,6vh,60px);transition:opacity .55s ease}
+  #title.leaving{opacity:0;pointer-events:none}
+  #title>*{flex-shrink:0}
+  #title,#scores,#loading,#pause,#finish{font-family:var(--film)}
+  #title h1{color:#fff;text-shadow:0 2px 24px rgba(0,0,0,.6)}
+  h1{font-family:var(--film);font-weight:400;-webkit-text-stroke:.034em currentColor;paint-order:stroke fill;font-size:clamp(34px,min(6.6vw,11.5vh),104px);letter-spacing:-.012em;line-height:1.08;margin:0 0 10px}
+  .sub{opacity:.88;margin:0 0 26px;font-size:17px}
+  #title .sub{margin:0;text-shadow:0 1px 8px rgba(0,0,0,.8)}
+  #nokeys{margin:14px 0 0;font-size:15px;color:#ffd98a}
+  .menu{display:flex;flex-direction:column;align-items:center}
+  .modes{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+  .mode{display:flex;flex-direction:column;background:rgba(10,11,12,.55);border:1px solid rgba(243,239,230,.34);color:inherit;padding:16px 22px 14px;border-radius:12px;cursor:pointer;width:min(330px,88vw);box-sizing:border-box;text-align:left;font:inherit;-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);transition:background .18s,border-color .18s,transform .18s}
+  .mode:hover,.mode:focus-visible{background:rgba(52,42,20,.62);border-color:#ffd98a;outline:0;transform:translateY(-2px)}
+  .mode b{font-size:23px;margin-bottom:5px}
+  .mode span{font-size:14px;opacity:.88;line-height:1.42;flex:1}
+  .mode small{font-size:12.5px;color:#ffd98a;opacity:.9;margin-top:9px;font-variant-numeric:tabular-nums}
+  .mode small:empty{display:none}
+  #random{margin-top:14px;background:rgba(10,11,12,.5);border:1px solid rgba(243,239,230,.34);color:inherit;border-radius:22px;padding:10px 22px;font:inherit;font-size:16px;cursor:pointer;-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);transition:background .18s,border-color .18s}
+  #random:hover,#random:focus-visible{background:rgba(52,42,20,.62);border-color:#ffd98a;outline:0}
+  #random span{opacity:.75;font-size:14px;margin-left:8px}
+  .settings{display:flex;gap:8px 26px;flex-wrap:wrap;justify-content:center;font-size:13px;margin-top:14px}
+  #scores{background:rgba(8,9,11,.97);justify-content:safe center;padding:24px 16px 60px;box-sizing:border-box}
+  #scores>*{flex-shrink:0}
+  #scores h2{font-weight:400;font-size:30px;margin:0 0 4px}
+  .rules{border-spacing:0;font-size:14px;line-height:1.5;text-align:left;margin-top:20px}
+  .rules td{padding:1px 0 1px 22px;vertical-align:top}.rules td:first-child{padding-left:0;text-align:right;white-space:nowrap;color:#ffd98a;font-variant-numeric:tabular-nums}
+  #prep{margin-top:12px;font-size:13px;opacity:.8;min-height:18px;transition:opacity .8s}
+  .ready #prep{opacity:0}
+  .bar{width:240px;height:2px;margin:7px auto 0;background:rgba(255,255,255,.18);border-radius:1px;overflow:hidden}
+  .bar i{display:block;height:100%;background:#f3efe6;transform:scaleX(0);transform-origin:left;transition:transform .35s ease-out}
+  .ready .bar{visibility:hidden}
+  .keys{margin-top:12px;font-size:13px;opacity:.8;line-height:1.7}
+  .chip{background:transparent;border:1px solid rgba(255,255,255,.35);color:inherit;border-radius:14px;padding:4px 12px;margin:0 3px;font:inherit;font-size:12.5px;cursor:pointer}
+  .chip.on{background:#f3efe6;color:#111;border-color:#f3efe6}
+  .boards{display:flex;align-items:flex-start;gap:26px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+  .board{min-width:300px;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:10px 14px;font-size:13px;text-align:left}
+  .board h3{margin:0 0 6px;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+  .board table{border-collapse:collapse;width:100%}
+  .board td{padding:2px 8px 2px 0;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .board td:first-child{opacity:.6;width:18px}
+  .board td:nth-child(n+4){opacity:.6;font-size:12px}
+  .board td small{opacity:.65}
+  .board tr.me td{color:#ffd98a}
+  .board .empty{opacity:.55}
+  .credit{position:fixed;bottom:8px;right:12px;font-size:11px;opacity:.65;z-index:20;text-align:right;line-height:1.5}
+  .credit a{color:inherit}
+  button.small{background:#f3efe6;color:#111;border:0;border-radius:6px;padding:10px 20px;font:inherit;font-weight:600;cursor:pointer;margin:6px}
+  #loadmsg{font-size:16px;max-width:620px;line-height:1.5}
+  #loaderr{color:#ff8a7a;max-width:600px;margin-top:10px}
+  .spin{width:34px;height:34px;border:3px solid rgba(255,255,255,.2);border-top-color:#f3efe6;border-radius:50%;animation:s 1s linear infinite;margin-bottom:18px}
+  @keyframes s{to{transform:rotate(360deg)}}
+  #hud{position:fixed;inset:0;pointer-events:none;z-index:5;text-shadow:0 1px 3px rgba(0,0,0,.75)}
+  #hud.bare>*{display:none!important}
+  #timebox{position:absolute;top:18px;left:22px}
+  #time{font-size:44px;font-variant-numeric:tabular-nums;font-weight:300}
+  #time.late{color:#ff7b6b}
+  #time.wait{opacity:.45} /* before the white line, where the clock starts */
+  #target{font-size:18px;opacity:.75;margin-left:6px}
+  #stats{font-size:13px;opacity:.85;margin-top:2px}
+  #speedbox{position:absolute;right:26px;bottom:52px;text-align:right}
+  #speed{font-size:64px;font-weight:200;font-variant-numeric:tabular-nums;line-height:1}
+  #unit{font-size:14px;opacity:.75}
+  #gear{display:inline-block;margin-left:10px;border:1px solid rgba(255,255,255,.5);border-radius:4px;padding:1px 7px;font-size:15px}
+  #gear.rev{background:#f3efe6;color:#111;text-shadow:none}
+  #arrowbox{position:absolute;top:16px;left:50%;transform:translateX(-50%);text-align:center}
+  #arrow{width:62px;height:62px;transition:transform .08s linear;filter:drop-shadow(0 2px 3px rgba(0,0,0,.6))}
+  #arrow.off path{fill:#ff8a5c}
+  #nextst{position:absolute;top:88px;left:50%;transform:translateX(-50%);font-size:15px;white-space:nowrap;opacity:.92}
+  #msg{position:absolute;top:36%;left:0;right:0;text-align:center;font-size:30px;font-weight:600;letter-spacing:.05em}
+  #msg.big{font-size:84px;font-family:var(--film);font-weight:400}
+  #msg.bad{color:#ff7b6b}
+  #revhint{position:absolute;bottom:106px;left:50%;transform:translateX(-50%);background:rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.35);border-radius:6px;padding:7px 16px;font-size:15px;letter-spacing:.04em}
+  /* street name, like the enamel plaques on Paris street corners */
+  #plaque{position:absolute;left:50%;bottom:46px;transform:translateX(-50%);background:#1d3f8c;border:3px solid #2f6b45;outline:1px solid rgba(255,255,255,.55);outline-offset:-5px;border-radius:3px;padding:7px 20px;font-size:15px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:#f4f1e6;text-shadow:none;white-space:nowrap;opacity:.92}
+  #corner{position:absolute;left:22px;bottom:18px}
+  #help{max-width:330px;font-size:12px;line-height:1.5;opacity:.65;margin-top:12px}
+  /* rev counter above the speed, with a shift light for the manual gearbox */
+  #tach{position:relative;width:210px;height:7px;margin:0 0 8px auto;background:rgba(255,255,255,.14);border-radius:4px;overflow:hidden}
+  #tachfill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,#9fd29a 0%,#f3efe6 60%,#ffb347 85%,#ff5a4a 100%);background-size:210px 100%}
+  #tach i{position:absolute;top:0;bottom:0;left:85%;width:2px;background:rgba(255,90,74,.9)}
+  #shiftlight{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:middle;background:rgba(255,255,255,.12)}
+  #shiftlight.on{background:#ff5a4a;box-shadow:0 0 10px #ff5a4a}
+  /* turning map and compass (src/minimap.js) */
+  #compass{position:relative;width:clamp(150px,22vh,190px);aspect-ratio:1;border-radius:50%;overflow:hidden;opacity:.93;box-shadow:0 1px 8px rgba(0,0,0,.45)}
+  #compass canvas{display:block;width:100%;height:100%}
+  #compass:after{content:"";position:absolute;inset:0;border-radius:50%;border:1.5px solid rgba(243,239,230,.6);box-shadow:inset 0 0 16px rgba(8,12,17,.75)}
+  #heading{width:clamp(150px,22vh,190px);text-align:center;font-size:12px;font-variant-numeric:tabular-nums;opacity:.85;margin-bottom:5px}
+  /* points and split times */
+  #hud{animation:lit .8s ease-out}
+  @keyframes lit{0%{opacity:0}}
+  #score{font-size:26px;font-weight:300;font-variant-numeric:tabular-nums}
+  #scorebox small{font-size:14px;opacity:.75}
+  #fast{font-size:13px;color:#ffd98a}
+  #pave{font-size:13px;color:#ff8a7a}
+  #notes{font-size:19px;font-weight:600;letter-spacing:.02em;white-space:nowrap;margin-top:8px}
+  #notes div{animation:note 2.2s ease-out forwards;line-height:1.35}
+  #notes .lost{color:#ff7b6b}
+  #notes .found{color:#ffd98a;animation-duration:4.5s}
+  @keyframes note{0%{opacity:0;transform:translateY(12px)}10%{opacity:1;transform:none}75%{opacity:1}100%{opacity:0;transform:translateY(-10px)}}
+  #split{position:absolute;top:118px;left:50%;transform:translateX(-50%);font-size:21px;white-space:nowrap;font-variant-numeric:tabular-nums;color:#f3efe6;opacity:0}
+  #split b{font-weight:600;margin-right:6px}
+  #split span{margin-left:14px}
+  #split.good span{color:#9be59b}#split.bad span{color:#ff8a7a}
+  #split.on{animation:split 6s ease-out forwards}
+  @media (min-width:1500px) and (min-height:850px){.menu,#title .sub,#scores>*{zoom:1.2}}
+  @media (min-width:2100px) and (min-height:1150px){.menu,#title .sub,#scores>*{zoom:1.55}}
+  @media (max-height:660px){#title{padding-top:14px}.keys{font-size:12px;line-height:1.55;margin-top:8px}.mode{padding:11px 18px}.settings{margin-top:9px}#random{margin-top:10px;padding:7px 18px}}
+  @media (max-width:760px),(max-height:500px){#title{justify-content:flex-start;gap:20px;background:rgba(6,7,8,.6)}#random span{display:block;margin:0}}
+  @keyframes split{0%{opacity:0}5%{opacity:1}85%{opacity:1}100%{opacity:0}}
+  #mute{position:fixed;top:18px;right:22px;z-index:30;pointer-events:auto;background:rgba(0,0,0,.4);color:#f3efe6;border:1px solid rgba(255,255,255,.4);border-radius:18px;padding:7px 14px;font:inherit;font-size:13px;cursor:pointer}
+  #mute.off{opacity:.7}
+  #flyhelp{position:fixed;left:50%;top:16px;transform:translateX(-50%);z-index:8;background:rgba(0,0,0,.55);border-radius:8px;padding:10px 16px;font-size:13px;line-height:1.6;text-align:center;pointer-events:none}
+  #flypos{font-variant-numeric:tabular-nums;opacity:.85}
+  #fverdict{font-size:20px;margin:6px 0 12px}
+  .good{color:#9be59b}.bad{color:#ff8a7a}
+  #ftime{font-size:64px;font-weight:200;font-variant-numeric:tabular-nums}
+  #fstats{opacity:.85;line-height:1.7;margin-bottom:12px}
+  #ftime small{font-size:22px;opacity:.75}
+  .count{border-spacing:0;margin:0 auto 8px;padding:8px 18px;min-width:330px;box-sizing:border-box;background:rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.14);border-radius:10px;text-align:left;font-variant-numeric:tabular-nums}
+  .count td{padding:1px 18px 1px 0}.count td:nth-child(2){opacity:.7}.count td:last-child{padding-right:0;text-align:right}
+  #frank{margin-bottom:8px}
+  #fname input{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.4);border-radius:6px;color:inherit;font:inherit;padding:9px 12px;width:180px}
+</style>
+</head>
+<body>
+<div id="view"></div>
+<button id="mute" title="Sound on or off (M)">Sound: on</button>
+
+<div id="still"></div>
+<div id="veil"></div>
+
+<div id="title" class="panel">
+  <div>
+    <h1>C'était un rendez-vous</h1>
+    <p class="sub">Paris at dawn. From Porte Dauphine to Sacré-Cœur in 8 minutes 39 seconds.</p>
+    <p id="nokeys" style="display:none">You need a computer with a keyboard to drive.</p>
+    <div id="prep">Preparing Paris…</div>
+    <div class="bar"><i></i></div>
+  </div>
+  <div class="menu">
+    <div class="modes">
+      <button class="mode" data-mode="guided"><b>Lelouch's route</b><span>Follow the arrow along the 1976 itinerary and park in front of Sacré-Cœur. The best time wins.</span><small id="best-guided"></small></button>
+      <button class="mode" data-mode="free"><b>Free drive</b><span>Go where you like for 8 minutes 39. Red lights, near misses, speed and hidden places earn points.</span><small id="best-free"></small></button>
+    </div>
+    <button id="random"><b>Random start</b><span>a free drive from somewhere else in Paris</span></button>
+    <div class="settings">
+      <div>Picture <button class="chip" data-q="high">High</button><button class="chip" data-q="medium">Medium</button><button class="chip" data-q="low">Low</button></div>
+      <div>Gearbox <button class="chip" data-gb="auto">Automatic</button><button class="chip" data-gb="manual">Manual</button></div>
+      <div>View <button class="chip" data-view="bumper">Bumper</button><button class="chip" data-view="chase" title="Not counted on the boards">Behind the car</button></div>
+      <div><button class="chip" id="toscores">Scores and rules</button></div>
+    </div>
+    <div class="keys" data-keys></div>
+  </div>
+</div>
+
+<div id="scores" class="panel" style="display:none">
+  <h2>Scores and rules</h2>
+  <div class="boards">
+    <div class="board"><h3>Lelouch's route · best times</h3><div id="board-guided"></div></div>
+    <div class="board"><h3>Free drive · best scores</h3><div id="board-free"></div></div>
+  </div>
+  <table class="rules">
+    <tr><td>+25</td><td>a red light run</td></tr>
+    <tr><td>+50 to +100</td><td>a near miss, more the faster you pass</td></tr>
+    <tr><td>+250</td><td>a hidden place found, once in each drive</td></tr>
+    <tr><td>+1 per second</td><td>above 130 km/h</td></tr>
+    <tr><td>−50</td><td>a crash</td></tr>
+    <tr><td>−25</td><td>the wrong way down a one-way street, and again every 5 seconds (Lelouch's route only)</td></tr>
+    <tr><td>1 second lost</td><td>for every second on the pavement</td></tr>
+  </table>
+  <p class="keys">Drives seen from behind the car do not count on the boards.</p>
+  <button id="closescores" class="small">Back</button>
+</div>
+
+<div id="loading" class="panel" style="display:none">
+  <div class="spin"></div>
+  <div id="loadmsg">Preparing…</div>
+  <div class="bar"><i></i></div>
+  <div id="loaderr" style="display:none"></div>
+  <button id="reload" class="small" style="display:none">Reload</button>
+</div>
+
+<div id="hud" style="display:none">
+  <div id="timebox"><div id="clock"><span id="time">0:00.0</span><span id="target"></span></div><div id="scorebox"><span id="score">0</span> <small>points</small></div><div id="stats"></div><div id="fast"></div><div id="pave"></div><div id="notes"></div></div>
+  <div id="arrowbox"><svg id="arrow" viewBox="0 0 100 100"><path d="M50 6 L84 74 L50 58 L16 74 Z" fill="#f3efe6" stroke="#111" stroke-width="3" stroke-linejoin="round"/></svg></div>
+  <div id="nextst"></div>
+  <div id="split"></div>
+  <div id="msg"></div>
+  <div id="revhint" style="display:none"></div>
+  <div id="plaque" style="display:none"></div>
+  <div id="speedbox"><div id="tach"><div id="tachfill"></div><i></i></div><span id="shiftlight"></span><span id="speed">0</span><span id="unit"> km/h</span><span id="gear">1</span></div>
+  <div id="corner"><div id="heading"></div><div id="compass"></div>
+  <div id="help"></div></div>
+</div>
+
+<div id="flyhelp" style="display:none"><span id="flykeys">Free camera: click to look with the mouse · W A S D or arrows move · E or Space up · C or Q down · Shift faster · F or Esc to return to the car</span><div id="flypos"></div></div>
+
+<div id="pause" class="panel" style="display:none">
+  <h1>Pause</h1>
+  <div><button id="resume" class="small">Resume</button><button id="prestart" class="small">Restart</button><button id="pmenu" class="small">Main menu</button></div>
+  <div class="keys" data-keys></div>
+</div>
+
+<div id="finish" class="panel" style="display:none">
+  <p class="sub" style="margin:0" id="fwhere"></p>
+  <div id="ftime"></div>
+  <div id="fverdict"></div>
+  <div id="fstats"></div>
+  <div id="frank"></div>
+  <div id="fname" style="display:none"><input id="name" maxlength="16" placeholder="Your name" autocomplete="off"><button id="save" class="small">Save my time</button></div>
+  <div class="board" style="margin:14px 0"><h3 id="fboardname">Best times</h3><div id="fboard"></div></div>
+  <div><button id="keep" class="small">Keep driving</button><button id="retry" class="small">Drive again</button><button id="menu" class="small">Main menu</button></div>
+</div>
+
+<div class="credit">Fan project inspired by Claude Lelouch's 1976 short film<br>Map: © IGN (BD TOPO, RGE ALTI) · Ville de Paris open data · APUR (ODbL) · © <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap contributors</a></div>
+<script>window.RDV_FILES=/*FILES*/;</script>
+<script>/*BUNDLE*/</script>
+</body>
+</html>

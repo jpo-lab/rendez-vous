@@ -1,0 +1,20 @@
+{
+  "name": "rendez-vous-game",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Fan game inspired by Claude Lelouch's 1976 short film C'était un rendez-vous",
+  "scripts": {
+    "fetch": "node tools/fetch.mjs",
+    "bake": "node tools/bake.mjs",
+    "block": "node tools/block.mjs",
+    "build": "node build.mjs",
+    "test": "node build.mjs && node test/run.mjs",
+    "route": "node tools/route.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "puppeteer-core": "^25.18.1",
+    "three": "^0.187.0"
+  }
+}

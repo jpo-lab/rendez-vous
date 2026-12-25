@@ -1,0 +1,422 @@
+[
+  {
+    "no": "19",
+    "picture": "5ce27",
+    "control": [84,633,424,607,80,312,402,306],
+    "level": 10,
+    "checks": [
+      [
+        "9f2cd",
+        282
+      ],
+      [
+        "8497d",
+        206
+      ],
+      [
+        "5ce27",
+        311
+      ]
+    ],
+    "feature": "entrance canopy centre",
+    "id": "26914-11",
+    "checked": true,
+    "street": "Quai Voltaire",
+    "axes": [48,102,157,211,277,356],
+    "rows": [
+      [
+        476,
+        522,
+        26,
+        "segment",
+        "boxes"
+      ],
+      [
+        403,
+        454,
+        26,
+        "segment",
+        "iron"
+      ],
+      [
+        338,
+        381,
+        25,
+        "segment",
+        "iron"
+      ],
+      [
+        275,
+        311,
+        20,
+        "flat",
+        "rail"
+      ]
+    ],
+    "roof": [
+      "square",
+      210,
+      251,
+      23
+    ],
+    "ground": [
+      [
+        34,
+        61,
+        555,
+        "glass"
+      ],
+      [
+        88,
+        114,
+        553,
+        "entrance"
+      ],
+      [
+        143,
+        171,
+        554,
+        "glass"
+      ],
+      [
+        199,
+        225,
+        553,
+        "glass"
+      ],
+      [
+        251,
+        304,
+        548,
+        "canopy"
+      ],
+      [
+        344,
+        369,
+        557,
+        "glass"
+      ]
+    ],
+    "detail": "Six unequal axes, six flower boxes, dark canopy over the entrance toward the right, narrow top balcony and six dark rectangular dormers. The older view lacks the flowers. The recent views put them on the first floor.",
+    "gaps": "A van blocks part of the hotel entrance. No tenant lettering was legible. The four left openings were cross-checked on the opposite oblique. Leaf divisions, entrance grille and the roof behind the dormers are unresolved.",
+    "observations": {
+      "5ce27": "Straight view of six boxes and the roof. Van across the base.",
+      "9f2cd": "Four openings on the left, with vehicle in front of entrance.",
+      "8497d": "Entrance canopy and gate before the flower boxes.",
+      "1c695": "East approach, lower level obscured.",
+      "eb6f3": "West oblique shows canopy, right entrance light and guard."
+    }
+  },
+  {
+    "no": "21",
+    "picture": "c3ca5",
+    "control": [56,639,380,626,73,324,366,322],
+    "level": 10,
+    "checks": [
+      [
+        "c3ca5",
+        234
+      ],
+      [
+        "eb6f3",
+        225
+      ],
+      [
+        "8be43",
+        179
+      ]
+    ],
+    "feature": "balcony midpoint",
+    "id": "26913-20",
+    "checked": true,
+    "street": "Quai Voltaire",
+    "axes": [56,123,184,237,290,341],
+    "rows": [
+      [
+        482,
+        555,
+        27,
+        "flat",
+        "iron"
+      ],
+      [
+        399,
+        459,
+        26,
+        "flat",
+        "iron"
+      ],
+      [
+        341,
+        383,
+        24,
+        "flat",
+        "iron"
+      ],
+      [
+        270,
+        326,
+        22,
+        "flat",
+        "balcony",
+        [61,126,212,290,341],
+        [22,22,78,21,20]
+      ]
+    ],
+    "balcony": [141,272,322],
+    "roof": [
+      "round",
+      202,
+      242,
+      22
+    ],
+    "ground": [
+      [
+        24,
+        143,
+        562,
+        "green",
+        "Vandermeersch",
+        [45,83,120]
+      ],
+      [
+        154,
+        261,
+        562,
+        "grille",
+        "CLAUDE VITTET"
+      ],
+      [
+        274,
+        308,
+        578,
+        "entrance"
+      ],
+      [
+        329,
+        349,
+        578,
+        "glass"
+      ]
+    ],
+    "detail": "Tall first lights, dark green gallery with three divisions, adjoining dark grille, two narrow openings on the right. The upper central window spans two axes behind the short projecting balcony. Six curved dormer caps.",
+    "gaps": "The parked truck hides the lower gallery join. Smaller notices, display contents and thresholds are unresolved. No copying of logos. Review the names before release.",
+    "sources": "[Vandermeersch](https://www.anticstore.com/antiquaire/voltaire-antiquites) and [Galerie Vittet](https://www.carrerivegauche.com/fr/galeries/galerie-claude-vittet).",
+    "observations": {
+      "eb6f3": "Near frontal green gallery and upper balcony.",
+      "c3ca5": "Upper casement spacing, right doorway and grille. Van at street level.",
+      "8be43": "Overcast oblique confirms door grouping and colour.",
+      "5ce27": "Green fascia, display divisions and metal shutter.",
+      "36ba8": "Other end of balcony and right doorway."
+    }
+  },
+  {
+    "no": "23 and 25",
+    "picture": "02198",
+    "control": [44,607,779,567,15,145,758,163],
+    "level": 10,
+    "checks": [
+      [
+        "02198",
+        284
+      ],
+      [
+        "36ba8",
+        276
+      ],
+      [
+        "8a691",
+        230
+      ]
+    ],
+    "feature": "left arch centre",
+    "id": "26902-15",
+    "checked": true,
+    "street": "Quai Voltaire",
+    "axes": [56,110,163,217,283,352,406,458,513,569,623,675,724,771],
+    "rows": [
+      [
+        524,
+        554,
+        22,
+        "flat",
+        "shutters",
+        [57,110,163,217,352,406,458,513,623,675,724,771]
+      ],
+      [
+        439,
+        501,
+        24,
+        "flat",
+        "rail"
+      ],
+      [
+        356,
+        414,
+        24,
+        "flat",
+        "iron"
+      ],
+      [
+        282,
+        326,
+        23,
+        "flat",
+        "iron"
+      ],
+      [
+        215,
+        245,
+        21,
+        "flat",
+        "none"
+      ]
+    ],
+    "balcony": [23,801,503],
+    "roof": [
+      "stacks",
+      null,
+      null,
+      null,
+      [65,267,336,392,477,582,670,756]
+    ],
+    "ground": [
+      [
+        23,
+        241,
+        561,
+        "grey",
+        "GALERIE LAURENTIN",
+        [55,107,162,216]
+      ],
+      [
+        255,
+        308,
+        534,
+        "arch"
+      ],
+      [
+        323,
+        533,
+        561,
+        "cream",
+        "GALERIE BERÈS",
+        [351,405,459,510]
+      ],
+      [
+        542,
+        589,
+        532,
+        "arch"
+      ],
+      [
+        600,
+        803,
+        561,
+        "boards"
+      ]
+    ],
+    "detail": "Single masonry front with two offset arches, pale grey and stone gallery frames, a boarded section at right, bright open shutters around the mezzanine, long balcony with planting, fourteen principal axes and a heavy cornice. Five horizontal groups at street level.",
+    "gaps": "The vehicular entries have separate leaves and fanlights. The join between postal numbers is uncertain. No guessed new tenant on the boarded bay. Posters are temporary. Chimney silhouettes are visible but true setbacks and individual pot counts are uncertain.",
+    "observations": {
+      "8a691": "Clearer ground floor, separate gates and boarded right bay.",
+      "02198": "Two dark arches and repeated upper framing. Ends at right hand scaffolding.",
+      "36ba8": "Full sign crop and both shutter groups, van at centre.",
+      "e9815": "West approach, chimneys and balcony returns.",
+      "c3ca5": "East approach and planting over the left gallery."
+    }
+  },
+  {
+    "no": "27",
+    "picture": "caf94",
+    "control": [111,619,419,601,83,309,392,305],
+    "cornice": 18.1,
+    "level": 10,
+    "checks": [
+      [
+        "caf94",
+        228
+      ],
+      [
+        "f4208",
+        246
+      ],
+      [
+        "1eb95",
+        260
+      ]
+    ],
+    "feature": "central second floor light",
+    "id": "26904-6",
+    "checked": true,
+    "street": "Quai Voltaire",
+    "axes": [48,116,185,265,333],
+    "rows": [
+      [
+        504,
+        558,
+        26,
+        "flat",
+        "stone"
+      ],
+      [
+        419,
+        477,
+        27,
+        "flat",
+        "iron"
+      ],
+      [
+        348,
+        391,
+        23,
+        "flat",
+        "iron"
+      ],
+      [
+        296,
+        326,
+        22,
+        "flat",
+        "rail"
+      ]
+    ],
+    "roof": [
+      "pediment",
+      244,
+      278,
+      39,
+      [51,119,187,267,335]
+    ],
+    "ground": [
+      [
+        23,
+        150,
+        563,
+        "navy",
+        "anne-marie monin",
+        [48,93,131]
+      ],
+      [
+        155,
+        404,
+        563,
+        "awning",
+        "LE VOLTAIRE",
+        [188,262,333]
+      ]
+    ],
+    "detail": "Five axes, short stone balustrades, navy gallery, broad low restaurant awning and long high guard. Five pedimented attic groups visible along the earlier roof. Right edge turns into Rue de Beaune. Only the quay plane is included.",
+    "gaps": "The 2025 roof is under scaffold. At grid row 278 the lower edge is about 18.1 m. Use that for the cornice instead of the 20.4 m return on the slope. The exposed 2024 silhouettes are provisional. Several windows are open for work in 2025. The side street, inscriptions, exact relief, furniture and restoration outcome remain unverified.",
+    "sources": "[Anne-Marie Monin](https://www.galeriemonin.com/gallery-fr) and [Le Voltaire](https://restaurantlevoltaire.com/).",
+    "observations": {
+      "caf94": "Gallery and restaurant signs, three principal tiers and attic behind scaffold.",
+      "f4208": "Front elevation, truck covers the base.",
+      "1eb95": "Scaffold, window groups and dark awning.",
+      "1cea3": "Western approach, canopy and temporary works.",
+      "e9815": "Eastern view across adjoining front.",
+      "f7c79": "Before works, angled roof silhouettes, lower balustrades and glazing.",
+      "07242": "Earlier view down the quay and right-hand wrap of awning."
+    }
+  }
+]

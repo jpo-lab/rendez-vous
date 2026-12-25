@@ -1,0 +1,344 @@
+[
+  {
+    "no": "1",
+    "id": "27617-7",
+    "street": "Quai Voltaire",
+    "checked": false,
+    "picture": "3c5f70e6",
+    "control": [
+      85,
+      585,
+      598,
+      585,
+      85,
+      257,
+      598,
+      261
+    ],
+    "cornice": 18,
+    "level": 10,
+    "checks": [
+      [
+        "3c5f70e6",
+        353
+      ],
+      [
+        "b87209bf",
+        315
+      ],
+      [
+        "781702ab",
+        314
+      ]
+    ],
+    "feature": "central double door midpoint",
+    "axes": [
+      96,
+      185,
+      246,
+      313,
+      382,
+      442,
+      526
+    ],
+    "rows": [
+      [
+        539,
+        562,
+        23,
+        "flat",
+        "none",
+        [
+          96,
+          185,
+          246,
+          382,
+          442,
+          526
+        ]
+      ],
+      [
+        439,
+        515,
+        33,
+        "flat",
+        "balcony"
+      ],
+      [
+        351,
+        413,
+        29,
+        "flat",
+        "iron"
+      ]
+    ],
+    "balcony": [
+      60,
+      560,
+      516
+    ],
+    "roof": [
+      "parapet",
+      281,
+      309,
+      0,
+      []
+    ],
+    "ground": [
+      [
+        25,
+        283,
+        568,
+        "glass",
+        "",
+        [
+          70,
+          130,
+          184,
+          244
+        ]
+      ],
+      [
+        284,
+        344,
+        543,
+        "door"
+      ],
+      [
+        355,
+        464,
+        564,
+        "glass",
+        "",
+        [
+          382,
+          442
+        ]
+      ],
+      [
+        473,
+        568,
+        564,
+        "glass"
+      ]
+    ],
+    "architecturalFeatures": {
+      "parapet": {
+        "top": 281,
+        "bottom": 310,
+        "description": "Pierced stone balustrade in multiple panels separated by solid stone piers; no invented roof dormers."
+      },
+      "cornice": {
+        "top": 310,
+        "bottom": 345,
+        "description": "Deep projecting horizontal cornice below parapet; the 18m registration is top of parapet, not the lower cornice."
+      },
+      "pilasters": {
+        "description": "Pale vertical framed panels and sculpted capitals around upper openings; avoid conjectural carvings."
+      },
+      "balcony": {
+        "slab": 516,
+        "left": 60,
+        "right": 560,
+        "description": "Continuous iron railing supported on regularly spaced projecting stone brackets."
+      }
+    },
+    "detail": "Seven upper window axes, six short mezzanine lights with a gap for the central door, long iron balcony on brackets, upper decorative capitals, substantial cornice and stone balustrade parapet. Dark shopfront group on each side of central double door.",
+    "gaps": "18m is a provisional parapet top from the 0.8m roof sampling, not a measured eaves height. Heights, decorative carving, roof behind the parapet, lettering and exact shop divisions unresolved. Tree, vehicles and shadow obscure parts of other views. Triangulation of door midpoint is unreliable; do not infer wall depth. Dimensions and projected registration remain approximate.",
+    "observations": {
+      "3c5f70e6": "Clear near-front view, parapet, seven axes and ground groups; car across pavement.",
+      "b87209bf": "Parapet and central door visible; tree obscures left.",
+      "781702ab": "Central door and continuous balcony visible; tree and truck obscure much of facade.",
+      "380651d8": "Oblique view, useful for overall context.",
+      "eadd0d60": "Oblique view, possible occlusion."
+    }
+  },
+  {
+    "no": "3",
+    "id": "27616-21",
+    "street": "Quai Voltaire",
+    "checked": false,
+    "picture": "a56435df",
+    "control": [
+      83,
+      572,
+      400,
+      572,
+      75,
+      222,
+      398,
+      224
+    ],
+    "cornice": 20.7,
+    "level": 10,
+    "checks": [
+      [
+        "a56435df",
+        241
+      ],
+      [
+        "fd5a5fa0",
+        198
+      ],
+      [
+        "380651d8",
+        253
+      ]
+    ],
+    "feature": "arched entrance midpoint",
+    "axes": [
+      78,
+      137,
+      198,
+      257,
+      317
+    ],
+    "rows": [
+      [
+        411,
+        483,
+        27,
+        "flat",
+        "balcony"
+      ],
+      [
+        330,
+        384,
+        25,
+        "flat",
+        "iron"
+      ],
+      [
+        251,
+        303,
+        25,
+        "flat",
+        "iron"
+      ]
+    ],
+    "balcony": [
+      113,
+      282,
+      484
+    ],
+    "roof": [
+      "square",
+      181,
+      219,
+      28,
+      [
+        78,
+        137,
+        198,
+        257,
+        317
+      ]
+    ],
+    "ground": [
+      [
+        29,
+        159,
+        553,
+        "lunette",
+        "SENNELIER",
+        [
+          62,
+          101,
+          140
+        ]
+      ],
+      [
+        160,
+        222,
+        518,
+        "gate"
+      ],
+      [
+        232,
+        270,
+        559,
+        "door"
+      ],
+      [
+        278,
+        341,
+        557,
+        "lunette"
+      ]
+    ],
+    "architecturalFeatures": {
+      "roofUpperTier": {
+        "description": "Second tier of roof openings above five lower dormers: two wide end dormers and three narrow central dormers. Their shape and setbacks need further checking.",
+        "centres": [
+          80,
+          151,
+          198,
+          254,
+          315
+        ]
+      },
+      "archedEntry": {
+        "left": 160,
+        "right": 222,
+        "top": 518,
+        "description": "Arched wooden double entrance with dark decorative fanlight in a pale radiating-stone surround."
+      },
+      "lunettes": {
+        "description": "Semicircular fanlights above the left green shopfront and right shop bay, set into rusticated stone."
+      },
+      "balcony": {
+        "left": 113,
+        "right": 282,
+        "slab": 484,
+        "description": "Central three axes share an iron balcony supported by projecting stone brackets; outer bays have separate short guards."
+      }
+    },
+    "detail": "Five axes on three floors, central bracketed balcony, five larger roof dormers and an upper tier of smaller dormers, arched timber carriage entrance and two semicircular shop fanlights. Green SENNELIER frontage at left.",
+    "gaps": "The 20.7m eaves is the 0.8m lidar median and only provisional. Roof setbacks, chimneys, upper dormer depths, glazing divisions, inscriptions and exact ornamental details remain unverified. Triangulation of door midpoint is unreliable; do not infer wall depth. Vehicle occlusion affects 2025 July views. Check brand use before public release.",
+    "observations": {
+      "a56435df": "Clear nearly frontal view of all five axes, green shop, entrance and roof, with car at left edge.",
+      "fd5a5fa0": "Roof dormers and balcony visible; vehicles obscure lower pavement.",
+      "380651d8": "Oblique, entrance and roof visible; pole and vehicles obscure ground.",
+      "6e5d2be1": "Oblique context; check obstruction before using.",
+      "781702ab": "Oblique context; check obstruction before using."
+    }
+  },
+  {
+    "no": "5",
+    "id": "26869-19",
+    "street": "Quai Voltaire",
+    "level": 10,
+    "checked": false,
+    "picture": "fd5a5",
+    "control": [
+      53,
+      597,
+      350,
+      587,
+      38,
+      263,
+      336,
+      258
+    ],
+    "checks": [
+      [
+        "fd5a5",
+        202
+      ],
+      [
+        "6e5d2",
+        243
+      ],
+      [
+        "2710e",
+        221
+      ]
+    ],
+    "feature": "timber gate arch centre",
+    "observations": {
+      "fd5a5": "Clear front with timber gate, five bays, roof tiers and shop fanlights.",
+      "6e5d2": "Frieze lettering, gallery and dark glazed bays, gate ajar.",
+      "2710e": "Eastern oblique of dormer returns, ashlar courses and balcony."
+    }
+  }
+]

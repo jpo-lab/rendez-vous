@@ -1,0 +1,24 @@
+// Checks reversing with the real keys: stop, hold S, and see the car go backwards with the rear view.
+import puppeteer from "puppeteer-core";
+import { fileURLToPath } from "url";
+const root = fileURLToPath(new URL("..", import.meta.url));
+const CHROME = process.env.CHROME_PATH || "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+const browser = await puppeteer.launch({ executablePath: CHROME, headless: "new", args: ["--no-sandbox", "--use-angle=metal", "--enable-gpu", "--ignore-gpu-blocklist"] });
+const page = await browser.newPage(); await page.setViewport({ width: 1280, height: 720 });
+await page.goto("file://" + root + "dist/rendez-vous.html?q=medium");
+await page.waitForFunction(() => document.body.classList.contains("ready"), { timeout: 180000 });
+await page.click('[data-mode="guided"]');
+await page.waitForFunction(() => window.__rdv.game.state === "drive", { timeout: 30000 });
+const st = () => page.evaluate(() => { const c = window.__rdv.car; return { kmh: +(c.v * 3.6).toFixed(1), x: +c.x.toFixed(1), z: +c.z.toFixed(1), gear: document.getElementById("gear").textContent, hint: document.getElementById("revhint").style.display !== "none" ? document.getElementById("revhint").textContent : "" }; });
+await page.keyboard.down("KeyW"); await new Promise((r) => setTimeout(r, 2000)); await page.keyboard.up("KeyW");
+console.log("after 2 s forward      ", JSON.stringify(await st()));
+await page.keyboard.down("KeyS"); await new Promise((r) => setTimeout(r, 1500));
+console.log("braking 1.5 s          ", JSON.stringify(await st()));
+await new Promise((r) => setTimeout(r, 2500));
+console.log("still holding S 2.5 s  ", JSON.stringify(await st()));
+await page.screenshot({ path: root + "shots/reverse.png" });
+await page.keyboard.up("KeyS"); await page.keyboard.down("ArrowDown"); await new Promise((r) => setTimeout(r, 1000)); await page.keyboard.up("ArrowDown");
+console.log("with arrow key too     ", JSON.stringify(await st()));
+await new Promise((r) => setTimeout(r, 2500));
+console.log("let go, 2.5 s later    ", JSON.stringify(await st()));
+await browser.close(); process.exit(0);

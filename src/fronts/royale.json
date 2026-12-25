@@ -1,0 +1,2829 @@
+{
+"8937,9774": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": [
+"flat",
+"seg",
+"tri"
+]
+},
+"tall": 20.6,
+"channel": true,
+"balcony": {
+"1": [
+2,
+2
+]
+},
+"shops": [
+{
+"x": [
+0.0,
+4.27
+],
+"k": "window",
+"arch": true
+},
+{
+"x": [
+4.27,
+8.53
+],
+"k": "gate",
+"c": "#303436",
+"h": 5.6,
+"w": 3.4
+},
+{
+"x": [
+8.53,
+12.8
+],
+"k": "window",
+"arch": true
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); channelled ground floor, large gate under a stone balcony on consoles, three different hoods"
+},
+"9002,9663": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.93
+],
+"k": "shop",
+"c": "#38211a",
+"arch": true,
+"fc": "#7c1a22",
+"board": 0.8,
+"h": 4.2,
+"ink": "#d8b25a",
+"font": "script"
+},
+{
+"x": [
+3.93,
+7.87
+],
+"k": "shop",
+"c": "#38211a",
+"n": "Maxim's",
+"fc": "#7c1a22",
+"board": 0.8,
+"h": 4.2,
+"ink": "#d8b25a",
+"font": "script"
+},
+{
+"x": [
+7.87,
+11.8
+],
+"k": "shop",
+"c": "#38211a",
+"arch": true,
+"fc": "#7c1a22",
+"board": 0.8,
+"h": 4.2,
+"ink": "#d8b25a",
+"font": "script"
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); Maxim's dark wood front with its red fascia over all three bays; laser survey: eaves 20.7 m, not 13.4"
+},
+"9057,9518": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 5,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.86
+],
+"k": "shop",
+"c": "#26282b",
+"n": "Maxim's",
+"awn": "#7c1a22",
+"ink": "#d8b25a",
+"font": "script",
+"on": "awn"
+},
+{
+"x": [
+3.86,
+7.72
+],
+"k": "shop",
+"c": "#26282b",
+"n": "Maxim's",
+"awn": "#7c1a22",
+"ink": "#d8b25a",
+"font": "script",
+"on": "awn",
+"arch": true
+},
+{
+"x": [
+7.72,
+11.58
+],
+"k": "shop",
+"c": "#26282b",
+"n": "Maxim's",
+"awn": "#7c1a22",
+"ink": "#d8b25a",
+"font": "script",
+"on": "awn"
+},
+{
+"x": [
+11.58,
+15.44
+],
+"k": "gate",
+"arch": true,
+"c": "#2c3842"
+},
+{
+"x": [
+15.44,
+19.3
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#23262a"
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); Maxim's awnings on three bays; the shop after the gate changed hands, no letters"
+},
+"9135,9410": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 2,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+4.05
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#3c4a3f",
+"arch": true
+},
+{
+"x": [
+4.05,
+8.1
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#3c4a3f"
+}
+],
+"sure": 0.6,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); dark green front, no name read; laser survey: eaves 20.7 m, not 11.1"
+},
+"9149,9327": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 2,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.3
+],
+"k": "gate",
+"arch": true,
+"c": "#2a2c2e"
+},
+{
+"x": [
+3.3,
+6.6
+],
+"k": "shop",
+"c": "#26282b",
+"n": "JL Coquet",
+"ink": "#4a4238"
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); name in the 2017 photo and OpenStreetMap"
+},
+"9198,9227": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 4,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.88
+],
+"k": "shop",
+"c": "#26282b",
+"arch": true
+},
+{
+"x": [
+3.88,
+7.75
+],
+"k": "shop",
+"c": "#26282b",
+"n": "CHRISTOFLE",
+"ink": "#94722f"
+},
+{
+"x": [
+7.75,
+11.62
+],
+"k": "shop",
+"c": "#26282b",
+"arch": true
+},
+{
+"x": [
+11.62,
+15.5
+],
+"k": "shop",
+"c": "#26282b"
+}
+],
+"sure": 0.6,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); name read in 2024; restoration works in 2024, the bays from 2017"
+},
+"9273,9071": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 5,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.84
+],
+"k": "shop",
+"c": "#26282b",
+"n": "LALIQUE",
+"ink": "#94722f"
+},
+{
+"x": [
+3.84,
+7.68
+],
+"k": "gate",
+"arch": true,
+"c": "#36474f"
+},
+{
+"x": [
+7.68,
+11.52
+],
+"k": "shop",
+"c": "#26282b",
+"n": "BERNARDAUD",
+"ink": "#94722f"
+},
+{
+"x": [
+11.52,
+15.36
+],
+"k": "shop",
+"c": "#26282b",
+"n": "BERNARDAUD",
+"ink": "#94722f",
+"arch": true
+},
+{
+"x": [
+15.36,
+19.2
+],
+"k": "shop",
+"c": "#26282b"
+}
+],
+"sure": 0.75,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); names read in 2024"
+},
+"9350,8914": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 4,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.92
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#8d8273"
+},
+{
+"x": [
+3.92,
+7.85
+],
+"k": "gate",
+"arch": true,
+"c": "#313436"
+},
+{
+"x": [
+7.85,
+11.77
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#e6e1d6",
+"n": "SAINT-LOUIS",
+"on": "awn",
+"ink": "#4a4640"
+},
+{
+"x": [
+11.77,
+15.7
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#e6e1d6",
+"arch": true
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); name on the awnings in 2024, and OpenStreetMap"
+},
+"9435,8739": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 6,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.88
+],
+"k": "shop",
+"c": "#a08a78",
+"board": 0.75,
+"h": 3.6,
+"ink": "#f5f0e6",
+"font": "script"
+},
+{
+"x": [
+3.88,
+7.77
+],
+"k": "shop",
+"c": "#a08a78",
+"n": "Bonpoint",
+"arch": true,
+"board": 0.75,
+"h": 3.6,
+"ink": "#f5f0e6",
+"font": "script"
+},
+{
+"x": [
+7.77,
+11.65
+],
+"k": "shop",
+"c": "#26282b",
+"n": "BREITLING",
+"ink": "#94722f",
+"awn": "#e2dccd"
+},
+{
+"x": [
+11.65,
+15.53
+],
+"k": "shop",
+"c": "#26282b",
+"n": "BREITLING",
+"ink": "#94722f",
+"awn": "#e2dccd",
+"arch": true
+},
+{
+"x": [
+15.53,
+19.42
+],
+"k": "door",
+"c": "#4a5f68",
+"w": 1.8
+},
+{
+"x": [
+19.42,
+23.3
+],
+"k": "shop",
+"c": "#26282b",
+"n": "MARLI",
+"ink": "#94722f",
+"awn": "#d9d3c6",
+"arch": true
+}
+],
+"sure": 0.85,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); all names read in 2024"
+},
+"9520,8573": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "seg"
+},
+"tall": 20.6,
+"channel": true,
+"shops": [
+{
+"x": [
+0,
+4.2
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#d9d3c6"
+},
+{
+"x": [
+4.2,
+8.0
+],
+"k": "shop",
+"c": "#26282b",
+"n": "AUDEMARS PIGUET",
+"ink": "#4b4032",
+"awn": "#d9d3c6",
+"arch": true
+},
+{
+"x": [
+8.0,
+11.9
+],
+"k": "window"
+},
+{
+"x": [
+11.9,
+14
+],
+"k": "wall"
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); channelled corner house; name read in 2017 and 2024"
+},
+"9539,8487": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 1,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "seg"
+},
+"tall": 20.6,
+"channel": true,
+"shops": [
+{
+"x": [
+0.0,
+4.6
+],
+"k": "shop",
+"c": "#8f6f35",
+"n": "AUDEMARS PIGUET",
+"ink": "#4b4032",
+"arch": true
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2024-11 and 2025-06; cut-off corner with one arch"
+},
+"9482,8439": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "seg"
+},
+"tall": 20.6,
+"channel": true,
+"balcony": {
+"1": "run"
+},
+"shops": [
+{
+"x": [
+0.0,
+3.4
+],
+"k": "shop",
+"c": "#26282b",
+"n": "MIU MIU",
+"ink": "#b08a4e"
+},
+{
+"x": [
+3.4,
+6.8
+],
+"k": "door",
+"c": "#7a4f2c"
+},
+{
+"x": [
+6.8,
+10.2
+],
+"k": "shop",
+"c": "#26282b",
+"n": "MIU MIU",
+"ink": "#b08a4e"
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2025-06; iron balcony along the tall storey"
+},
+"9766,8698": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "seg"
+},
+"tall": 20.6,
+"channel": true,
+"shops": [
+{
+"x": [
+0,
+4.4
+],
+"k": "shop",
+"c": "#26282b",
+"dark": true
+},
+{
+"x": [
+4.4,
+8.2
+],
+"k": "gate",
+"arch": true,
+"c": "#2b3b4a",
+"n": "L'ORÉAL",
+"ink": "#c79a45"
+},
+{
+"x": [
+8.2,
+12.0
+],
+"k": "shop",
+"c": "#26282b",
+"dark": true
+},
+{
+"x": [
+12.0,
+14.0
+],
+"k": "wall"
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); channelled corner house, blue gate with the letters"
+},
+"9723,8798": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 2,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "seg"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.85
+],
+"k": "shop",
+"c": "#8d8c86",
+"dark": true,
+"arch": true
+},
+{
+"x": [
+3.85,
+7.7
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#d8cdb4"
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); left shop closed in 2024, cream awning on the right one; no name read"
+},
+"9681,8884": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.8
+],
+"k": "shop",
+"c": "#26282b",
+"arch": true
+},
+{
+"x": [
+3.8,
+7.6
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+7.6,
+11.4
+],
+"k": "gate",
+"arch": true,
+"c": "#38474f"
+}
+],
+"sure": 0.75,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); no name read"
+},
+"9597,9056": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 7,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.86
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+3.86,
+7.71
+],
+"k": "shop",
+"c": "#26282b",
+"n": "IRO",
+"ink": "#3a3733",
+"font": "bold",
+"arch": true
+},
+{
+"x": [
+7.71,
+11.57
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+11.57,
+15.43
+],
+"k": "gate",
+"arch": true,
+"c": "#2f3233"
+},
+{
+"x": [
+15.43,
+19.29
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#e4dfd2"
+},
+{
+"x": [
+19.29,
+23.14
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#e4dfd2",
+"arch": true
+},
+{
+"x": [
+23.14,
+27.0
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#e4dfd2"
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); IRO read in 2024; the others not readable"
+},
+"9488,9281": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 6,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.83
+],
+"k": "shop",
+"c": "#26282b",
+"n": "ÉMILE LÉON",
+"ink": "#6a5f4e",
+"font": "bold",
+"awn": "#e4dfd2",
+"arch": true
+},
+{
+"x": [
+3.83,
+7.67
+],
+"k": "shop",
+"c": "#26282b",
+"n": "ÉMILE LÉON",
+"ink": "#6a5f4e",
+"font": "bold",
+"awn": "#e4dfd2"
+},
+{
+"x": [
+7.67,
+11.5
+],
+"k": "gate",
+"arch": true,
+"c": "#313537"
+},
+{
+"x": [
+11.5,
+15.33
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#e4dfd2"
+},
+{
+"x": [
+15.33,
+19.17
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#e4dfd2",
+"arch": true
+},
+{
+"x": [
+19.17,
+23.0
+],
+"k": "shop",
+"c": "#26282b",
+"n": "Daum",
+"ink": "#94722f",
+"font": "script"
+}
+],
+"sure": 0.85,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); gold letters on bays 4 and 5 not readable, left out"
+},
+"9388,9487": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 6,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.8
+],
+"k": "shop",
+"c": "#26282b",
+"n": "DAUM HAVILAND",
+"ink": "#94722f",
+"arch": true
+},
+{
+"x": [
+3.8,
+7.6
+],
+"k": "shop",
+"c": "#26282b",
+"n": "HAVILAND",
+"ink": "#94722f"
+},
+{
+"x": [
+7.6,
+11.4
+],
+"k": "gate",
+"arch": true,
+"c": "#303639"
+},
+{
+"x": [
+11.4,
+15.2
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#c99d2a"
+},
+{
+"x": [
+15.2,
+19.0
+],
+"k": "shop",
+"c": "#26282b",
+"n": "ARTHUS BERTRAND",
+"ink": "#6b5f4c",
+"awn": "#c99d2a",
+"arch": true
+},
+{
+"x": [
+19.0,
+22.8
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#c99d2a"
+}
+],
+"sure": 0.9,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); names read in 2024"
+},
+"9279,9712": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 7,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "flat"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+3.89
+],
+"k": "window",
+"arch": true
+},
+{
+"x": [
+3.89,
+7.77
+],
+"k": "window"
+},
+{
+"x": [
+7.77,
+11.66
+],
+"k": "gate",
+"arch": true,
+"c": "#323638"
+},
+{
+"x": [
+11.66,
+15.54
+],
+"k": "window"
+},
+{
+"x": [
+15.54,
+19.43
+],
+"k": "window",
+"arch": true
+},
+{
+"x": [
+19.43,
+23.31
+],
+"k": "window"
+},
+{
+"x": [
+23.31,
+27.2
+],
+"k": "window",
+"arch": true
+}
+],
+"sure": 0.9,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); no shops: small-paned windows, cellar vents"
+},
+"9187,9892": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": [
+"tri",
+"seg",
+"flat"
+]
+},
+"tall": 20.6,
+"channel": true,
+"balcony": {
+"1": [
+2,
+2
+]
+},
+"shops": [
+{
+"x": [
+0.0,
+4.37
+],
+"k": "window",
+"arch": true
+},
+{
+"x": [
+4.37,
+8.73
+],
+"k": "gate",
+"c": "#303436",
+"h": 5.6,
+"w": 3.4
+},
+{
+"x": [
+8.73,
+13.1
+],
+"k": "window",
+"arch": true
+}
+],
+"sure": 0.55,
+"note": "Panoramax 2024-11 (survey car) and 2017-11 (360); scaffolded in 2017: gate under a stone balcony is seen, the rest after the matching house opposite [Inference]"
+},
+"9822,8629": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 1,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "seg"
+},
+"tall": 20.6,
+"channel": true,
+"shops": [
+{
+"x": [
+0.0,
+4.6
+],
+"k": "shop",
+"c": "#26282b",
+"n": "CANADA GOOSE",
+"ink": "#3a3733",
+"arch": true
+}
+],
+"sure": 0.75,
+"note": "Panoramax 2024-11: Canada Goose under the arch; OpenStreetMap has Rolex here"
+},
+"9909,8648": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "seg"
+},
+"tall": 20.6,
+"channel": true,
+"shops": [
+{
+"x": [
+0.0,
+4.07
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+4.07,
+8.13
+],
+"k": "shop",
+"c": "#26282b",
+"arch": true
+},
+{
+"x": [
+8.13,
+12.2
+],
+"k": "shop",
+"c": "#26282b"
+}
+],
+"sure": 0.65,
+"note": "Panoramax 2024-11 and 2025-06; ground floor behind a lorry in both"
+},
+"10009,8700": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "none"
+},
+"tall": 20.6,
+"channel": true,
+"shops": [
+{
+"x": [
+0.0,
+2.83
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+2.83,
+5.67
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+5.67,
+8.5
+],
+"k": "shop",
+"c": "#26282b"
+}
+],
+"sure": 0.65,
+"note": "Panoramax 2025-06; three narrow bays without hoods, mezzanine windows"
+},
+"10091,8736": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 3,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "none"
+},
+"tall": 20.6,
+"guards": true,
+"shops": [
+{
+"x": [
+0.0,
+3.13
+],
+"k": "gate",
+"arch": true,
+"c": "#2c3234"
+},
+{
+"x": [
+3.13,
+6.27
+],
+"k": "shop",
+"c": "#2b2a28",
+"n": "VILEBREQUIN",
+"ink": "#f0ece2",
+"board": 0.55,
+"h": 3.5
+},
+{
+"x": [
+6.27,
+9.4
+],
+"k": "shop",
+"c": "#2b2a28",
+"board": 0.55,
+"h": 3.5
+}
+],
+"sure": 0.65,
+"note": "Panoramax 2025-06; round arch over the door, name also in OpenStreetMap"
+},
+"10156,8771": {
+"wall": "stone",
+"arcade": true,
+"tone": 1.0,
+"warm": 0.55,
+"ground": 8.5,
+"up": 2,
+"bays": 2,
+"panes": 3,
+"frame": "white",
+"rail": "scroll",
+"cornice": "big",
+"heads": {
+"1": "none"
+},
+"tall": 20.6,
+"shops": [
+{
+"x": [
+0.0,
+2.75
+],
+"k": "shop",
+"c": "#26282b",
+"board": 0.7,
+"h": 3.7
+},
+{
+"x": [
+2.75,
+5.5
+],
+"k": "shop",
+"c": "#26282b",
+"n": "TUMI",
+"ink": "#f0ece2",
+"board": 0.7,
+"h": 3.7
+}
+],
+"sure": 0.6,
+"note": "Panoramax 2025-06; name also in OpenStreetMap"
+},
+"10235,8808": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 8.6,
+"shopTop": 4.0,
+"mezz": 3,
+"up": 4,
+"bays": 3,
+"win": [
+1.8,
+2.4
+],
+"balcony": {
+"1": "run",
+"2": "each",
+"3": "each",
+"4": "each"
+},
+"rail": "scroll",
+"heads": {
+"1": "flat"
+},
+"shops": [
+{
+"x": [
+0.3,
+2.2
+],
+"k": "door",
+"c": "#2c2d2f"
+},
+{
+"x": [
+2.6,
+5.2
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+5.6,
+11.4
+],
+"k": "shop",
+"c": "#d8d3c8",
+"n": "MICHAEL KORS",
+"ink": "#1f1f1f"
+}
+],
+"sure": 0.65,
+"note": "Panoramax 2025-06; house of about 1900 with arched mezzanine"
+},
+"10037,8540": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"channel": true,
+"ground": 7.8,
+"shopTop": 4.2,
+"up": 3,
+"win": [
+1.25,
+2.35
+],
+"balcony": {
+"1": "each",
+"2": "each",
+"3": "run"
+},
+"rail": "scroll",
+"mezz": 5,
+"x": [
+2.5,
+6.6,
+10,
+13.6,
+17.9
+],
+"heads": {
+"1": "tri"
+},
+"shops": [
+{
+"x": [
+0.4,
+5.6
+],
+"k": "shop",
+"c": "#8b7d5c",
+"n": "WEMPE",
+"ink": "#f0e8d4",
+"awn": "#a5222a"
+},
+{
+"x": [
+5.8,
+11.4
+],
+"k": "shop",
+"c": "#8b7d5c",
+"n": "WEMPE",
+"ink": "#f0e8d4",
+"awn": "#a5222a"
+},
+{
+"x": [
+12.4,
+14.6
+],
+"k": "door",
+"c": "#4a4038"
+},
+{
+"x": [
+15,
+19.9
+],
+"k": "shop",
+"c": "#d9d4ca",
+"n": "LANCASTER",
+"ink": "#3a3733",
+"awn": "#ece8df"
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2025-06; same house as Ladurée"
+},
+"9986,8411": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"channel": true,
+"ground": 7.8,
+"shopTop": 4.2,
+"up": 3,
+"win": [
+1.25,
+2.35
+],
+"balcony": {
+"1": "each",
+"2": "each",
+"3": "run"
+},
+"rail": "scroll",
+"mezz": 4,
+"x": [
+3.0,
+6.7,
+11.3,
+14.6
+],
+"shops": [
+{
+"x": [
+0.4,
+8.6
+],
+"k": "cafe",
+"c": "#5f7d68",
+"n": "LADURÉE",
+"ink": "#e5cf95",
+"font": "serif",
+"awn": "#4f8a78"
+},
+{
+"x": [
+9.2,
+13
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+13.4,
+17.4
+],
+"k": "shop",
+"c": "#26282b"
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2017-11, behind the kiosk; Ladurée: green awnings and OpenStreetMap; the other shops hidden"
+},
+"10057,8265": {
+"wall": "stone",
+"tone": 0.97,
+"warm": 0.5,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 4.9,
+"up": 4,
+"win": [
+1.15,
+2.2
+],
+"last": [
+1.15,
+1.9
+],
+"ledges": "all",
+"rail": "bars",
+"bays": 5,
+"shops": [
+{
+"x": [
+0.4,
+4.6
+],
+"k": "shop",
+"c": "#23262b",
+"n": "VILEBREQUIN"
+},
+{
+"x": [
+5.6,
+8
+],
+"k": "door",
+"c": "#2d3133"
+},
+{
+"x": [
+8.6,
+12.8
+],
+"k": "shop",
+"c": "#a7ada0"
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2024-11; Vilebrequin: OpenStreetMap, letters unreadable in the photo"
+},
+"10116,8142": {
+"wall": "stone",
+"tone": 0.97,
+"warm": 0.5,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 4.9,
+"up": 4,
+"win": [
+1.15,
+2.2
+],
+"last": [
+1.15,
+1.9
+],
+"ledges": "all",
+"rail": "bars",
+"bays": 4,
+"shops": [
+{
+"x": [
+0.3,
+6.4
+],
+"k": "shop",
+"c": "#2a2b2d"
+},
+{
+"x": [
+6.7,
+8.2
+],
+"k": "door",
+"c": "#2a2b2d"
+},
+{
+"x": [
+8.5,
+13.2
+],
+"k": "shop",
+"c": "#1e1f21",
+"n": "MARINA RINALDI",
+"ink": "#efece4"
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2024-11: Marina Rinaldi read; the front beside it dark, no name"
+},
+"10176,8018": {
+"wall": "stone",
+"tone": 0.97,
+"warm": 0.5,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 4.9,
+"up": 4,
+"win": [
+1.15,
+2.2
+],
+"last": [
+1.15,
+1.9
+],
+"ledges": "all",
+"rail": "bars",
+"bays": 4,
+"shops": [
+{
+"x": [
+0.5,
+5
+],
+"k": "shop",
+"c": "#a89a86",
+"n": "GÉRARD DAREL",
+"ink": "#3a332b"
+},
+{
+"x": [
+5.6,
+8.2
+],
+"k": "gate",
+"c": "#8c1f24",
+"w": 2.2
+},
+{
+"x": [
+8.8,
+13.6
+],
+"k": "shop",
+"c": "#26282b"
+}
+],
+"sure": 0.75,
+"note": "Panoramax 2024-11: Gérard Darel read here (OpenStreetMap puts it on the next house but one)"
+},
+"10237,7892": {
+"wall": "stone",
+"tone": 0.97,
+"warm": 0.5,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 5.2,
+"up": 4,
+"win": [
+1.15,
+2.2
+],
+"last": [
+1.15,
+1.9
+],
+"ledges": "all",
+"rail": "bars",
+"bays": 4,
+"shops": [
+{
+"x": [
+0.5,
+4.7
+],
+"k": "shop",
+"c": "#cfcac0"
+},
+{
+"x": [
+5.2,
+7.8
+],
+"k": "shop",
+"c": "#cfcac0",
+"n": "Massimo Dutti",
+"ink": "#77716a",
+"font": "serif"
+},
+{
+"x": [
+8.2,
+10.2
+],
+"k": "shop",
+"c": "#cfcac0"
+},
+{
+"x": [
+10.6,
+13.6
+],
+"k": "gate",
+"c": "#2a2c2e",
+"w": 2.4
+}
+],
+"sure": 0.75,
+"note": "Panoramax 2017-11: Massimo Dutti read; gate in a stone frame"
+},
+"10300,7762": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"cornice": "big",
+"channel": true,
+"ground": 7.6,
+"shopTop": 4.9,
+"mezz": false,
+"up": 3,
+"bays": 3,
+"win": [
+3.0,
+3.0
+],
+"panes": "steel",
+"frame": "dark",
+"guards": false,
+"surround": false,
+"fins": [
+1.0,
+0.3
+],
+"shops": [
+{
+"x": [
+0.8,
+4.6
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#1c1d20"
+},
+{
+"x": [
+5.6,
+9.4
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#1c1d20",
+"n": "RALPH LAUREN",
+"ink": "#d9c58c"
+},
+{
+"x": [
+10.4,
+14.2
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#1c1d20"
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2017-11; tall metal and glass bays between stone piers, black domed awnings; name: OpenStreetMap; laser survey: eaves 18.4 m"
+},
+"9630,8175": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"channel": true,
+"ground": 7.4,
+"shopTop": 3.7,
+"up": 3,
+"win": [
+1.2,
+2.5
+],
+"balcony": {
+"1": "run"
+},
+"rail": "scroll",
+"ledges": [
+3
+],
+"tall": 20.5,
+"mezz": 9,
+"x": [
+2.3,
+5.5,
+8.8,
+12.1,
+15.5,
+18.8,
+22.1,
+25.4,
+29
+],
+"shops": [
+{
+"x": [
+0.5,
+3.9
+],
+"k": "shop",
+"c": "#2a2623",
+"n": "GUCCI",
+"ink": "#c9a45a"
+},
+{
+"x": [
+4.3,
+10.4
+],
+"k": "shop",
+"c": "#2a2623"
+},
+{
+"x": [
+11,
+16.6
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+17.6,
+20.2
+],
+"k": "door",
+"c": "#2b6484",
+"w": 1.7
+},
+{
+"x": [
+21.4,
+25.6
+],
+"k": "shop",
+"c": "#d6cfc0",
+"n": "VILLEROY & BOCH",
+"ink": "#4a453c"
+},
+{
+"x": [
+26,
+30.8
+],
+"k": "shop",
+"c": "#d6cfc0",
+"n": "VILLEROY & BOCH",
+"ink": "#4a453c"
+}
+],
+"sure": 0.75,
+"note": "Panoramax 2024-11, 2017-11 and 2025-06: Gucci at the corner, Villeroy & Boch read; laser survey: eaves about 20.5 m"
+},
+"9538,8306": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"channel": true,
+"ground": 7.4,
+"shopTop": 3.7,
+"up": 3,
+"win": [
+1.2,
+2.5
+],
+"balcony": {
+"1": "run"
+},
+"rail": "scroll",
+"ledges": [
+3
+],
+"tall": 20.5,
+"mezz": 2,
+"x": [
+1.4,
+3.9
+],
+"shops": [
+{
+"x": [
+0.9,
+4.4
+],
+"k": "shop",
+"c": "#2a2623",
+"n": "GUCCI",
+"ink": "#c9a45a"
+}
+],
+"sure": 0.75,
+"note": "Panoramax 2025-06: Gucci at the corner, white awnings on the mezzanine left out"
+},
+"9739,7949": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"channel": true,
+"ground": 4.9,
+"up": 5,
+"bays": 5,
+"win": [
+1.25,
+2.7
+],
+"balcony": {
+"1": "each",
+"2": "stone",
+"4": "each"
+},
+"rail": "scroll",
+"heads": {
+"5": "arch"
+},
+"ledges": [
+5
+],
+"shops": [
+{
+"x": [
+0.8,
+3
+],
+"k": "roller",
+"c": "#3a3632"
+},
+{
+"x": [
+4.4,
+11.6
+],
+"k": "shop",
+"c": "#4a3a2c",
+"n": "GUCCI",
+"ink": "#c9a45a"
+},
+{
+"x": [
+12.4,
+15
+],
+"k": "door",
+"c": "#1f2022",
+"w": 1.5,
+"h": 3.2
+},
+{
+"x": [
+15.6,
+18.2
+],
+"k": "shop",
+"c": "#26282b"
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2024-11: Gucci read, black iron door in a carved frame; shop at the right end lit, no name read"
+},
+"9839,7742": {
+"parts": [
+{
+"from": 0,
+"wall": "render",
+"color": "#e3dccd",
+"ground": 7.6,
+"shopTop": 3.7,
+"mezz": 3,
+"up": 3,
+"bays": 3,
+"win": [
+1.25,
+2.3
+],
+"panes": 3,
+"frame": "white",
+"balcony": {
+"2": "run"
+},
+"rail": "bars",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.6,
+3.4
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#efece4"
+},
+{
+"x": [
+3.9,
+7.2
+],
+"k": "shop",
+"c": "#1c1d1f",
+"n": "CHANEL",
+"ink": "#efece4"
+},
+{
+"x": [
+7.7,
+10.4
+],
+"k": "shop",
+"c": "#26282b",
+"awn": "#efece4"
+}
+]
+},
+{
+"from": 11.0,
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.5,
+"ground": 8.0,
+"mezz": false,
+"up": 3,
+"bays": 4,
+"win": [
+1.4,
+2.7
+],
+"panes": 3,
+"frame": "white",
+"balcony": {
+"2": "run"
+},
+"rail": "scroll",
+"heads": {
+"2": "arch"
+},
+"cornice": "big",
+"ledges": [
+3
+],
+"shops": [
+{
+"x": [
+0.8,
+6.2
+],
+"k": "gate",
+"c": "#24282b",
+"arch": true,
+"w": 4.2
+},
+{
+"x": [
+9.2,
+14.6
+],
+"k": "gate",
+"c": "#24282b",
+"arch": true,
+"w": 4.2
+}
+]
+}
+],
+"tall": 21.2,
+"sure": 0.65,
+"note": "Panoramax 2017-11 and 2024-11: two houses; Chanel: OpenStreetMap; the right one has two tall round arches (the passage), Dior by OpenStreetMap, no sign seen"
+},
+"9928,7557": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 7.8,
+"shopTop": 4.0,
+"mezz": 3,
+"up": 3,
+"x": [
+2.8,
+6.9,
+11.1
+],
+"win": [
+1.2,
+2.5
+],
+"ledges": "all",
+"rail": "bars",
+"tall": 21.5,
+"shops": [
+{
+"x": [
+1.9,
+3.8
+],
+"k": "door",
+"c": "#7c2326"
+},
+{
+"x": [
+4.8,
+9.2
+],
+"k": "shop",
+"c": "#bdb9b1"
+},
+{
+"x": [
+9.9,
+12.5
+],
+"k": "shop",
+"c": "#bdb9b1"
+}
+],
+"sure": 0.65,
+"note": "Panoramax 2017-11; no name read; laser survey: eaves about 21.5 m"
+},
+"9355,8382": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 8.4,
+"shopTop": 4.0,
+"mezz": 8,
+"up": 3,
+"bays": 8,
+"win": [
+1.1,
+2.5
+],
+"balcony": {
+"1": "run",
+"3": "run"
+},
+"rail": "scroll",
+"shops": [
+{
+"x": [
+0.5,
+3.4
+],
+"k": "shop",
+"c": "#d4cbb9"
+},
+{
+"x": [
+3.8,
+9.4
+],
+"k": "shop",
+"c": "#d4cbb9",
+"n": "DOLCE & GABBANA",
+"ink": "#1f1f1f"
+},
+{
+"x": [
+10.4,
+12.4
+],
+"k": "door",
+"c": "#25282a"
+},
+{
+"x": [
+12.9,
+17.2
+],
+"k": "shop",
+"c": "#d4cbb9"
+}
+],
+"sure": 0.75,
+"note": "Panoramax 2025-06; name read"
+},
+"9202,8314": {
+"wall": "render",
+"color": "#dcdad3",
+"ground": 4.4,
+"up": 5,
+"bays": 5,
+"win": [
+1.15,
+2.1
+],
+"panes": 3,
+"frame": "white",
+"rail": "bars",
+"ledges": "all",
+"cornice": "small",
+"shops": [
+{
+"x": [
+0.2,
+8.4
+],
+"k": "shop",
+"c": "#4b4c4e",
+"n": "DOLCE & GABBANA",
+"ink": "#f2f0ea"
+},
+{
+"x": [
+8.9,
+11.9
+],
+"k": "door",
+"c": "#2e3234",
+"w": 2.2,
+"h": 3.1
+},
+{
+"x": [
+12.3,
+15.7
+],
+"k": "shop",
+"c": "#96742c",
+"n": "PIAGET",
+"ink": "#f4ead0"
+}
+],
+"sure": 0.85,
+"note": "Panoramax 2025-06; both names read (OpenStreetMap still has Panerai)"
+},
+"9104,8269": {
+"wall": "render",
+"color": "#e2dccb",
+"ground": 5.4,
+"shopTop": 4.6,
+"mezz": false,
+"up": 4,
+"bays": 2,
+"win": [
+1.1,
+2.1
+],
+"panes": 3,
+"frame": "white",
+"rail": "bars",
+"ledges": "all",
+"cornice": "small",
+"tall": 19.7,
+"shops": [
+{
+"x": [
+0.3,
+5.6
+],
+"k": "shop",
+"c": "#26221f",
+"n": "MONCLER",
+"ink": "#c9a85f"
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2024-07; name read; laser survey: eaves 19.5 m, not 9.9"
+},
+"9476,8274": {
+"wall": "render",
+"color": "#e0dacb",
+"ground": 4.9,
+"up": 5,
+"bays": 3,
+"win": [
+1.75,
+1.7
+],
+"panes": 2,
+"frame": "dark",
+"guards": false,
+"cornice": "small",
+"tall": 21.6,
+"shops": [
+{
+"x": [
+0.4,
+6
+],
+"k": "shop",
+"c": "#e8e4da",
+"n": "PINKO",
+"ink": "#1f1f1f"
+},
+{
+"x": [
+6.3,
+8.4
+],
+"k": "shop",
+"c": "#e8e4da"
+}
+],
+"sure": 0.75,
+"note": "Panoramax 2025-06; post-war front, wide dark windows; name read; laser survey: eaves 21.5 m"
+},
+"9366,8219": {
+"wall": "render",
+"color": "#dfdacc",
+"ground": 4.6,
+"up": 6,
+"bays": 6,
+"win": [
+1.15,
+2.1
+],
+"panes": 3,
+"frame": "white",
+"rail": "bars",
+"ledges": "all",
+"cornice": "small",
+"tall": 23.1,
+"shops": [
+{
+"x": [
+0.6,
+3.2
+],
+"k": "shop",
+"c": "#1c1c1e",
+"n": "PRADA",
+"ink": "#f2f0ea"
+},
+{
+"x": [
+4.6,
+7.4
+],
+"k": "shop",
+"c": "#1c1c1e",
+"n": "PRADA",
+"ink": "#f2f0ea"
+},
+{
+"x": [
+9.6,
+12.4
+],
+"k": "shop",
+"c": "#1c1c1e",
+"n": "PRADA",
+"ink": "#f2f0ea"
+},
+{
+"x": [
+13.4,
+15.4
+],
+"k": "gate",
+"c": "#3a332c",
+"arch": true,
+"w": 1.7
+}
+],
+"sure": 0.8,
+"note": "Panoramax 2025-06; Prada on three boards; laser survey: eaves about 23 m"
+},
+"9205,8141": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 4.7,
+"up": 5,
+"bays": 6,
+"win": [
+1.3,
+2.4
+],
+"balcony": {
+"2": "run",
+"3": "each",
+"4": "each",
+"5": "run"
+},
+"rail": "scroll",
+"heads": {
+"1": "arch"
+},
+"tall": 24.4,
+"shops": [
+{
+"x": [
+1,
+3.4
+],
+"k": "door",
+"c": "#1f2123"
+},
+{
+"x": [
+4.8,
+12.4
+],
+"k": "shop",
+"c": "#1b1b1d",
+"awn": "#eeeae0"
+},
+{
+"x": [
+13.4,
+15.9
+],
+"k": "shop",
+"c": "#1c1c1e",
+"n": "PRADA",
+"ink": "#f2f0ea"
+},
+{
+"x": [
+16.6,
+19.2
+],
+"k": "shop",
+"c": "#1c1c1e",
+"n": "PRADA",
+"ink": "#f2f0ea"
+}
+],
+"sure": 0.7,
+"note": "Panoramax 2025-06; house of about 1900 with two bow windows (drawn flat); Prada read, the script on the black shop not; laser survey: eaves 24.3 m"
+},
+"10181,8613": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 7.3,
+"shopTop": 4.2,
+"mezz": 5,
+"up": 3,
+"bays": 5,
+"win": [
+1.1,
+2.4
+],
+"balcony": {
+"2": "each"
+},
+"rail": "scroll",
+"ledges": "all",
+"shops": [
+{
+"x": [
+0.2,
+4.8
+],
+"k": "shop",
+"c": "#23241f",
+"n": "GALERIE COLETTE DUBOIS",
+"ink": "#a59467"
+},
+{
+"x": [
+5,
+7.2
+],
+"k": "door",
+"c": "#7a4a2a",
+"w": 1.7
+},
+{
+"x": [
+7.6,
+11.8
+],
+"k": "shop",
+"c": "#dba51e",
+"n": "AQUAZZURA",
+"ink": "#fbf5e2",
+"awn": "#1f1f21"
+}
+],
+"sure": 0.85,
+"note": "Panoramax 2025-06; both names read"
+},
+"10287,8666": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 8.8,
+"shopTop": 4.4,
+"mezz": 4,
+"up": 2,
+"bays": 4,
+"win": [
+1.25,
+2.9
+],
+"balcony": {
+"1": "each"
+},
+"rail": "scroll",
+"shops": [
+{
+"x": [
+0.3,
+1.9
+],
+"k": "door",
+"c": "#23282a"
+},
+{
+"x": [
+2.2,
+8.6
+],
+"k": "shop",
+"c": "#1f3a26",
+"n": "MACKAGE",
+"ink": "#e8e6de"
+},
+{
+"x": [
+9.2,
+11.2
+],
+"k": "door",
+"c": "#23282a"
+}
+],
+"sure": 0.65,
+"note": "Panoramax 2025-06; name read; the greenery over the shop left out; shop over two storeys drawn as shop and mezzanine"
+},
+"10830,7654": {
+"wall": "stone",
+"tone": 1.05,
+"warm": 0.6,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 8.0,
+"shopTop": 4.3,
+"mezz": 6,
+"up": 4,
+"bays": 6,
+"win": [
+1.2,
+2.2
+],
+"rail": "bars",
+"ledges": "all",
+"shops": [
+{
+"x": [
+0.6,
+4
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+4.8,
+8.2
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+9.2,
+12.6
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+13.4,
+16.8
+],
+"k": "shop",
+"c": "#26282b"
+},
+{
+"x": [
+17.8,
+21.2
+],
+"k": "shop",
+"c": "#e2ded4",
+"n": "LUCA FALONI",
+"ink": "#2a2a2a"
+},
+{
+"x": [
+22.4,
+24.6
+],
+"k": "gate",
+"c": "#2b2d2f",
+"arch": true,
+"w": 1.9
+}
+],
+"sure": 0.6,
+"note": "Panoramax 2017-11; pale ground floor with dark mezzanine windows; Luca Faloni: OpenStreetMap"
+},
+"9635,7171": {
+"wall": "stone",
+"tone": 1.0,
+"warm": 0.55,
+"panes": 3,
+"frame": "white",
+"cornice": "big",
+"ground": 5.6,
+"up": 4,
+"bays": 3,
+"win": [
+1.2,
+2.4
+],
+"balcony": {
+"1": "run"
+},
+"rail": "scroll",
+"shops": [
+{
+"x": [
+0.3,
+3.6
+],
+"k": "shop",
+"c": "#2b2a28",
+"n": "SLOWEAR"
+},
+{
+"x": [
+4.4,
+7.4
+],
+"k": "gate",
+"c": "#2b2d2f",
+"arch": true,
+"w": 2.6
+},
+{
+"x": [
+8.2,
+11.3
+],
+"k": "shop",
+"c": "#2b2a28",
+"n": "LOUIS PION"
+}
+],
+"sure": 0.4,
+"note": "Panoramax 2017-11, blurred and behind trees; round gate in the middle; names: OpenStreetMap only"
+}
+}
